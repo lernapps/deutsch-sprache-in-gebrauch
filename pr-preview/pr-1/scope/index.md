@@ -73,6 +73,22 @@ Spaß am Spiel mit Sprache. Sie ist kein falsches Deutsch und ändert sich schne
 Jugendsprache in Standardsprache zu übertragen heißt, die Bedeutung mit Wörtern zu sagen, die alle verstehen. Die
 Beispiele zeigen Wörter, die um 2020 viel benutzt wurden; sie ändern sich.
 
+## Die passende Sprache wählen
+
+### Das brauchst du hier
+
+Wiederholt wird der Unterschied zwischen Standardsprache und Bildungssprache und zwischen Gesprochenem und Geschriebenem.
+
+### Passend wählen
+
+Ein Sprachregister ist die Art zu reden oder zu schreiben, die zu Gegenüber, Ort und Anlass passt. Wer jemandem
+fremd ist oder etwas Wichtiges will, redet förmlicher. Förmlich heißt nicht möglichst lang und geschraubt.
+
+### Netiquette
+
+Netiquette sind Regeln für höfliches Verhalten beim Schreiben im Netz. Man sieht das Gesicht des Gegenübers nicht,
+deshalb schreibt man freundlich und klar. Dauerhafte Großbuchstaben wirken wie Schreien.
+
 ## Gehört nicht dazu
 
 - Rechtschreibung von Fremdwörtern

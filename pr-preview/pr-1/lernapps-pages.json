@@ -81,6 +81,28 @@
       "competencies": [
         "jugendsprache"
       ]
+    },
+    {
+      "path": "register/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/standard-und-bildungssprache",
+        "deutsch/muendlich-und-schriftlich"
+      ]
+    },
+    {
+      "path": "register/passend-waehlen/",
+      "title": "Passend wählen",
+      "competencies": [
+        "sprachregister-waehlen"
+      ]
+    },
+    {
+      "path": "register/netiquette/",
+      "title": "Netiquette",
+      "competencies": [
+        "netiquette"
+      ]
     }
   ]
 }
