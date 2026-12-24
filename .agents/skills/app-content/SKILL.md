@@ -5,59 +5,73 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Plan: `.vibe/plans/01-deutsch-sprache-in-gebrauch.md`. Auftrag: lernapps/apps#1494 (gemeinsame Regeln des Epics in
+#488, Spiegel in `docs/konzepte/epic/` des Branches `konzepte/deutsch` von lernapps/app-templates).
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Deutsch als Muttersprache; Orientierung ist die Lernlandkarte Deutsch (`strand: deutsch/sprache`). Keine
+Klassenstufe in Titeln, Texten oder README. Vorwissen: Sprachen vergleichen, Wortfeld und mehrdeutige Wörter,
+gesprochene und geschriebene Sprache, Sprachebenen, Gesprächsregeln (nur in Wiederholungen).
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+| Kapitel (Ordner) | Baustein | Seiten |
+|---|---|---|
+| `herkunft` | `erbwort-lehnwort-fremdwort` | `erbwort-lehnwort-fremdwort`, `fremdwoerter-erkennen` |
+| `wandel` | `bedeutungswandel` | `frueher-und-heute`, `art-des-wandels` |
+| `naehe` | `naehe-und-distanzsprache` | `medium-und-haltung`, `kreuzfaelle` |
+| `jugend` | `jugendsprache` | `merkmale`, `uebersetzen` |
+| `register` | `sprachregister-waehlen`, `netiquette` | `passend-waehlen`, `netiquette` |
+| `missverstaendnis` | `kommunikationsmodell` | `modell`, `ursachen` |
+
+Jedes Kapitel beginnt mit `wiederholung` (`recap`).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Seite: `einstieg` (Frage zum Ausprobieren, dann die Antwort), Erklärung (`regel`/`beispiel`, Gegenbeispiel,
+typischer Fehler als Kasten „Merke“), `uebung` (von erkennen über anwenden bis offen). Mindestens vier Übungen,
+nicht alle derselben Art. Das letzte Blatt jedes Kapitels endet mit `open-task` mit Prüfpunkten und Musterlösung.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+„du“; einfache Sprache. Verwendet: Erbwort, Lehnwort, Fremdwort, Herkunft, Bedeutungswandel (Erweiterung,
+Verengung, Verbesserung, Verschlechterung, Übertragung), Steckbrief, Regler, Schalter, Nähe, Distanz (die
+Fachwörter „Nähesprache“, „Distanzsprache“, „konzeptionell mündlich/schriftlich“ nur nennen), Register,
+Jugendsprache, Standardsprache, Netiquette, Sender, Nachricht, Empfänger. Nomen (nicht Substantiv).
+Jugendsprache ist eine Varietät mit Funktion (Zugehörigkeit, Abgrenzung, Spiel), nie Fehler oder Witz. Aufgaben
+fragen, wozu und wann ein Ausdruck passt, nicht ob er „richtig“ ist. Keine belasteten Wörter (z. B. Weib, Dirne),
+keine abwertenden Beispiele, keine echten Personen oder Marken.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- Einstieg: `single-choice` mit 4 Optionen.
+- Begriffe und Regeln: `matching`, `multiple-choice`, `true-false`.
+- `Wortnetz`, Modus `steckbrief` (Kapitel herkunft, wandel): Daten `src/data/steckbriefe.yaml`.
+- `Regler` (naehe, jugend, register): Daten `src/data/regler-*.yaml`.
+- `Kommunikationsmodell` (missverstaendnis): Daten `src/data/gespraeche.yaml`.
+- Offen: `open-task`.
+
+Optionen: immer 4 bei `single-choice`; die richtige steht an wechselnder Stelle (ein Test prüft die Verteilung).
+Ablenker stammen aus demselben Wort, Satz oder Text. Die Rückmeldung nennt Probe oder Merkmal, nie die Lösung.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Keine Bilder. Die Komponenten zeichnen Steckbrief, Zeitleiste, Regler und Modell mit den Farben der Runtime.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+- Herkunft und Bedeutungswandel: DWDS, Etymologisches Wörterbuch nach W. Pfeifer (`https://www.dwds.de/wb/<Wort>`).
+  Nur Wörter mit dort eindeutiger Herkunft. Umstrittenes bleibt draußen.
+- Nähe und Distanz: K. Ulrich, M. Michalak (2019), „Konzeptionelle Mündlichkeit – Konzeptionelle
+  Schriftlichkeit“, lesen.bayern.de, nach Koch und Oesterreicher.
+- Schreibung: Amtliches Regelwerk und Wörterverzeichnis.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `src/app.yaml` eintragen; Daten als Datensätze in
+`src/data/`; Komponenten nur kopieren oder erweitern; `scope` je Seite; `npx --no -- lernapps check`; Commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+None yet.
