@@ -212,8 +212,9 @@ Je Seite (Einstieg · Wechsel · Ertrag):
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Ja, die anderen Seiten folgen diesem Muster. (Orchestrator für den Creator: Keks-Ablenker als echte Fehlschlüsse; spätere Runden entscheiden die Gruppe am Wort selbst, Grenzfälle wie Büro, Computer; Rückmeldung nennt das Merkmal.)
 - [ ] Kapitel herkunft: fremdwoerter-erkennen mit offener Aufgabe
 - [ ] Kapitel wandel: Wiederholung, frueher-und-heute, art-des-wandels mit Steckbrieffeld wandel
 - [ ] Komponente Regler (Kopie) mit Polpaar naehe-distanz; Kapitel naehe: Wiederholung, medium-und-haltung, kreuzfaelle

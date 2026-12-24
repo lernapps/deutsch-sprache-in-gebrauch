@@ -134,16 +134,16 @@ blocks:
         id: keks-warum
         text: "Warum ist „Keks“ ein Lehnwort und kein Fremdwort?"
         options:
-          - text: Es kommt aus dem Englischen.
+          - text: Weil es aus dem Englischen kommt, und englische Wörter sind immer Lehnwörter.
             correct: false
-            info: "Auch Fremdwörter kommen aus anderen Sprachen. Das allein unterscheidet nicht."
-          - text: Es ist sehr kurz.
+            info: "Denk an „Team“: Es kommt auch aus dem Englischen und ist fremd geblieben."
+          - text: Weil es im Duden steht.
             correct: false
-            info: "Die Länge sagt nichts über die Herkunft."
-          - text: Man sagt es schon sehr lange.
+            info: "Im Duden stehen Erbwörter, Lehnwörter und Fremdwörter."
+          - text: Weil jedes Wort, das man mit K schreibt, ein Lehnwort ist.
             correct: false
-            info: "Alter allein reicht nicht: Frag, ob man ihm die Fremde noch anmerkt."
-          - text: Es kam aus dem Englischen und wird heute wie ein deutsches Wort gesprochen und verändert.
+            info: "„Kind“ schreibt man mit K, und es wurde nicht geliehen."
+          - text: Weil es aus dem Englischen kam und heute wie ein deutsches Wort gesprochen und verändert wird.
             correct: true
             info: "Aus englisch „cakes“ wurde „Keks“ mit der Mehrzahl „Kekse“."
         explanation: "Ein Lehnwort hat sich in Aussprache, Schreibung und Veränderung angepasst."

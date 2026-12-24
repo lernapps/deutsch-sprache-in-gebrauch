@@ -55,6 +55,13 @@ keine abwertenden Beispiele, keine echten Personen oder Marken.
 Optionen: immer 4 bei `single-choice`; die richtige steht an wechselnder Stelle (ein Test prüft die Verteilung).
 Ablenker stammen aus demselben Wort, Satz oder Text. Die Rückmeldung nennt Probe oder Merkmal, nie die Lösung.
 
+Gruppe entscheiden: Die Spur darf die Sprache nennen. Spätere Runden lassen die Gruppe am Wort selbst entscheiden,
+auch an Grenzfällen (Schreibung angepasst, Betonung oder Aussprache fremd, z. B. „Büro“, „Computer“); die
+Rückmeldung nennt das entscheidende Merkmal. Ablenker sind echte Fehlschlüsse („steht im Duden“, „englisch, also
+Lehnwort“), keine, die niemand glaubt. Absurde Sätze nur in generierten Übungen. Zweideutige Aufgaben nehmen beide
+Lesarten an oder werden eindeutig. Ein Begriff oder Werkzeug erscheint erst auf der Seite, die es einführt. Eigene
+Komponenten speichern nichts. Tatsachen sind an einer Quelle belegt.
+
 ## Figures
 
 Keine Bilder. Die Komponenten zeichnen Steckbrief, Zeitleiste, Regler und Modell mit den Farben der Runtime.
