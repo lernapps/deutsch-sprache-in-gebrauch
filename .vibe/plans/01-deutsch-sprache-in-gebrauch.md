@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: plan
+phase: code
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -150,8 +150,9 @@ muendlich-und-schriftlich, standard-und-bildungssprache, gespraechsregeln).
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator-Session (für den Creator), 2026-12-24: Ja zum Plan. Jugendsprache ist eine Varietät mit Funktion (Zugehörigkeit, Abgrenzung, Spiel), kein Fehler und kein Witz; keine schnell veraltenden oder abwertenden Beispiele; Aufgaben fragen wozu und wann ein Ausdruck passt, nicht ob er richtig ist; Beispiele vorsichtig datieren.
 
 ### Content method
 
