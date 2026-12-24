@@ -103,6 +103,25 @@
       "competencies": [
         "netiquette"
       ]
+    },
+    {
+      "path": "missverstaendnis/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/gespraechsregeln"
+    },
+    {
+      "path": "missverstaendnis/modell/",
+      "title": "Sender, Nachricht, Empfänger",
+      "competencies": [
+        "kommunikationsmodell"
+      ]
+    },
+    {
+      "path": "missverstaendnis/ursachen/",
+      "title": "Woran es liegt",
+      "competencies": [
+        "kommunikationsmodell"
+      ]
     }
   ]
 }

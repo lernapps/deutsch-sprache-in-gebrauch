@@ -89,6 +89,22 @@ fremd ist oder etwas Wichtiges will, redet förmlicher. Förmlich heißt nicht m
 Netiquette sind Regeln für höfliches Verhalten beim Schreiben im Netz. Man sieht das Gesicht des Gegenübers nicht,
 deshalb schreibt man freundlich und klar. Dauerhafte Großbuchstaben wirken wie Schreien.
 
+## Missverständnisse
+
+### Das brauchst du hier
+
+Wiederholt wird, dass man im Gespräch zuhört, ausreden lässt und nachfragt.
+
+### Sender, Nachricht, Empfänger
+
+Wer etwas sagt, ist der Sender. Was gesagt wird, ist die Nachricht. Wer es hört oder liest, ist der Empfänger.
+Ein Missverständnis entsteht, wenn der Empfänger etwas anderes versteht, als der Sender meint.
+
+### Woran es liegt
+
+Häufige Ursachen sind ein mehrdeutiges Wort, fehlendes Vorwissen, Ton und Körpersprache, eine unvollständige
+Nachricht und nicht zuhören. Nachfragen und genau sprechen verhindern viele davon.
+
 ## Gehört nicht dazu
 
 - Rechtschreibung von Fremdwörtern
