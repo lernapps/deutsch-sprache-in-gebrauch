@@ -1,0 +1,124 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Umschalten üben
+description: Gleicher Inhalt, andere Fassung.
+competencies: [naehe-und-distanzsprache]
+scope: |
+  Derselbe Inhalt lässt sich nah oder fern sagen. Beim Umschreiben ändert man Anrede, Wortwahl und Satzbau, nicht den
+  Inhalt. Laut und Schrift, nah und fern, kommen in allen Kombinationen vor.
+blocks:
+  - type: section
+    id: einstieg
+    title: Die Nachrichten im Radio
+    blocks:
+      - type: text
+        text: |
+          Im Radio hörst du: „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uhr.“ Rate, wie nah das ist.
+      - type: single-choice
+        id: radio-raten
+        text: "Wie ist die Radionachricht?"
+        options:
+          - text: laut und nah
+            correct: false
+            info: "Sie redet nicht wie mit Freunden."
+          - text: Schrift und fern
+            correct: false
+            info: "Du hörst sie, sie ist laut."
+          - text: laut und fern
+            correct: true
+            info: "Sie wird gesprochen, klingt aber wie ein Bericht."
+          - text: Schrift und nah
+            correct: false
+            info: "Weder das eine noch das andere."
+        explanation: "Laut kann fern sein. So ein Fall heißt Kreuzfall."
+  - type: section
+    id: regel
+    title: Umschreiben
+    blocks:
+      - type: text
+        text: |
+          **Nah:** „sorry, kann nicht, hab noch mathe 😩“
+
+          **Fern:** „Leider kann ich nicht kommen, weil ich noch Mathematik lernen muss.“
+      - type: note
+        title: "Merke: Der Inhalt bleibt, die Form ändert sich"
+        blocks:
+          - type: text
+            text: |
+              Ändere Anrede, Wortwahl und Satzbau. Lass den Grund und die Tatsache stehen. „Fern“ heißt nicht
+              „möglichst lang und geschraubt“.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: regler-einordnen
+        component: Regler
+        props:
+          modus: einordnen
+          polpaar: naehe-distanz
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-naehe }
+          texte: { data: regler-texte }
+          anzahl: 4
+        examples:
+          accepted:
+            - answer: { werte: [5, 1, 4, 2] }
+              seed: 1
+          rejected:
+            - answer: { werte: [3, 3, 3, 3] }
+              seed: 1
+      - type: single-choice
+        id: geschraubt
+        text: "Du willst höflich an eine Lehrerin schreiben. Welche Fassung passt?"
+        options:
+          - text: "„Hiermit erlaube ich mir, Ihnen höflichst die ergebene Mitteilung zu unterbreiten, dass meinerseits eine Verhinderung vorliegt.“"
+            correct: false
+            info: "Viel zu geschraubt: Höflich heißt nicht möglichst lang."
+          - text: "„hey, bin raus 😅“"
+            correct: false
+            info: "Zu nah für eine Lehrerin."
+          - text: "„Liebe Frau Berg, ich kann heute leider nicht kommen, weil ich krank bin.“"
+            correct: true
+            info: "Anrede, ganzer Satz, Grund, ohne Schnörkel."
+          - text: "„Komm nicht. Krank.“"
+            correct: false
+            info: "Wörter fehlen und die Anrede auch."
+        explanation: "Passend heißt: fern genug und doch klar."
+      - type: multiple-choice
+        id: zieht-zu-distanz
+        text: "Welche Änderungen machen „hab Stress, komm nich“ förmlicher?"
+        options:
+          - text: "„Ich habe“ statt „hab“"
+            correct: true
+            info: "Die volle Form zieht zu Distanz."
+          - text: "„nicht“ statt „nich“"
+            correct: true
+            info: "Die volle Form zieht zu Distanz."
+          - text: "Ein Emoji dazusetzen"
+            correct: false
+            info: "Ein Emoji zieht zur Nähe."
+          - text: "„Boah“ davorsetzen"
+            correct: false
+            info: "„Boah“ ist ein Ausruf wie beim Reden."
+        explanation: "Volle Formen und ganze Sätze ziehen zur Distanz."
+  - type: section
+    id: offen
+    title: Schreib um
+    blocks:
+      - type: open-task
+        id: chat-zum-brief
+        task: |
+          Aus dem Chat: „hey, das fahrrad ist kaputt, komm später, sry 🙈“. Schreib daraus eine Nachricht an deine
+          Trainerin oder deinen Trainer. Schreib danach dieselbe Nachricht noch einmal wie an eine beste Freundin. Nenne
+          zwei Stellen, die du geändert hast, und warum.
+        points:
+          - text: Die Nachricht an die Trainerin oder den Trainer hat eine Anrede und ganze Sätze.
+            source: /naehe/medium-und-haltung/#regel
+          - text: Der Grund (Fahrrad kaputt) und das Späterkommen stehen in beiden Fassungen.
+            source: /naehe/kreuzfaelle/#regel
+          - text: Du nennst zwei geänderte Stellen und begründest mit „weil“.
+            kind: form
+        solution: |
+          An den Trainer: „Hallo Herr Kaya, mein Fahrrad ist kaputt, deshalb komme ich später. Entschuldigung.“
+          An die Freundin: „hey, rad kaputt, komm später 🙈“. Geändert habe ich die Anrede („Hallo Herr Kaya“), weil er
+          kein Freund ist, und die volle Form „ich komme“, weil eine Nachricht an ihn förmlicher sein soll.

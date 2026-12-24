@@ -1,0 +1,121 @@
+# K-13 Regler: Äußerungen mit Stufe (1 = Nähe, 5 = Distanz), Schalter Laut/Schrift und Merkmalen.
+- botschaft: verspaetung
+  stufe: 1
+  schalter: Schrift
+  text: "Im Chat: bin gleich da, der dino hat meinen bus gegessen 🙈"
+  zuLinks: Emoji, kleine Buchstaben, kein „ich“ und ein Scherz
+  zuRechts: "-"
+- botschaft: verspaetung
+  stufe: 2
+  schalter: Laut
+  text: "Am Telefon zum Freund: Hey, ich komm später, mein Bus ist weg."
+  zuLinks: „Hey“ und „komm“ ohne „e“
+  zuRechts: ein ganzer Satz
+- botschaft: verspaetung
+  stufe: 3
+  schalter: Laut
+  text: "Zu einer Mitschülerin: Ich komme ein bisschen später, mein Bus ist ausgefallen."
+  zuLinks: „ein bisschen“
+  zuRechts: ein ganzer Satz
+- botschaft: verspaetung
+  stufe: 4
+  schalter: Schrift
+  text: "Als Nachricht an den Trainer: Ich komme leider später, weil mein Bus ausgefallen ist."
+  zuLinks: "-"
+  zuRechts: „leider“, ein Nebensatz mit „weil“
+- botschaft: verspaetung
+  stufe: 5
+  schalter: Schrift
+  text: "Im Brief an die Schulleitung: Leider verspätete ich mich, da mein Bus ausgefallen war."
+  zuLinks: "-"
+  zuRechts: „Leider verspätete ich mich“, „da“ und eine förmliche Form
+- botschaft: absage
+  stufe: 1
+  schalter: Laut
+  text: "Auf dem Schulhof: Nee, heute nich, hab Stress!"
+  zuLinks: „Nee“, „nich“ und ein abgekürzter Satz
+  zuRechts: "-"
+- botschaft: absage
+  stufe: 2
+  schalter: Schrift
+  text: "Im Chat: sorry, kann heute nicht, hab noch mathe 😩"
+  zuLinks: Emoji, kein „ich“, alles klein
+  zuRechts: ein Grund
+- botschaft: absage
+  stufe: 3
+  schalter: Laut
+  text: "Zum Nachbarn: Ich kann heute leider nicht, ich muss noch lernen."
+  zuLinks: "-"
+  zuRechts: „leider“, ein ganzer Satz
+- botschaft: absage
+  stufe: 4
+  schalter: Laut
+  text: "Bei der Vereinssitzung: Ich muss mich für heute entschuldigen, weil ich einen anderen Termin habe."
+  zuLinks: "-"
+  zuRechts: „mich entschuldigen“ und ein Nebensatz
+- botschaft: absage
+  stufe: 5
+  schalter: Schrift
+  text: "Im Brief an einen Verein: Hiermit teile ich Ihnen mit, dass ich an der Sitzung nicht teilnehmen kann."
+  zuLinks: "-"
+  zuRechts: „Hiermit“, „Ihnen“ und eine feste Formel
+- botschaft: fenster
+  stufe: 1
+  schalter: Laut
+  text: "Zum Bruder: Boah, mach ma zu, zieht!"
+  zuLinks: „Boah“, „ma“ und fehlendes „es“
+  zuRechts: "-"
+- botschaft: fenster
+  stufe: 2
+  schalter: Laut
+  text: "Zur Freundin: Kannst du kurz zumachen? Mir ist kalt."
+  zuLinks: „kurz“ und „du“
+  zuRechts: eine Frage
+- botschaft: fenster
+  stufe: 3
+  schalter: Laut
+  text: "Zu einem Kind, das du kaum kennst: Kannst du bitte das Fenster schließen? Es zieht."
+  zuLinks: „du“
+  zuRechts: „bitte“ und zwei ganze Sätze
+- botschaft: fenster
+  stufe: 4
+  schalter: Laut
+  text: "Zur Schulleiterin: Entschuldigen Sie, dürfte ich das Fenster schließen?"
+  zuLinks: "-"
+  zuRechts: „Entschuldigen Sie“ und „dürfte ich“
+- botschaft: fenster
+  stufe: 5
+  schalter: Laut
+  text: "Die Ansage im Zug: Wir bitten alle Fahrgäste, die Fenster während der Fahrt geschlossen zu halten."
+  zuLinks: "-"
+  zuRechts: „Wir bitten“, „Fahrgäste“ und ein langer Satz
+- botschaft: termin
+  stufe: 1
+  schalter: Schrift
+  text: "Im Chat: wann geht ihr? 🤔"
+  zuLinks: Emoji, kurz, „ihr“
+  zuRechts: "-"
+- botschaft: termin
+  stufe: 2
+  schalter: Laut
+  text: "Zu Freunden: Sag mal, wann geht's los?"
+  zuLinks: „Sag mal“ und „geht's“
+  zuRechts: eine Frage
+- botschaft: termin
+  stufe: 3
+  schalter: Laut
+  text: "Zu einem Kind, das du kaum kennst: Weißt du, wann das Treffen anfängt?"
+  zuLinks: „du“ und „anfängt“
+  zuRechts: ein ganzer Satz
+- botschaft: termin
+  stufe: 4
+  schalter: Schrift
+  text: "E-Mail an eine Lehrkraft: Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?"
+  zuLinks: "-"
+  zuRechts: Anrede, „könnten Sie“ und „stattfindet“
+- botschaft: termin
+  stufe: 5
+  schalter: Laut
+  text: "Amtliche Ansage: Hiermit wird bekannt gegeben, dass die Sitzung auf achtzehn Uhr festgesetzt ist."
+  zuLinks: "-"
+  zuRechts: „Hiermit wird bekannt gegeben“ und „festgesetzt“, niemand wird angeredet

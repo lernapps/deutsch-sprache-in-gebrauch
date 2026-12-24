@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Nähe und Distanz
+summary: Wie du sprichst und schreibst, hängt davon ab, wie nah du jemandem bist.
+pages: [wiederholung, medium-und-haltung, kreuzfaelle]

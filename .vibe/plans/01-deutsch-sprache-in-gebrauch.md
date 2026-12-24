@@ -217,7 +217,7 @@ Je Seite (Einstieg · Wechsel · Ertrag):
       Creator: Ja, die anderen Seiten folgen diesem Muster. (Orchestrator für den Creator: Keks-Ablenker als echte Fehlschlüsse; spätere Runden entscheiden die Gruppe am Wort selbst, Grenzfälle wie Büro, Computer; Rückmeldung nennt das Merkmal.)
 - [x] Kapitel herkunft: fremdwoerter-erkennen mit offener Aufgabe
 - [x] Kapitel wandel: Wiederholung, frueher-und-heute, art-des-wandels mit Steckbrieffeld wandel
-- [ ] Komponente Regler (Kopie) mit Polpaar naehe-distanz; Kapitel naehe: Wiederholung, medium-und-haltung, kreuzfaelle
+- [x] Komponente Regler (Kopie) mit Polpaar naehe-distanz; Kapitel naehe: Wiederholung, medium-und-haltung, kreuzfaelle
 - [ ] Kapitel jugend: Polpaar jugend-standard, merkmale, uebersetzen
 - [ ] Regler-Modus situation; Kapitel register: passend-waehlen, netiquette
 - [ ] Komponente Kommunikationsmodell; Kapitel missverstaendnis: modell, ursachen
