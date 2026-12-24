@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -25,6 +25,7 @@ Kinder füllen Steckbriefe zu Wörtern aus, ordnen Äußerungen auf Regler und S
 ## Key decisions
 
 - Archetyp Explainer, Format 2, `strand: deutsch/sprache`: Erklärseiten mit Übungen, so verlangt es das Issue.
+- Nähe/Distanz nach Koch und Oesterreicher, Darstellung: K. Ulrich, M. Michalak (2019), „Konzeptionelle Mündlichkeit – Konzeptionelle Schriftlichkeit“, lesen.bayern.de (gelesen). Medium getrennt von der Haltung; Kontinuum, keine zwei Fächer. Kindern „Nähe“ und „Distanz“ erklären, die Fachwörter nur nennen.
 - Creator: Die fachlichen und didaktischen Checkpoints beantwortet die Orchestrator-Session; Freigabe, Rechte, Stil der Mensch.
 
 ## Notes
@@ -107,9 +108,10 @@ muendlich-und-schriftlich, standard-und-bildungssprache, gespraechsregeln).
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator-Session (für den Creator), 2026-12-24: Ja zu allen drei Punkten: Steckbrief als Erweiterung von K-14 (Herkunft am DWDS geprüft, als Quelle im Content-Guide), Modus situation bei K-13 (erst klare Pole, dann Mischfälle), Kommunikationsmodell als eigene Komponente. Vor den Begriffen Nähe/Distanz eine verlässliche Darstellung öffnen; das Fachwort nur nennen.
 
 ### Answers
 
@@ -136,28 +138,55 @@ muendlich-und-schriftlich, standard-und-bildungssprache, gespraechsregeln).
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+Muster (jedes Kapitel von erkennen → anwenden → offen; Optionen stets 4, Lösungsstelle wechselt, ein Test prüft die Verteilung):
+- Einstiegsfrage (`single-choice`) zu Beginn jeder Seite, die Seite gibt danach die Antwort.
+- Sortieren/Zuordnen (`matching`, `multiple-choice`, `true-false` mit Begründung) für Begriffe und Regeln.
+- Komponentenaufgaben (generiert aus Daten) als Übungsvorrat.
+- `open-task` mit 2–5 Prüfpunkten und Musterlösung am Ende jedes Kapitels.
+
+Komponenten (Daten in `src/data/*.yaml`, alle Texte für Kinder als Props):
+- `Wortnetz` (K-14, Kopie) + Modus `steckbrief`: Kind liest am Wort und an einer Spur ab, was ins Feld gehört
+  (`herkunft`: Gruppe und Sprache; `wandel`: frühere Bedeutung oder Art). Prüft gegen die Wortliste; freie
+  Begründungen prüft es nicht. Wortliste nur mit am DWDS (Pfeifer) geprüften Wörtern.
+- `Regler` (K-13, Kopie) + Polpaare `naehe-distanz` (Schalter Laut/Schrift) und `jugend-standard`, neuer Modus
+  `situation`. Prüft Stufe (±1) und Schalter; eigene Texte prüft es nicht.
+- `Kommunikationsmodell` (neu): Dialog → Stelle und Ursache aus Listen; prüft gegen die Lösung der Aufgabe.
+  Kein Baustein kann drei Felder mit zwei Wahlen und Meldung dazu zeigen, daher eigene Komponente.
+
+Neue Kapitel: Ordner mit `chapter.yaml`, in `src/app.yaml` eintragen; neue Wörter/Dialoge als Datensätze.
+Voraussetzungen ohne eigene Seite: je eine Wiederholung am Kapitelanfang (max. 2 Aufgaben).
+
+Je Seite (Einstieg · Wechsel · Ertrag):
+1. erbwort-lehnwort-fremdwort: „Welches Wort kam nie von woanders?“ · Steckbrief + Sortieren · drei Gruppen erkannt
+2. fremdwoerter-erkennen: Wort mit fremder Endung finden · Merkmale, Hinweis-nicht-Beweis · offene Aufgabe Anglizismen
+3. frueher-und-heute: „toll“ hieß? · Zeitleiste, Zuordnen · Steckbrieffeld Wandel
+4. art-des-wandels: Vermutung zur Art · Fragen mehr/weniger, besser/schlechter, Bild · eigener Wandel beschreiben
+5. medium-und-haltung: Chat: gesprochen oder geschrieben? · erst Schalter, dann Regler · Einordnen
+6. kreuzfaelle: Radio-Nachrichten · beides zusammen · Chat↔Brief umschreiben
+7. merkmale-jugendsprache: Satz mit „mega“ · Merkmale finden, Regler · Merkmale benennen
+8. uebersetzen: übersetzen in beide Richtungen · wozu Jugendsprache · offene Aufgabe
+9. passend-waehlen: Regler selbst schieben (`situation`) · Fassung wählen · Register wählen
+10. netiquette: Was fehlt im Netz? · Regeln, Beiträge prüfen · Forenbeitrag höflich umschreiben
+11. modell: Maus-Dialog · drei Felder · Stelle finden
+12. ursachen: Ursachenliste · Kommunikationsmodell · Dialog umschreiben
+
 
 ## Code
 
@@ -177,12 +206,21 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Daten und Komponente Wortnetz (Kopie) mit Modus steckbrief, Musterseite herkunft/erbwort-lehnwort-fremdwort mit Wiederholung; zeigt: Steckbrief ausfüllen, sortieren, Rückmeldung mit Merkmal
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Kapitel herkunft: fremdwoerter-erkennen mit offener Aufgabe
+- [ ] Kapitel wandel: Wiederholung, frueher-und-heute, art-des-wandels mit Steckbrieffeld wandel
+- [ ] Komponente Regler (Kopie) mit Polpaar naehe-distanz; Kapitel naehe: Wiederholung, medium-und-haltung, kreuzfaelle
+- [ ] Kapitel jugend: Polpaar jugend-standard, merkmale, uebersetzen
+- [ ] Regler-Modus situation; Kapitel register: passend-waehlen, netiquette
+- [ ] Komponente Kommunikationsmodell; Kapitel missverstaendnis: modell, ursachen
+- [ ] Startseite, Glossar und Selbsteinschätzungen
+- [ ] Zwei Prüfer (Kind, Fachprüfung mit Regelwerk), Korrekturen, dann Fable-Prüfer, Korrekturen, Nachprüfung
+<!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
