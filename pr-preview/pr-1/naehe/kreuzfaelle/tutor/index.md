@@ -253,7 +253,7 @@ Im Radio hörst du: „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uh
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Ansage im Bahnhof: „Der Zug nach Köln verspätet sich.“ – Gesprochen, aber förmlich: ein Kreuzfall.
-  - ✗ Beim Essen zur Schwester: „Gib mal her!“ – Laut und nah: Das passt ohne Überkreuzen zusammen.
+  - ✗ Beim Abendessen sagst du zur Schwester: „Gib mal bitte her!“ – Laut und nah: Das passt ohne Überkreuzen zusammen.
   - ✗ Der Brief einer Behörde: „Wir bitten um Rückmeldung.“ – Schrift und fern: kein Überkreuzen.
   - ✗ Auf dem Sportplatz zum Freund: „Lauf, lauf!“ – Laut und nah.
 - Lösung: Die Ansage im Bahnhof: „Der Zug nach Köln verspätet sich.“

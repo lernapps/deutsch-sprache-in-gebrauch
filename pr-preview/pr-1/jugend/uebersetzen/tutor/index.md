@@ -84,7 +84,7 @@ die Lage förmlich ist.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ich bin sehr müde. – „lost“ hat mit Müdigkeit nichts zu tun.
-  - ✗ Ich habe etwas verloren. – Englisch „lost“ heißt verloren, hier ist aber gemeint: nicht zurechtkommen.
+  - ✗ Ich habe unterwegs etwas verloren. – Englisch „lost“ heißt verloren, hier ist aber gemeint: nicht zurechtkommen.
   - ✓ Ich weiß gerade gar nicht weiter. – „lost“ meint hier: ratlos, ohne Überblick.
   - ✗ Ich habe keine Lust. – Das klingt nur ähnlich.
 - Lösung: Ich weiß gerade gar nicht weiter.

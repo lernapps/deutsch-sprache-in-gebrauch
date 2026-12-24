@@ -181,7 +181,7 @@ stammen von einem noch älteren Wort ab, keines hat das andere geholt.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Weil es aus dem Englischen kam und heute wie ein deutsches Wort gesprochen und verändert wird. – Aus englisch „cakes“ wurde „Keks“ mit der Mehrzahl „Kekse“.
-  - ✗ Weil es aus dem Englischen kommt, und englische Wörter sind immer Lehnwörter. – Denk an „Team“: Es kommt auch aus dem Englischen und ist fremd geblieben.
+  - ✗ Weil es aus dem Englischen kommt, und alle Wörter aus dem Englischen sind nach einiger Zeit immer Lehnwörter. – Denk an „Team“: Es kommt auch aus dem Englischen und ist fremd geblieben.
   - ✗ Weil es im Duden steht. – Im Duden stehen Erbwörter, Lehnwörter und Fremdwörter.
   - ✗ Weil es kurz ist, nur eine Silbe hat und deshalb nicht mehr fremd sein kann. – Auch „Team“ ist kurz und trotzdem fremd.
 - Lösung: Weil es aus dem Englischen kam und heute wie ein deutsches Wort gesprochen und verändert wird.

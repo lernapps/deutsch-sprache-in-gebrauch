@@ -93,7 +93,7 @@ Ein Chat ist Schrift, oft sehr nah. Eine Rede ist laut, oft sehr fern. Frag imme
 - Aufgabe: Warum klingt die Chatnachricht wie Reden?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Weil man im Chat keine Buchstaben benutzt. – Die Nachricht besteht aus Buchstaben, sie ist geschrieben.
+  - ✗ Weil man im Chat gar keine richtigen Buchstaben benutzt. – Die Nachricht besteht aus Buchstaben, sie ist geschrieben.
   - ✗ Weil alle Chats laut vorgelesen werden. – Gelesen wird sie meist still.
   - ✓ Weil man so schreibt, wie man mit Vertrauten redet. – Locker, kurz, mit Scherz: so redet man, wenn man sich nahe ist.
   - ✗ Weil Schrift immer lockerer ist als Reden. – Ein Brief an ein Amt ist Schrift und sehr förmlich.

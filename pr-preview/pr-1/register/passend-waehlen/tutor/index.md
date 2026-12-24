@@ -215,7 +215,7 @@ Fern bedeutet klare, ganze Sätze mit Anrede. Je länger und verschlungener, des
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Weil man in einem Chat keine Fragen stellen darf. – Fragen sind im Chat ganz üblich.
   - ✓ Weil eine Lehrerin keine Freundin ist und die Klasse mitliest. – Wer mitliest und wie nah man sich ist, bestimmt das Register.
-  - ✗ Weil Chats immer so förmlich wie Briefe sein müssen. – Unter Freunden ist ein Chat sehr locker.
+  - ✗ Weil jeder Chat immer genauso förmlich wie ein Brief an ein Amt sein muss. – Unter Freunden ist ein Chat sehr locker.
   - ✗ Weil die Frage zu kurz ist, um höflich zu sein. – Kurz kann höflich sein, etwa „Entschuldigung, was ist auf?“.
 - Lösung: Weil eine Lehrerin keine Freundin ist und die Klasse mitliest.
 - Erklärung: Nicht das Medium allein, sondern Gegenüber und Mitleser entscheiden.

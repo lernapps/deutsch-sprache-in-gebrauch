@@ -97,7 +97,7 @@ dieser Empfänger? Dann liegt es am Empfänger.
   - ✗ Die Lehrerin hat zu leise gesprochen. – Jonas hat das Wort gehört, aber etwas anderes verstanden.
   - ✓ Jonas hat die Maus als Tier verstanden, die Lehrerin meinte das Gerät. – „Maus“ hat zwei Bedeutungen.
   - ✗ Jonas hat die Lehrerin nicht gesehen. – Das spielt hier keine Rolle.
-  - ✗ Jonas wollte absichtlich falsch verstehen. – Ein Missverständnis passiert meist ohne Absicht.
+  - ✗ Jonas wollte die Lehrerin absichtlich falsch verstehen, um die Klasse zum Lachen zu bringen. – Ein Missverständnis passiert meist ohne Absicht.
 - Lösung: Jonas hat die Maus als Tier verstanden, die Lehrerin meinte das Gerät.
 - Erklärung: Das Wort hat zwei Bedeutungen.
 - Link: [../?via=tutor#maus-raten](../?via=tutor#maus-raten)
@@ -137,7 +137,7 @@ dieser Empfänger? Dann liegt es am Empfänger.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Jonas hätte gar nicht zuhören dürfen. – Zuhören ist richtig.
   - ✓ Das Wort „Maus“ hat zwei Bedeutungen, und die Lehrerin hat nicht gesagt, welche. – Auch Sender und Nachricht können der Grund sein.
-  - ✗ Die Lehrerin ist immer schuld, weil sie spricht. – Auch das wäre zu einfach.
+  - ✗ Die Lehrerin ist in jedem Fall allein schuld, weil bei jedem Gespräch der Sender verantwortlich ist. – Auch das wäre zu einfach.
   - ✗ Eine Maus kann nicht in die Schule. – Das erklärt das Missverständnis nicht.
 - Lösung: Das Wort „Maus“ hat zwei Bedeutungen, und die Lehrerin hat nicht gesagt, welche.
 - Erklärung: Ein Missverständnis hat selten nur eine Ursache bei einer Person.

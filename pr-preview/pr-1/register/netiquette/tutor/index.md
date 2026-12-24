@@ -129,7 +129,7 @@ Was du einer Person nicht ins Gesicht sagen würdest, schreib ihr auch nicht. Ei
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Du liest erst alle Antworten und schreibst nichts Doppeltes. – Die Antwort steht schon da.
-  - ✗ Du schreibst sofort „Freitag“, damit du schnell bist. – Das steht schon da, es macht den Verlauf nur länger.
+  - ✗ Du schreibst sofort noch einmal „Freitag“, damit du auch mitgeholfen hast. – Das steht schon da, es macht den Verlauf nur länger.
   - ✗ Du schreibst „Lies doch selbst!“ – Das ist schroff und hilft nicht.
   - ✗ Du schreibst alles groß, damit man es findet. – Das wirkt wie Schreien.
 - Lösung: Du liest erst alle Antworten und schreibst nichts Doppeltes.
@@ -143,7 +143,7 @@ Was du einer Person nicht ins Gesicht sagen würdest, schreib ihr auch nicht. Ei
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Du leitest es nicht weiter und sagst, dass das den Mitschüler bloßstellt. – Stell niemanden bloß.
   - ✗ Du leitest es nur an drei enge Freunde weiter. – Auch von dort verbreitet es sich.
-  - ✗ Du leitest es weiter und schreibst dazu „nicht lachen“. – Das Foto ist trotzdem unterwegs.
+  - ✗ Du leitest es an die ganze Klasse weiter und schreibst freundlich „bitte nicht lachen“ dazu. – Das Foto ist trotzdem unterwegs.
   - ✗ Du leitest es weiter, weil du es nicht selbst gemacht hast. – Weiterleiten verbreitet es genauso.
 - Lösung: Du leitest es nicht weiter und sagst, dass das den Mitschüler bloßstellt.
 - Erklärung: Was andere bloßstellt, gibt man nicht weiter.
@@ -154,7 +154,7 @@ Was du einer Person nicht ins Gesicht sagen würdest, schreib ihr auch nicht. Ei
 - Aufgabe: Im Forum schreibt jemand nur: „Falsch. Rechne nochmal.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Alles gut, denn es kommt kein Schimpfwort vor. – Höflichkeit ist mehr als keine Schimpfwörter.
+  - ✗ Alles gut, denn es kommt kein Schimpfwort und auch keine Beleidigung darin vor. – Höflichkeit ist mehr als keine Schimpfwörter.
   - ✓ Es kritisiert die Sache, aber ohne Gruß und Grund wirkt es schroff. – Die Person wird nicht beleidigt, hilfreich ist es trotzdem kaum.
   - ✗ Es ist eine Beleidigung der Person. – Über die Person steht dort nichts.
   - ✗ Es ist zu förmlich für ein Forum. – Förmlich wäre das Gegenteil: Anrede und ganze Sätze.

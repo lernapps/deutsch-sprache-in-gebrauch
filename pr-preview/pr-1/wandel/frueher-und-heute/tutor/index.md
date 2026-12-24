@@ -88,7 +88,7 @@ woher die neue kommt.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ sehr arm an Geld – Arm sein gehört erst später dazu. Ursprünglich geht es um einen Ort.
-  - ✗ krank im Bett – Von Krankheit war nicht die Rede. Ursprünglich geht es um einen Ort.
+  - ✗ krank und lange Zeit im Bett liegend – Von Krankheit war nicht die Rede. Ursprünglich geht es um einen Ort.
   - ✗ müde von der Arbeit – Ursprünglich geht es nicht um Arbeit, sondern um einen Ort.
   - ✓ in der Fremde, fern von zu Hause – Das alte Wort hängt mit „Land“ zusammen: im anderen Land.
 - Lösung: in der Fremde, fern von zu Hause
@@ -118,7 +118,7 @@ woher die neue kommt.
 - Aufgabe: Ben sagt: „Minister heißt eigentlich Diener. Wer damit ein Regierungsmitglied meint, liegt falsch.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ben hat recht, weil die älteste Bedeutung immer gilt. – Dann dürfte „elend“ nur „in der Fremde“ heißen.
+  - ✗ Ben hat recht, denn bei jedem Wort gilt für immer die allerälteste Bedeutung. – Dann dürfte „elend“ nur „in der Fremde“ heißen.
   - ✓ Die heutige Bedeutung ist richtig, die alte erklärt nur, woher sie kommt. – Wörter meinen, was die Sprechenden heute damit meinen.
   - ✗ Beide Bedeutungen gelten heute gleich viel, man darf frei wählen. – Heute versteht kaum jemand „Diener“, wenn du „Minister“ sagst.
   - ✗ Die heutige Bedeutung ist nur ein Fehler, an den man sich gewöhnt hat. – Bedeutungswandel ist kein Fehler.
@@ -131,7 +131,7 @@ woher die neue kommt.
 - Aufgabe: In einem sehr alten Text steht: „Er war mir auf der Reise ein treuer Geselle.“ Was ist hier mit „Geselle“ gemeint?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ ein Handwerker nach der Lehre – Das ist die heutige Bedeutung. Der Text ist alt.
+  - ✗ ein Handwerker, der seine Lehre beendet hat – Das ist die heutige Bedeutung. Der Text ist alt.
   - ✓ ein Gefährte, der mit einem unterwegs ist – Früher war ein Geselle jemand, mit dem man Unterkunft und Weg teilte.
   - ✗ ein Lehrling, der noch nichts kann – Vom Lernen steht nichts im Satz.
   - ✗ ein Gasthaus am Weg – Ein Geselle ist eine Person.

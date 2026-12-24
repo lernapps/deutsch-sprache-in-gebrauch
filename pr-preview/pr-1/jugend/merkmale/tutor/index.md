@@ -90,7 +90,7 @@ Jugendsprache hat Aufgaben: Sie zeigt, wer **dazugehört**, **grenzt ab** (etwa 
 - Aufgabe: Was bewirkt „mega“ in „Die Party war mega laut!“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Es nennt den Ort der Party. – „mega“ sagt nichts darüber, wo gefeiert wurde.
+  - ✗ Es nennt den Ort, an dem es war. – „mega“ sagt nichts darüber, wo gefeiert wurde.
   - ✓ Es verstärkt, wie laut es war. – „mega laut“ heißt „sehr, sehr laut“.
   - ✗ Es macht die Party kleiner. – Eher das Gegenteil: Es macht etwas größer.
   - ✗ Es fragt nach der Party. – Der Satz ist ein Ausruf, keine Frage.
@@ -203,7 +203,7 @@ Jugendsprache hat Aufgaben: Sie zeigt, wer **dazugehört**, **grenzt ab** (etwa 
 - Aufgabe: Jonas redet auf dem Schulhof so: „Das Spiel war übelst krass!“, bei der Großmutter aber: „Das Spiel war sehr spannend.“ Warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Weil er bei der Großmutter das richtige Deutsch nachholt, das er auf dem Schulhof nicht kann. – Er kann beides und wählt.
+  - ✗ Weil er bei der Großmutter endlich das richtige Deutsch nachholt, das er auf dem Schulhof nicht kann. – Er kann beides und wählt.
   - ✓ Weil er auf dem Schulhof zur Gruppe gehören will und bei der Großmutter verstanden werden will. – Er wählt, was zu den Zuhörern passt.
   - ✗ Weil die Jugendsprache nur auf dem Schulhof erlaubt ist. – Es geht nicht um ein Verbot, sondern um Passen.
   - ✗ Weil er die Großmutter nicht leiden kann. – Verständlich reden ist freundlich.
@@ -216,7 +216,7 @@ Jugendsprache hat Aufgaben: Sie zeigt, wer **dazugehört**, **grenzt ab** (etwa 
 - Aufgabe: Mia will sich um ein Praktikum bewerben und übt: „Also ich fand euren Laden schon immer mega.“ Welcher Rat passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Lass den Satz so. Jugendsprache ist kein Fehler, also passt sie überall.“ – Kein Fehler heißt nicht: überall passend.
+  - ✗ „Lass den Satz so. Jugendsprache ist kein falsches Deutsch, also passt sie überall und zu jedem Anlass.“ – Kein Fehler heißt nicht: überall passend.
   - ✗ „Sag nie wieder „mega“, das ist falsches Deutsch.“ – Unter Freunden passt das Wort gut.
   - ✓ „Sag hier lieber: Ihr Betrieb gefällt mir schon lange. Mit Freunden kannst du „mega“ sagen.“ – Sie wechselt die Sprechweise mit der Situation.
   - ✗ „Sag es lauter, dann wirkt es höflicher.“ – Die Lautstärke ändert die Wortwahl nicht.
@@ -244,7 +244,7 @@ Jugendsprache hat Aufgaben: Sie zeigt, wer **dazugehört**, **grenzt ab** (etwa 
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Jugendwörter ändern sich: Was einmal neu war, klingt später alt. – Jede Generation hat eigene Wörter.
   - ✗ Früher gab es noch keine Jugendsprache. – Der Opa hatte eben eigene Wörter.
-  - ✗ Das Wort war falsch und ist deshalb verschwunden. – Verschwinden heißt nicht, dass es falsch war.
+  - ✗ Das Wort war damals falsches Deutsch und ist deshalb wieder ganz verschwunden. – Verschwinden heißt nicht, dass es falsch war.
   - ✗ Der Opa spricht eine andere Sprache als du. – Es ist Deutsch, nur mit anderen Wörtern.
 - Lösung: Jugendwörter ändern sich: Was einmal neu war, klingt später alt.
 - Erklärung: Jugendsprache ändert sich schnell.
