@@ -83,8 +83,8 @@ Im Radio hörst du: „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uh
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ laut und nah – Sie redet nicht wie mit Freunden.
   - ✗ Schrift und fern – Du hörst sie, sie ist laut.
-  - ✓ laut und fern – Sie wird gesprochen, klingt aber wie ein Bericht.
   - ✗ Schrift und nah – Weder das eine noch das andere.
+  - ✓ laut und fern – Sie wird gesprochen, klingt aber wie ein Bericht.
 - Lösung: laut und fern
 - Erklärung: Laut kann fern sein. So ein Fall heißt Kreuzfall.
 - Link: [../?via=tutor#radio-raten](../?via=tutor#radio-raten)

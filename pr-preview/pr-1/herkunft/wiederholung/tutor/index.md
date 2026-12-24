@@ -58,3 +58,4 @@ Kurztest: Welches Wort ist mit „Nacht“ verwandt, obwohl es anders aussieht?
 - lateinisch „nox“ ✓: Die beiden stammen von einem gemeinsamen uralten Wort ab.
 - deutsch „Nachricht“: „Nachricht“ gehört zu „nach“.
 - französisch „soir“: „soir“ heißt Abend und kommt von einem anderen Wort.
+- deutsch „Wacht“: „Wacht“ gehört zu „wachen“.

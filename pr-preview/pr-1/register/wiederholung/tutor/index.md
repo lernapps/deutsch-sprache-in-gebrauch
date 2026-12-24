@@ -57,3 +57,4 @@ Kurztest: Welcher Satz passt in ein Sachbuch?
 - „Bienen sammeln Nektar und bestäuben dabei Blüten.“ ✓: Klar, genau und für alle lesbar.
 - „Bienen, die sind voll fleißig, ey.“: Das klingt nach Reden in der Gruppe.
 - „Na, die Biene halt, du weißt schon.“: Das sagt man im Gespräch, nicht im Sachbuch.
+- „Boah, Bienen, mega!“: Das ist ein Ausruf in der Gruppe.

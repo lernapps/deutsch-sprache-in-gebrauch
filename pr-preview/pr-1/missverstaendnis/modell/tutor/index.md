@@ -82,8 +82,8 @@ Wo kann es kippen?:
 - Aufgabe: Was ist passiert?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Jonas hat die Maus als Tier verstanden, die Lehrerin meinte das Gerät. – „Maus“ hat zwei Bedeutungen.
   - ✗ Die Lehrerin hat zu leise gesprochen. – Jonas hat das Wort gehört, aber anders gemeint verstanden.
+  - ✓ Jonas hat die Maus als Tier verstanden, die Lehrerin meinte das Gerät. – „Maus“ hat zwei Bedeutungen.
   - ✗ Jonas hat die Lehrerin nicht gesehen. – Das spielt hier keine Rolle.
   - ✗ Jonas wollte absichtlich falsch verstehen. – Ein Missverständnis passiert meist ohne Absicht.
 - Lösung: Jonas hat die Maus als Tier verstanden, die Lehrerin meinte das Gerät.
@@ -132,8 +132,8 @@ Wo kann es kippen?:
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Warum magst du Brot? – Das klärt nicht, was zu tun ist.
-  - ✓ Bis wann brauchst du es? – Die Zeit fehlte in der Nachricht.
   - ✗ Hast du Hunger? – Das klärt den Auftrag nicht.
+  - ✓ Bis wann brauchst du es? – Die Zeit fehlte in der Nachricht.
   - ✗ Ist Brot gesund? – Das hat mit dem Auftrag nichts zu tun.
 - Lösung: Bis wann brauchst du es?
 - Erklärung: Eine gute Nachfrage holt, was in der Nachricht fehlt.

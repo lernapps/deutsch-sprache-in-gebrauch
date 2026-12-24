@@ -55,3 +55,4 @@ Kurztest: Welcher Satz ist in Standardsprache?
 - „Ich habe die Hausaufgabe nicht verstanden.“ ✓: Klare Wörter, die alle verstehen.
 - „Ich check die HA null.“: Das ist eine lockere Gruppensprache.
 - „Die Aufgabenstellung entzog sich meinem Verständnis.“: Das ist sehr förmliche Bildungssprache.
+- „Niederschlag ist zu verzeichnen.“: Das ist sehr förmliche Bildungssprache.

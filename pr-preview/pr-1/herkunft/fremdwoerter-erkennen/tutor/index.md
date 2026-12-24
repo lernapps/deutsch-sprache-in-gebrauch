@@ -123,8 +123,8 @@ am Ende, wie im Französischen („bureau“). Prüfe deshalb alle vier Stellen,
 - Aufgabe: Die Spur sagt: „Das Wort Handy ist nur im Deutschen üblich. Auf Englisch heißt das Telefon ‚mobile phone‘.“ Was heißt das für das Merkmal „sieht englisch aus“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es täuscht ein bisschen: Englisch aussehen heißt nicht, dass Engländer das Wort so benutzen. – Das Wort sieht englisch aus, wurde aber in Deutschland so verwendet.
   - ✗ Es ist ein Beweis: Alles, was englisch aussieht, kommt aus England. – Lies die Spur noch einmal: Wie nennen Engländer das Telefon?
+  - ✓ Es täuscht ein bisschen: Englisch aussehen heißt nicht, dass Engländer das Wort so benutzen. – Das Wort sieht englisch aus, wurde aber in Deutschland so verwendet.
   - ✗ Es ist egal: „Handy“ ist ein Erbwort. – Ein Erbwort stammt von den Vorfahren des Deutschen. „Handy“ ist erst wenige Jahrzehnte alt.
   - ✗ Es ist falsch: „Handy“ sieht ganz deutsch aus. – Sprich es: Man sagt „Händi“, das „a“ klingt englisch.
 - Lösung: Es täuscht ein bisschen: Englisch aussehen heißt nicht, dass Engländer das Wort so benutzen.

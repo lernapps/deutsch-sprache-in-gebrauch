@@ -87,8 +87,8 @@ Was du einer Person nicht ins Gesicht sagen würdest, schreib ihr auch nicht.
 - Aufgabe: Wie wirkt eine Nachricht nur in Großbuchstaben mit drei Fragezeichen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ wie ein Flüstern – Große Buchstaben fallen auf, sie sind das Gegenteil von leise.
   - ✓ wie ein Schreien oder Drängeln – Viele lesen das als laut und ungeduldig.
+  - ✗ wie ein Flüstern – Große Buchstaben fallen auf, sie sind das Gegenteil von leise.
   - ✗ wie ein Brief an ein Amt – Ein Amtsbrief ist förmlich und normal geschrieben.
   - ✗ genau wie jede andere Nachricht – Die Form ändert, wie es klingt.
 - Lösung: wie ein Schreien oder Drängeln

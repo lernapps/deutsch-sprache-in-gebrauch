@@ -84,9 +84,9 @@ Eine kurze Frage klärt oft alles. Niemand muss sich dafür schämen.
 - Aufgabe: Warum kann „ok.“ so wirken?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Weil man beim Schreiben den Ton nicht hört. – Ohne Stimme liest Noah den Punkt selbst als kühl.
   - ✗ Weil „ok“ ein englisches Wort ist. – Die Sprache ändert nichts am Ton.
   - ✗ Weil Noah nicht lesen kann. – Er hat die Nachricht gelesen.
-  - ✓ Weil man beim Schreiben den Ton nicht hört. – Ohne Stimme liest Noah den Punkt selbst als kühl.
   - ✗ Weil „ok“ immer Ärger bedeutet. – Meist heißt es einfach: einverstanden.
 - Lösung: Weil man beim Schreiben den Ton nicht hört.
 - Erklärung: Ton und Körpersprache fehlen in der Schrift.

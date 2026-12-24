@@ -89,8 +89,8 @@ woher die neue kommt.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ sehr arm an Geld – Arm sein gehört erst später dazu. Ursprünglich geht es um einen Ort.
   - ✗ krank im Bett – Von Krankheit war nicht die Rede. Ursprünglich geht es um einen Ort.
-  - ✓ in der Fremde, fern von zu Hause – Das alte Wort hängt mit „Land“ zusammen: im anderen Land.
   - ✗ müde von der Arbeit – Ursprünglich geht es nicht um Arbeit, sondern um einen Ort.
+  - ✓ in der Fremde, fern von zu Hause – Das alte Wort hängt mit „Land“ zusammen: im anderen Land.
 - Lösung: in der Fremde, fern von zu Hause
 - Erklärung: Wer fern von zu Hause leben musste, hatte es schwer. Daraus wurde die heutige Bedeutung „große Not“.
 - Link: [../?via=tutor#elend-frueher](../?via=tutor#elend-frueher)

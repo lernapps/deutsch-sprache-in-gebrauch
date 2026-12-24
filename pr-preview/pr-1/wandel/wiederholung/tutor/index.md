@@ -54,3 +54,4 @@ Kurztest: „Das Schloss klemmt.“ Was ist gemeint?
 - der Verschluss an einer Tür ✓: Ein Verschluss kann klemmen.
 - ein großes Gebäude für Könige: Ein Gebäude klemmt nicht.
 - ein Ritter: „Schloss“ heißt nicht „Ritter“.
+- eine Farbe: Eine Farbe kann nicht klemmen.

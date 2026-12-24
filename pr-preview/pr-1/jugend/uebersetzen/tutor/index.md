@@ -179,10 +179,10 @@ die Lage förmlich ist.
 - Aufgabe: In eurer Gruppe: Wie sagst du „Das Konzert war sehr gut“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Konzert war übelst nice. – Verstärker und ein englisches Wort: typisch Gruppe.
   - ✗ Die Veranstaltung verlief überaus angenehm. – Sehr förmlich, das klingt nach Bericht.
   - ✗ Das Konzert war gut. – Verständlich, aber Standardsprache, ohne Gruppenzeichen.
   - ✗ Ich habe dem Konzert beigewohnt. – Sehr förmlich und sagt nicht, wie es war.
+  - ✓ Das Konzert war übelst nice. – Verstärker und ein englisches Wort: typisch Gruppe.
 - Lösung: Das Konzert war übelst nice.
 - Erklärung: Die Gruppensprache verstärkt gern und nimmt Wörter, die die Gruppe kennt.
 - Link: [../?via=tutor#rueckweg](../?via=tutor#rueckweg)

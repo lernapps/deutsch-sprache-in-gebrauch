@@ -184,8 +184,8 @@ Jugendsprache hat Aufgaben: Sie zeigt, wer **dazugehört**, **grenzt ab** (etwa 
 - Aufgabe: Jonas redet auf dem Schulhof so: „Das Spiel war übelst krass!“, bei der Großmutter aber: „Das Spiel war sehr spannend.“ Warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Weil er auf dem Schulhof zur Gruppe gehören will und bei der Großmutter verstanden werden will. – Er wählt, was zu den Zuhörern passt.
   - ✗ Weil er bei der Großmutter das richtige Deutsch nachholt, das er auf dem Schulhof nicht kann. – Er kann beides und wählt.
+  - ✓ Weil er auf dem Schulhof zur Gruppe gehören will und bei der Großmutter verstanden werden will. – Er wählt, was zu den Zuhörern passt.
   - ✗ Weil die Jugendsprache nur auf dem Schulhof erlaubt ist. – Es geht nicht um ein Verbot, sondern um Passen.
   - ✗ Weil er die Großmutter nicht leiden kann. – Verständlich reden ist freundlich.
 - Lösung: Weil er auf dem Schulhof zur Gruppe gehören will und bei der Großmutter verstanden werden will.

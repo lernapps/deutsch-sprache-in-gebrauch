@@ -102,9 +102,9 @@ stammen von einem noch älteren Wort ab, keines hat das andere geholt.
 - Aufgabe: Welches Wort haben die Deutschen aus dem Lateinischen geholt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Küche – „Küche“ kommt von lateinisch „coquina“.
   - ✗ Herz – „Herz“ sieht lateinisch „cor“ nicht sehr ähnlich und wurde nicht von dort geholt: Die beiden sind nur sehr ferne Verwandte.
   - ✗ Mutter – „Mutter“ ähnelt lateinisch „mater“, ist aber nur verwandt, nicht geliehen.
-  - ✓ Küche – „Küche“ kommt von lateinisch „coquina“.
   - ✗ Sonne – „Sonne“ ist germanisch und hat keine lateinische Vorlage.
 - Lösung: Küche
 - Erklärung: „Küche“ klingt ganz deutsch und kam doch aus dem Lateinischen. Solche Wörter nennt man Lehnwörter.
@@ -164,9 +164,9 @@ stammen von einem noch älteren Wort ab, keines hat das andere geholt.
 - Aufgabe: Lea sagt: „Nase (lateinisch „nasus“) und Pforte (lateinisch „porta“) sind beide Lehnwörter, sie sehen ja lateinisch aus.“ Die Spur: „Pforte“ hat man aus „porta“ geholt. „Nase“ und „nasus“ stammen von gemeinsamen Vorfahren. Hat Lea recht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nein. Nur „Pforte“ ist geliehen, „Nase“ ist ein Erbwort. – Verwandte Wörter sehen ähnlich aus, ohne dass eines vom anderen geholt wurde.
   - ✗ Ja. Ähnliche Wörter bedeuten, dass das Deutsche sie geholt hat. – Ähnlich kann auch heißen: gemeinsame Vorfahren.
   - ✗ Nein. Nur „Nase“ ist geliehen, „Pforte“ ist ein Erbwort. – Lies die Spur: Welches Wort hat man aus „porta“ geholt?
+  - ✓ Nein. Nur „Pforte“ ist geliehen, „Nase“ ist ein Erbwort. – Verwandte Wörter sehen ähnlich aus, ohne dass eines vom anderen geholt wurde.
   - ✗ Ja. Beide sehen lateinisch aus, also sind beide Fremdwörter. – Ein Fremdwort erkennt man an Aussprache oder Schreibung, nicht an der Ähnlichkeit.
 - Lösung: Nein. Nur „Pforte“ ist geliehen, „Nase“ ist ein Erbwort.
 - Erklärung: „Pforte“ ist ein Lehnwort, „Nase“ ein Erbwort.
@@ -177,10 +177,10 @@ stammen von einem noch älteren Wort ab, keines hat das andere geholt.
 - Aufgabe: Warum ist „Keks“ ein Lehnwort und kein Fremdwort?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Weil es aus dem Englischen kam und heute wie ein deutsches Wort gesprochen und verändert wird. – Aus englisch „cakes“ wurde „Keks“ mit der Mehrzahl „Kekse“.
   - ✗ Weil es aus dem Englischen kommt, und englische Wörter sind immer Lehnwörter. – Denk an „Team“: Es kommt auch aus dem Englischen und ist fremd geblieben.
   - ✗ Weil es im Duden steht. – Im Duden stehen Erbwörter, Lehnwörter und Fremdwörter.
   - ✗ Weil jedes Wort, das man mit K schreibt, ein Lehnwort ist. – „Kind“ schreibt man mit K, und es wurde nicht geliehen.
-  - ✓ Weil es aus dem Englischen kam und heute wie ein deutsches Wort gesprochen und verändert wird. – Aus englisch „cakes“ wurde „Keks“ mit der Mehrzahl „Kekse“.
 - Lösung: Weil es aus dem Englischen kam und heute wie ein deutsches Wort gesprochen und verändert wird.
 - Erklärung: Ein Lehnwort hat sich in Aussprache, Schreibung und Veränderung angepasst.
 - Link: [../?via=tutor#keks-warum](../?via=tutor#keks-warum)

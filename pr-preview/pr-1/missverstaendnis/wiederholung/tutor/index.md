@@ -54,3 +54,4 @@ Kurztest: Was hilft, wenn du etwas nicht verstanden hast?
 - nachfragen ✓: Nachfragen klärt, bevor etwas schiefgeht.
 - einfach raten: Raten führt leicht zu Fehlern.
 - schweigen und hoffen: Dann erfährt niemand, dass etwas fehlt.
+- dazwischenreden: Wer dazwischenredet, hört nicht zu.

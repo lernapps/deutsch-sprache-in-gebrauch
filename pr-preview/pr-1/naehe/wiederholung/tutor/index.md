@@ -54,3 +54,4 @@ Kurztest: Welcher Satz klingt am meisten nach Reden?
 - „Na ja, weißt du, das war echt blöd.“ ✓: „Na ja“ und „weißt du“ hört man vor allem beim Reden.
 - „Das Ergebnis war enttäuschend.“: Ein klarer, kurzer Satz, wie man ihn schreibt.
 - „Der Vorfall wurde gemeldet.“: Das klingt wie ein Bericht.
+- „Die Sitzung wird eröffnet.“: Das sagt man förmlich bei einem Treffen.

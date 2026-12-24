@@ -84,8 +84,8 @@ Fern bedeutet klare, ganze Sätze mit Anrede. Je länger und verschlungener, des
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Na, alles fit?“ – Das ist eine Anrede unter Vertrauten.
   - ✗ „Yo!“ – Das sagt man in der Gruppe.
-  - ✓ „Guten Morgen, Frau Sommer.“ – Höflich, mit Namen, ohne zu lang zu sein.
   - ✗ „Ich erlaube mir, Ihnen ehrerbietigst einen guten Morgen zu entbieten.“ – Geschraubt: So redet niemand.
+  - ✓ „Guten Morgen, Frau Sommer.“ – Höflich, mit Namen, ohne zu lang zu sein.
 - Lösung: „Guten Morgen, Frau Sommer.“
 - Erklärung: Passend ist höflich und natürlich.
 - Link: [../?via=tutor#anrede-raten](../?via=tutor#anrede-raten)
