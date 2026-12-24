@@ -1,0 +1,104 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Früher und heute
+description: Wörter behalten ihre Form und ändern ihre Bedeutung.
+competencies: [bedeutungswandel]
+scope: |
+  Bei einem Bedeutungswandel bleibt das Wort gleich, aber es bedeutet heute etwas anderes als früher. „Elend“ hieß
+  früher „in der Fremde“, heute „große Not“. Die neue Bedeutung ist nicht falsch: Sprache ändert sich.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Wort, zwei Zeiten
+    blocks:
+      - type: text
+        text: |
+          Ein Wort kann seit Jahrhunderten gleich klingen und doch etwas anderes meinen. Rate, was „Elend“ vor langer
+          Zeit hieß:
+      - type: single-choice
+        id: elend-frueher
+        text: Was bedeutete „elend“ vor sehr langer Zeit?
+        options:
+          - text: sehr arm an Geld
+            correct: false
+            info: "Arm sein gehört erst später dazu. Ursprünglich geht es um einen Ort."
+          - text: krank im Bett
+            correct: false
+            info: "Von Krankheit war nicht die Rede. Ursprünglich geht es um einen Ort."
+          - text: in der Fremde, fern von zu Hause
+            correct: true
+            info: "Das alte Wort hängt mit „Land“ zusammen: im anderen Land."
+          - text: müde von der Arbeit
+            correct: false
+            info: "Ursprünglich geht es nicht um Arbeit, sondern um einen Ort."
+        explanation: "Wer fern von zu Hause leben musste, hatte es schwer. Daraus wurde die heutige Bedeutung „große Not“."
+  - type: section
+    id: regel
+    title: Gleiches Wort, neuer Sinn
+    blocks:
+      - type: definition
+        term: Bedeutungswandel
+        explanation: "Ein Wort bleibt gleich, aber seine Bedeutung ändert sich mit der Zeit."
+      - type: timeline
+        events:
+          - { date: 750, label: "um 750", title: "„elend“: aus der Fremde kommend" }
+          - { date: 1050, label: "seit dem 11. Jahrhundert", title: "auch: bedürftig, unglücklich" }
+          - { date: 2000, label: "heute", title: "arm, in großer Not" }
+      - type: table
+        caption: Zwei Beispiele
+        header: ["Wort", "früher, dann heute"]
+        rows:
+          - ["Herberge", "Lager für ein Heer, heute einfaches Gasthaus"]
+          - ["Geselle", "Mitbewohner im Saal, heute Handwerker nach der Lehre"]
+      - type: note
+        title: "Merke: Die alte Bedeutung ist nicht die richtige"
+        blocks:
+          - type: text
+            text: |
+              Niemand muss heute „Herberge“ als Heerlager verstehen. Sprache ändert sich. Die alte Bedeutung erklärt nur,
+              woher die neue kommt.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: frueher-heute-paare
+        text: "Früher und heute: Welche alte Bedeutung gehört zu welchem Wort?"
+        pairs:
+          - { left: "Mut", right: "Seele, Stimmung, Gefühl" }
+          - { left: "Minister", right: "Diener, Untergebener" }
+          - { left: "Zimmer", right: "Bauholz" }
+          - { left: "Knecht", right: "Junge, junger Mann, Held" }
+        explanation: "Die Wörter gibt es noch, aber sie meinen heute etwas anderes."
+        hint: "Überlege, was mit der heutigen Bedeutung zu tun haben könnte, etwa die Form oder die Aufgabe."
+      - type: ordering
+        id: kopf-weg
+        text: "So wurde aus dem Trinkgefäß „Kopf“ dein Kopf. Bring die Bedeutungen in die Reihenfolge von früher nach heute."
+        items:
+          - Becher zum Trinken
+          - Gefäß in Form einer Schale
+          - Hirnschale, der obere Teil des Schädels
+          - Haupt, der ganze Kopf
+        explanation: "Die runde Form hat das Wort vom Becher zum Schädel und dann zum ganzen Haupt gebracht."
+        hint: "Überlege: Was ähnelt zuerst einem Becher, der Schädel oben oder der ganze Kopf?"
+      - type: true-false
+        id: alte-richtig
+        text: "Heute benutzt man „Herberge“ falsch, denn es heißt eigentlich „Heerlager“."
+        answer: false
+        explanation: "Die heutige Bedeutung ist genauso richtig. Die alte erklärt nur die Herkunft."
+      - type: multiple-choice
+        id: wandel-finden
+        text: "Welche Wörter haben eine neue Bedeutung bekommen?"
+        options:
+          - text: Geselle
+            correct: true
+            info: "Früher Mitbewohner, heute Handwerker nach der Lehre."
+          - text: Herberge
+            correct: true
+            info: "Früher Heerlager, heute einfaches Gasthaus."
+          - text: Vater
+            correct: false
+            info: "„Vater“ meint heute wie früher den Vater."
+          - text: Hand
+            correct: false
+            info: "„Hand“ meint heute wie früher die Hand."
+        explanation: "Manche Wörter ändern ihre Bedeutung, viele bleiben gleich."

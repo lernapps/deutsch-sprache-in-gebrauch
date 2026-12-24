@@ -52,6 +52,7 @@ export interface Steckbrief {
     merkmal: string;
   };
   wandel?: {
+    spur: string;
     frueher: string;
     /** Zwei frühere Bedeutungen, die falsch sind, aber zu diesem Wort passen könnten. */
     falsch: string[];
@@ -440,6 +441,7 @@ const steckbrief: Modus = {
     const frueher = z.mische([w.frueher, ...w.falsch]);
     return leer({
       ...grund,
+      spur: w.spur,
       heute: w.heute,
       felder: [
         {
@@ -478,7 +480,8 @@ const steckbrief: Modus = {
   describe(task, p) {
     const felder = task.felder ?? [];
     const zeile = (f: Feld) => `${f.name} ${f.optionen.map((o) => o.name).join(", ")}.`;
-    const extra = task.spur ?? (task.heute ? `${text(p.texte, "netz.steckbrief.heute")} ${task.heute}` : "");
+    const heute = task.heute ? ` ${text(p.texte, "netz.steckbrief.heute")} ${task.heute}` : "";
+    const extra = `${task.spur ?? ""}${heute}`;
     return {
       task: `${task.auftrag} ${extra} ${felder.map(zeile).join(" ")}`,
       solution: [

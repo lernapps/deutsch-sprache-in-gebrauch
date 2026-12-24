@@ -55,3 +55,7 @@
   text: "Lies die Spur noch einmal: Welche Sprache wird dort genannt?"
 - id: netz.steckbrief.falsch.sprache-keine
   text: Die Spur nennt andere Sprachen nur zum Vergleich. Sagt sie, dass eine davon „{wort}“ geliefert hat?
+- id: netz.steckbrief.falsch.frueher
+  text: "Lies die Spur noch einmal: Welche Bedeutung passt zu dem, was sie über „{wort}“ zeigt?"
+- id: netz.steckbrief.falsch.art
+  text: "Vergleiche früher und heute. Meint „{wort}“ mehr Dinge oder weniger? Klingt es besser oder schlechter? Steckt ein Bild dahinter (Ähnlichkeit)?"

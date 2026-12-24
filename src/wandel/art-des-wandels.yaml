@@ -1,0 +1,127 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fünf Arten des Wandels
+description: Erweiterung, Verengung, Verbesserung, Verschlechterung, Übertragung.
+competencies: [bedeutungswandel]
+scope: |
+  Ein Wort kann heute mehr Dinge meinen als früher (Erweiterung) oder weniger (Verengung), besser oder schlechter
+  klingen (Verbesserung, Verschlechterung) oder wegen einer Ähnlichkeit auf etwas anderes übertragen sein
+  (Übertragung).
+blocks:
+  - type: section
+    id: einstieg
+    title: Besser oder schlechter?
+    blocks:
+      - type: text
+        text: |
+          Früher und heute kannst du vergleichen. Was sich verändert, sagt dir die Art des Wandels. Rate zuerst:
+      - type: single-choice
+        id: minister-raten
+        text: "„Minister“ hieß früher „Diener“, heute ist es jemand in der Regierung. Wie klingt das Wort heute?"
+        options:
+          - text: genauso wie früher
+            correct: false
+            info: "Ein Mitglied der Regierung hat ein hohes Amt, ein Diener nicht."
+          - text: angesehener als früher
+            correct: true
+            info: "Aus dem Diener wurde jemand mit hohem Amt."
+          - text: schlechter als früher
+            correct: false
+            info: "Ein hohes Amt gilt als etwas Gutes."
+          - text: Man kann es nicht vergleichen.
+            correct: false
+            info: "Doch: Frag, ob heute mehr oder weniger Achtung mitschwingt."
+        explanation: "Wenn ein Wort angesehener klingt als früher, nennt man das Verbesserung."
+  - type: section
+    id: regel
+    title: Fünf Fragen
+    blocks:
+      - type: definition
+        term: Erweiterung
+        explanation: "Das Wort meint heute mehr als früher. „fertig“: früher „bereit zur Fahrt“, heute bei allem, was bereit oder zu Ende ist."
+      - type: definition
+        term: Verengung
+        explanation: "Das Wort meint heute weniger als früher. „Mut“: früher jede Stimmung, heute nur Kühnheit."
+      - type: single-choice
+        id: welche-frage
+        text: "Du willst wissen, ob ein Wandel eine Verengung ist. Welche Frage stellst du?"
+        options:
+          - text: Meint das Wort heute weniger Dinge als früher?
+            correct: true
+            info: "Verengung heißt: Das Wort meint heute weniger."
+          - text: Klingt das Wort heute höflicher als früher?
+            correct: false
+            info: "Das fragt nach Verbesserung oder Verschlechterung."
+          - text: Sieht das neue Ding dem alten ähnlich?
+            correct: false
+            info: "Das fragt nach Übertragung."
+          - text: Kommt das Wort aus einer anderen Sprache?
+            correct: false
+            info: "Das fragt nach der Herkunft, nicht nach dem Wandel."
+        explanation: "Verengung: heute weniger Dinge als früher."
+      - type: definition
+        term: Verbesserung
+        explanation: "Das Wort klingt heute angesehener. „Minister“: früher Diener, heute Regierungsmitglied."
+      - type: definition
+        term: Verschlechterung
+        explanation: "Das Wort klingt heute geringer. „Knecht“: früher auch Held, heute Diener oder Unfreier."
+      - type: definition
+        term: Übertragung
+        explanation: "Wegen einer Ähnlichkeit bekommt ein Wort etwas Neues zu meinen. „Kopf“: früher „Becher“, heute das Haupt, wegen der Form."
+      - type: note
+        title: "Merke: Ein Bild geht vor"
+        blocks:
+          - type: text
+            text: |
+              Steckt eine Ähnlichkeit dahinter (Form, Aussehen), ist es eine Übertragung, auch wenn das Wort jetzt mehr
+              Dinge meint.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: art-zuordnen
+        text: Welche Art des Wandels ist es?
+        pairs:
+          - { left: "„Schlange“: früher nur das Tier, heute auch wartende Menschen hintereinander", right: Übertragung }
+          - { left: "„List“: früher Wissen und Klugheit, heute Täuschung", right: Verschlechterung }
+          - { left: "„Ritter“: früher Reiter, später ein angesehener Stand", right: Verbesserung }
+          - { left: "„Leiche“: früher jeder Körper, heute nur ein toter Körper", right: Verengung }
+        explanation: "Die Fragen sind: mehr oder weniger, besser oder schlechter, oder ein Bild?"
+      - type: vue-component
+        id: steckbrief-wandel
+        component: Wortnetz
+        props:
+          modus: steckbrief
+          feld: wandel
+          netze:
+            data: steckbriefe-wandel
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: ["Knecht, der auf die Pferde aufpasst", "verbesserung"]
+              seed: 1
+          rejected:
+            - answer: ["Koch am Königshof", "verbesserung"]
+              seed: 1
+  - type: section
+    id: offen
+    title: Dein Wandel
+    blocks:
+      - type: open-task
+        id: eigener-wandel
+        task: |
+          Die Wörter „teilen“ und „folgen“ benutzt du heute auch im Netz. Wähle eins. Schreib, was es früher und was es
+          heute meint und welche Art des Wandels es ist. Begründe mit „weil“.
+        points:
+          - text: Du nennst, was das Wort früher meinte, und was es heute im Netz meint.
+            source: /wandel/frueher-und-heute/#regel
+          - text: Du nennst eine Art des Wandels aus den fünf.
+            source: /wandel/art-des-wandels/#regel
+          - text: Du begründest mit „weil“, woran du die Art erkennst.
+            kind: form
+        solution: |
+          Beispiel: „folgen“ hieß zuerst, hinter jemandem herzugehen. Heute kannst du im Netz jemandem „folgen“, also
+          seine Beiträge sehen, ohne zu gehen. Das ist eine Übertragung, weil das Bild vom Hinterhergehen auf das Netz
+          passt. Auch „Erweiterung“ ist möglich, weil „folgen“ jetzt mehr Dinge meint. Wichtig ist, dass deine
+          Begründung zur Art passt.

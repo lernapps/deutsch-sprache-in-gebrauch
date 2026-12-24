@@ -46,6 +46,7 @@ const props = defineProps<{
       satz?: string;
       herkunft?: { art: "erbwort" | "lehnwort" | "fremdwort"; sprache: string; spur: string; merkmal: string };
       wandel?: {
+        spur: string;
         frueher: string;
         falsch: string[];
         heute: string;

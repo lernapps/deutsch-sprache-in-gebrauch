@@ -3,6 +3,7 @@
 import { expect, test } from "vite-plus/test";
 import { parse } from "yaml";
 import netzeRoh from "../data/steckbriefe.yaml?raw";
+import wandelRoh from "../data/steckbriefe-wandel.yaml?raw";
 import meldungen from "../data/meldungen.yaml?raw";
 import { check, describe, generate, reason, solution, wrong, type Netz, type Props } from "./Wortnetz.ts";
 
@@ -49,4 +50,42 @@ test("steckbrief: Lösung richtig, falsche Antwort mit Meldung, alle Gruppen kom
       }
   }
   for (const g of Object.values(gruppen)) expect(g).toBeGreaterThan(150);
+});
+
+const wandelNetze: Netz[] = parse(wandelRoh);
+const wandel: Props = { modus: "steckbrief", feld: "wandel", netze: wandelNetze, texte: parse(meldungen) };
+const ARTEN = ["erweiterung", "verengung", "verbesserung", "verschlechterung", "uebertragung"];
+
+test("Wandel: jede Art mit mindestens drei Wörtern, drei verschiedene frühere Bedeutungen", () => {
+  expect(new Set(wandelNetze.map((n) => n.id)).size).toBe(wandelNetze.length);
+  for (const art of ARTEN)
+    expect(wandelNetze.filter((n) => n.steckbrief?.wandel?.art === art).length).toBeGreaterThanOrEqual(3);
+  for (const n of wandelNetze) {
+    const w = n.steckbrief?.wandel;
+    expect(new Set([w?.frueher, ...(w?.falsch ?? [])]).size).toBe(3);
+  }
+});
+
+test("steckbrief wandel: Lösung richtig, jede andere Wahl falsch mit Meldung, alle Arten kommen vor", () => {
+  const arten: Record<string, number> = {};
+  const stellen = new Set<number>();
+  for (let seed = 1; seed <= 600; seed++) {
+    const task = generate(seed, wandel);
+    expect(check(task, solution(task))).toBe(true);
+    expect(check(task, wrong(task))).toBe(false);
+    fertig(describe(task, wandel, "de").task);
+    fertig(describe(task, wandel, "de").solution);
+    const [frueher, art] = solution(task) as [string, string];
+    arten[art] = (arten[art] ?? 0) + 1;
+    stellen.add(task.felder?.[0]?.optionen.findIndex((o) => o.id === frueher) ?? -1);
+    for (const o of task.felder?.[0]?.optionen ?? [])
+      for (const a of ARTEN) {
+        const richtig = o.id === frueher && a === art;
+        expect(check(task, [o.id, a])).toBe(richtig);
+        if (!richtig) fertig(reason(task, [o.id, a], wandel));
+      }
+  }
+  expect(stellen.size).toBe(3);
+  expect(Object.keys(arten)).toHaveLength(5);
+  for (const g of Object.values(arten)) expect(g).toBeGreaterThan(80);
 });
