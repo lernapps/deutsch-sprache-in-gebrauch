@@ -129,7 +129,7 @@ Was du einer Person nicht ins Gesicht sagen würdest, schreib ihr auch nicht.
 
 - Aufgabe: Bau aus den Teilen einen freundlichen Forenbeitrag.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. „Hallo zusammen,“, 2. „ich habe eine Frage zur Aufgabe 3.“, 3. „Ich verstehe den zweiten Schritt nicht. Kann mir jemand helfen?“, 4. „Danke und viele Grüße!“
+- Lösung: 1. „Hallo zusammen,“, 2. „ich habe eine Frage zur dritten Aufgabe.“, 3. „Ich verstehe den zweiten Schritt nicht. Kann mir jemand helfen?“, 4. „Danke und viele Grüße!“
 - Erklärung: Gruß, Anliegen, Problem, Dank.
 - Tipp der App: Womit beginnt und womit endet ein Beitrag?
 - Link: [../?via=tutor#beitrag-bauen](../?via=tutor#beitrag-bauen)
