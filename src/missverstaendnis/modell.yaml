@@ -17,12 +17,12 @@ blocks:
         id: maus-raten
         text: Was ist passiert?
         options:
-          - text: Jonas hat die Maus als Tier verstanden, die Lehrerin meinte das Gerät.
-            correct: true
-            info: "„Maus“ hat zwei Bedeutungen."
           - text: Die Lehrerin hat zu leise gesprochen.
             correct: false
             info: "Jonas hat das Wort gehört, aber anders gemeint verstanden."
+          - text: Jonas hat die Maus als Tier verstanden, die Lehrerin meinte das Gerät.
+            correct: true
+            info: "„Maus“ hat zwei Bedeutungen."
           - text: Jonas hat die Lehrerin nicht gesehen.
             correct: false
             info: "Das spielt hier keine Rolle."
@@ -87,12 +87,12 @@ blocks:
           - text: Warum magst du Brot?
             correct: false
             info: "Das klärt nicht, was zu tun ist."
-          - text: Bis wann brauchst du es?
-            correct: true
-            info: "Die Zeit fehlte in der Nachricht."
           - text: Hast du Hunger?
             correct: false
             info: "Das klärt den Auftrag nicht."
+          - text: Bis wann brauchst du es?
+            correct: true
+            info: "Die Zeit fehlte in der Nachricht."
           - text: Ist Brot gesund?
             correct: false
             info: "Das hat mit dem Auftrag nichts zu tun."

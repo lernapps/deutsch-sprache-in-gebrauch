@@ -22,3 +22,6 @@ blocks:
       - text: ein Ritter
         correct: false
         info: „Schloss“ heißt nicht „Ritter“.
+      - text: "eine Farbe"
+        correct: false
+        info: "Eine Farbe kann nicht klemmen."

@@ -22,3 +22,6 @@ blocks:
       - text: schweigen und hoffen
         correct: false
         info: Dann erfährt niemand, dass etwas fehlt.
+      - text: "dazwischenreden"
+        correct: false
+        info: "Wer dazwischenredet, hört nicht zu."

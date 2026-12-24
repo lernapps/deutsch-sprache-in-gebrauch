@@ -23,12 +23,12 @@ blocks:
           - text: "„Yo!“"
             correct: false
             info: "Das sagt man in der Gruppe."
-          - text: "„Guten Morgen, Frau Sommer.“"
-            correct: true
-            info: "Höflich, mit Namen, ohne zu lang zu sein."
           - text: "„Ich erlaube mir, Ihnen ehrerbietigst einen guten Morgen zu entbieten.“"
             correct: false
             info: "Geschraubt: So redet niemand."
+          - text: "„Guten Morgen, Frau Sommer.“"
+            correct: true
+            info: "Höflich, mit Namen, ohne zu lang zu sein."
         explanation: "Passend ist höflich und natürlich."
   - type: section
     id: regel

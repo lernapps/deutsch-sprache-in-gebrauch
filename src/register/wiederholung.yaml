@@ -27,3 +27,6 @@ blocks:
       - text: „Na, die Biene halt, du weißt schon.“
         correct: false
         info: Das sagt man im Gespräch, nicht im Sachbuch.
+      - text: "„Boah, Bienen, mega!“"
+        correct: false
+        info: "Das ist ein Ausruf in der Gruppe."

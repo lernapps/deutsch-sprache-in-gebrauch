@@ -24,12 +24,12 @@ blocks:
           - text: krank im Bett
             correct: false
             info: "Von Krankheit war nicht die Rede. Ursprünglich geht es um einen Ort."
-          - text: in der Fremde, fern von zu Hause
-            correct: true
-            info: "Das alte Wort hängt mit „Land“ zusammen: im anderen Land."
           - text: müde von der Arbeit
             correct: false
             info: "Ursprünglich geht es nicht um Arbeit, sondern um einen Ort."
+          - text: in der Fremde, fern von zu Hause
+            correct: true
+            info: "Das alte Wort hängt mit „Land“ zusammen: im anderen Land."
         explanation: "Wer fern von zu Hause leben musste, hatte es schwer. Daraus wurde die heutige Bedeutung „große Not“."
   - type: section
     id: regel

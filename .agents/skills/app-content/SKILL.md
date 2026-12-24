@@ -52,7 +52,8 @@ keine abwertenden Beispiele, keine echten Personen oder Marken.
 - `Kommunikationsmodell` (missverstaendnis): Daten `src/data/gespraeche.yaml`.
 - Offen: `open-task`.
 
-Optionen: immer 4 bei `single-choice`; die richtige steht an wechselnder Stelle (ein Test prüft die Verteilung).
+Optionen: immer 4 bei `single-choice`; die richtige steht an wechselnder Stelle. Die Laufzeit
+mischt je Aufgabe fest, die Quellreihenfolge ist also nicht die angezeigte: nach dem Build in `_site/` nachsehen.
 Ablenker stammen aus demselben Wort, Satz oder Text. Die Rückmeldung nennt Probe oder Merkmal, nie die Lösung.
 
 Gruppe entscheiden: Die Spur darf die Sprache nennen. Spätere Runden lassen die Gruppe am Wort selbst entscheiden,

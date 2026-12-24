@@ -21,15 +21,15 @@ blocks:
         id: rate-latein
         text: Welches Wort haben die Deutschen aus dem Lateinischen geholt?
         options:
+          - text: Küche
+            correct: true
+            info: "„Küche“ kommt von lateinisch „coquina“."
           - text: Herz
             correct: false
             info: "„Herz“ sieht lateinisch „cor“ nicht sehr ähnlich und wurde nicht von dort geholt: Die beiden sind nur sehr ferne Verwandte."
           - text: Mutter
             correct: false
             info: "„Mutter“ ähnelt lateinisch „mater“, ist aber nur verwandt, nicht geliehen."
-          - text: Küche
-            correct: true
-            info: "„Küche“ kommt von lateinisch „coquina“."
           - text: Sonne
             correct: false
             info: "„Sonne“ ist germanisch und hat keine lateinische Vorlage."
@@ -117,15 +117,15 @@ blocks:
         id: lea-hat-recht
         text: "Lea sagt: „Nase (lateinisch „nasus“) und Pforte (lateinisch „porta“) sind beide Lehnwörter, sie sehen ja lateinisch aus.“ Die Spur: „Pforte“ hat man aus „porta“ geholt. „Nase“ und „nasus“ stammen von gemeinsamen Vorfahren. Hat Lea recht?"
         options:
-          - text: "Nein. Nur „Pforte“ ist geliehen, „Nase“ ist ein Erbwort."
-            correct: true
-            info: "Verwandte Wörter sehen ähnlich aus, ohne dass eines vom anderen geholt wurde."
           - text: "Ja. Ähnliche Wörter bedeuten, dass das Deutsche sie geholt hat."
             correct: false
             info: "Ähnlich kann auch heißen: gemeinsame Vorfahren."
           - text: "Nein. Nur „Nase“ ist geliehen, „Pforte“ ist ein Erbwort."
             correct: false
             info: "Lies die Spur: Welches Wort hat man aus „porta“ geholt?"
+          - text: "Nein. Nur „Pforte“ ist geliehen, „Nase“ ist ein Erbwort."
+            correct: true
+            info: "Verwandte Wörter sehen ähnlich aus, ohne dass eines vom anderen geholt wurde."
           - text: "Ja. Beide sehen lateinisch aus, also sind beide Fremdwörter."
             correct: false
             info: "Ein Fremdwort erkennt man an Aussprache oder Schreibung, nicht an der Ähnlichkeit."
@@ -134,6 +134,9 @@ blocks:
         id: keks-warum
         text: "Warum ist „Keks“ ein Lehnwort und kein Fremdwort?"
         options:
+          - text: Weil es aus dem Englischen kam und heute wie ein deutsches Wort gesprochen und verändert wird.
+            correct: true
+            info: "Aus englisch „cakes“ wurde „Keks“ mit der Mehrzahl „Kekse“."
           - text: Weil es aus dem Englischen kommt, und englische Wörter sind immer Lehnwörter.
             correct: false
             info: "Denk an „Team“: Es kommt auch aus dem Englischen und ist fremd geblieben."
@@ -143,9 +146,6 @@ blocks:
           - text: Weil jedes Wort, das man mit K schreibt, ein Lehnwort ist.
             correct: false
             info: "„Kind“ schreibt man mit K, und es wurde nicht geliehen."
-          - text: Weil es aus dem Englischen kam und heute wie ein deutsches Wort gesprochen und verändert wird.
-            correct: true
-            info: "Aus englisch „cakes“ wurde „Keks“ mit der Mehrzahl „Kekse“."
         explanation: "Ein Lehnwort hat sich in Aussprache, Schreibung und Veränderung angepasst."
       - type: multiple-choice
         id: fremdwoerter-im-satz

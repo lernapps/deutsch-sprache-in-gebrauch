@@ -88,12 +88,12 @@ blocks:
         id: wozu
         text: "Jonas redet auf dem Schulhof so: „Das Spiel war übelst krass!“, bei der Großmutter aber: „Das Spiel war sehr spannend.“ Warum?"
         options:
-          - text: Weil er auf dem Schulhof zur Gruppe gehören will und bei der Großmutter verstanden werden will.
-            correct: true
-            info: "Er wählt, was zu den Zuhörern passt."
           - text: Weil er bei der Großmutter das richtige Deutsch nachholt, das er auf dem Schulhof nicht kann.
             correct: false
             info: "Er kann beides und wählt."
+          - text: Weil er auf dem Schulhof zur Gruppe gehören will und bei der Großmutter verstanden werden will.
+            correct: true
+            info: "Er wählt, was zu den Zuhörern passt."
           - text: Weil die Jugendsprache nur auf dem Schulhof erlaubt ist.
             correct: false
             info: "Es geht nicht um ein Verbot, sondern um Passen."

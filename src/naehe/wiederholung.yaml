@@ -22,3 +22,6 @@ blocks:
       - text: „Der Vorfall wurde gemeldet.“
         correct: false
         info: Das klingt wie ein Bericht.
+      - text: "„Die Sitzung wird eröffnet.“"
+        correct: false
+        info: "Das sagt man förmlich bei einem Treffen."

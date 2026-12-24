@@ -82,9 +82,6 @@ blocks:
         id: rueckweg
         text: "In eurer Gruppe: Wie sagst du „Das Konzert war sehr gut“?"
         options:
-          - text: "Das Konzert war übelst nice."
-            correct: true
-            info: "Verstärker und ein englisches Wort: typisch Gruppe."
           - text: "Die Veranstaltung verlief überaus angenehm."
             correct: false
             info: "Sehr förmlich, das klingt nach Bericht."
@@ -94,6 +91,9 @@ blocks:
           - text: "Ich habe dem Konzert beigewohnt."
             correct: false
             info: "Sehr förmlich und sagt nicht, wie es war."
+          - text: "Das Konzert war übelst nice."
+            correct: true
+            info: "Verstärker und ein englisches Wort: typisch Gruppe."
         explanation: "Die Gruppensprache verstärkt gern und nimmt Wörter, die die Gruppe kennt."
   - type: section
     id: offen

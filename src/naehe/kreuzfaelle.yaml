@@ -23,12 +23,12 @@ blocks:
           - text: Schrift und fern
             correct: false
             info: "Du hörst sie, sie ist laut."
-          - text: laut und fern
-            correct: true
-            info: "Sie wird gesprochen, klingt aber wie ein Bericht."
           - text: Schrift und nah
             correct: false
             info: "Weder das eine noch das andere."
+          - text: laut und fern
+            correct: true
+            info: "Sie wird gesprochen, klingt aber wie ein Bericht."
         explanation: "Laut kann fern sein. So ein Fall heißt Kreuzfall."
   - type: section
     id: regel

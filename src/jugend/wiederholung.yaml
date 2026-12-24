@@ -23,3 +23,6 @@ blocks:
       - text: „Die Aufgabenstellung entzog sich meinem Verständnis.“
         correct: false
         info: Das ist sehr förmliche Bildungssprache.
+      - text: "„Niederschlag ist zu verzeichnen.“"
+        correct: false
+        info: "Das ist sehr förmliche Bildungssprache."

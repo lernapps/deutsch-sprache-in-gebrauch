@@ -17,12 +17,12 @@ blocks:
         id: gross-raten
         text: Wie wirkt eine Nachricht nur in Großbuchstaben mit drei Fragezeichen?
         options:
-          - text: wie ein Flüstern
-            correct: false
-            info: "Große Buchstaben fallen auf, sie sind das Gegenteil von leise."
           - text: wie ein Schreien oder Drängeln
             correct: true
             info: "Viele lesen das als laut und ungeduldig."
+          - text: wie ein Flüstern
+            correct: false
+            info: "Große Buchstaben fallen auf, sie sind das Gegenteil von leise."
           - text: wie ein Brief an ein Amt
             correct: false
             info: "Ein Amtsbrief ist förmlich und normal geschrieben."
