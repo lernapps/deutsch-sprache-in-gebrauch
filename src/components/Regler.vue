@@ -32,7 +32,8 @@ const melde = () => {
   const t = task.value;
   const schalter = t.schalter ? [...zweite.value] : undefined;
   let werte: number[] | undefined;
-  if (t.modus === "einordnen") werte = stufen.value.every((s) => s > 0) ? [...stufen.value] : undefined;
+  if (t.modus === "situation") werte = wahl.value === undefined ? undefined : [wahl.value];
+  else if (t.modus === "einordnen") werte = stufen.value.every((s) => s > 0) ? [...stufen.value] : undefined;
   else if (t.modus === "fassung") werte = wahl.value === undefined ? undefined : [wahl.value];
   else werte = [...folge.value];
   const offen = schalter && t.modus !== "fassung" && schalter.some((s) => !s);
@@ -68,7 +69,18 @@ const text = (i: number) => task.value.items[i]?.text ?? "";
     </dl>
     <p v-if="task.paar.mitte" class="mitte">{{ t("mitte", { mitte: task.paar.mitte }) }}</p>
 
-    <template v-if="task.modus === 'einordnen'">
+    <fieldset v-if="task.modus === 'situation'" class="karte">
+      <legend class="nur-vorlesen">{{ frage(task, daten) }}</legend>
+      <div class="leiste">
+        <label v-for="s in nummern" :key="s" :class="{ gewaehlt: wahl === s }">
+          <input v-model="wahl" type="radio" :name="`${id}-${seed}`" :value="s" @change="melde" />
+          <span aria-hidden="true">{{ wahl === s ? "➜" : "" }}{{ s }}</span>
+          <span class="nur-vorlesen">{{ stufenName(daten, task.paar, s) }}</span>
+        </label>
+      </div>
+    </fieldset>
+
+    <template v-else-if="task.modus === 'einordnen'">
       <fieldset v-for="(item, i) in task.items" :key="`${seed}-${i}`" class="karte">
         <legend class="nur-vorlesen">{{ t("legende", { text: item.text }) }}</legend>
         <p class="satz" aria-hidden="true">„{{ item.text }}“</p>

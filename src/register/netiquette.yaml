@@ -1,0 +1,118 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Netiquette
+description: Regeln für freundliches Schreiben im Netz.
+competencies: [netiquette]
+scope: |
+  Netiquette sind Regeln für höfliches Verhalten beim Schreiben im Netz. Man sieht das Gesicht des Gegenübers nicht,
+  deshalb schreibt man freundlich und klar. Dauerhafte Großbuchstaben wirken wie Schreien.
+blocks:
+  - type: section
+    id: einstieg
+    title: Laut geschrieben
+    blocks:
+      - type: text
+        text: |
+          Jemand schreibt im Klassenforum: „WANN IST DAS ENDLICH FERTIG???“ Rate, wie das ankommt:
+      - type: single-choice
+        id: gross-raten
+        text: Wie wirkt eine Nachricht nur in Großbuchstaben mit drei Fragezeichen?
+        options:
+          - text: wie ein Flüstern
+            correct: false
+            info: "Große Buchstaben fallen auf, sie sind das Gegenteil von leise."
+          - text: wie ein Schreien oder Drängeln
+            correct: true
+            info: "Viele lesen das als laut und ungeduldig."
+          - text: wie ein Brief an ein Amt
+            correct: false
+            info: "Ein Amtsbrief ist förmlich und normal geschrieben."
+          - text: genau wie jede andere Nachricht
+            correct: false
+            info: "Die Form ändert, wie es klingt."
+        explanation: "Weil man Gesicht und Stimme nicht sieht, liest man die Form als Ton."
+  - type: section
+    id: regel
+    title: Regeln im Netz
+    blocks:
+      - type: definition
+        term: Netiquette
+        explanation: "Regeln für höfliches Verhalten beim Schreiben im Netz."
+      - type: table
+        caption: Vier Regeln
+        header: ["Regel", "Warum"]
+        rows:
+          - ["Grüße und bitte höflich", "Dein Gegenüber ist ein Mensch."]
+          - ["Schreib nicht alles groß", "Das wirkt wie Schreien."]
+          - ["Kritisiere die Sache", "Beleidigen verletzt."]
+          - ["Lies vor dem Senden", "Gelöschtes kann gespeichert sein."]
+      - type: note
+        title: "Merke: Auch im Netz gilt es"
+        blocks:
+          - type: text
+            text: |
+              Was du einer Person nicht ins Gesicht sagen würdest, schreib ihr auch nicht.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: regel-beitrag
+        text: Welche Regel wird im Beitrag verletzt?
+        pairs:
+          - { left: "„ICH BRAUCHE DAS SOFORT!!!“", right: "nicht alles groß schreiben" }
+          - { left: "„Wer das nicht kapiert, ist echt zu dumm.“", right: "die Sache kritisieren, nicht die Person" }
+          - { left: "„Schick mir die Lösung.“", right: "grüßen und bitten" }
+        explanation: "Ein Beitrag kann mehrere Regeln verletzen; hier zählt die deutlichste."
+        hint: "Frag: Wie würde sich die angesprochene Person fühlen?"
+      - type: multiple-choice
+        id: gute-beitraege
+        text: Welche Beiträge halten die Netiquette ein?
+        options:
+          - text: "„Hallo zusammen, hat jemand das Blatt von gestern? Danke!“"
+            correct: true
+            info: "Gruß, Bitte, klar."
+          - text: "„Ich sehe das anders, weil die Zahlen nicht passen.“"
+            correct: true
+            info: "Kritik an der Sache mit Grund."
+          - text: "„Deine Idee ist totaler Quatsch, du Anfänger.“"
+            correct: false
+            info: "Sie greift die Person an."
+          - text: "„ANTWORTET MAL ENDLICH!“"
+            correct: false
+            info: "Alles groß und drängend."
+        explanation: "Freundlich und klar geht auch mit Kritik."
+      - type: true-false
+        id: netz-anders
+        text: "Im Netz gelten die Regeln der Höflichkeit nicht."
+        answer: false
+        explanation: "Auch hinter einer Nachricht steht ein Mensch."
+      - type: ordering
+        id: beitrag-bauen
+        text: "Bau aus den Teilen einen freundlichen Forenbeitrag."
+        items:
+          - "„Hallo zusammen,“"
+          - "„ich habe eine Frage zur Aufgabe 3.“"
+          - "„Ich verstehe den zweiten Schritt nicht. Kann mir jemand helfen?“"
+          - "„Danke und viele Grüße!“"
+        explanation: "Gruß, Anliegen, Problem, Dank."
+        hint: "Womit beginnt und womit endet ein Beitrag?"
+  - type: section
+    id: offen
+    title: Mach es freundlich
+    blocks:
+      - type: open-task
+        id: forenbeitrag
+        task: |
+          Ein Beitrag lautet: „DAS PROGRAMM GEHT NICHT!!! Kann das mal jemand richten, ihr Schnarchnasen?“ Schreib ihn so
+          um, dass du Hilfe bekommst. Nenne zwei Dinge, die du geändert hast, und warum.
+        points:
+          - text: Dein Beitrag grüßt, bittet und erklärt, was nicht geht.
+            source: /register/netiquette/#regel
+          - text: Er enthält keine Beleidigung und nicht alles in Großbuchstaben.
+            source: /register/netiquette/#regel
+          - text: Du begründest zwei Änderungen mit „weil“.
+            kind: form
+        solution: |
+          „Hallo zusammen, mein Programm startet nicht, es kommt die Meldung ‚Datei fehlt‘. Kann mir jemand helfen?
+          Danke!“ Geändert habe ich die Großbuchstaben, weil sie wie Schreien wirken, und die Beleidigung, weil sie die
+          Leute verletzt, die helfen könnten.

@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die passende Sprache wählen
+summary: Sprachregister wählen und freundlich im Netz schreiben.
+pages: [wiederholung, passend-waehlen, netiquette]

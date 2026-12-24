@@ -48,3 +48,9 @@
   text: "Zähl die Zeichen vom Reden: Zwei sind Stufe 2, eines ist Stufe 3."
 - id: nah-4
   text: "Schau auf Nomen und Fachwörter: Stufe 5 nennt Vorgänge mit Nomen oder Fachwörtern, Stufe 4 erzählt mit Verben."
+- id: "frage-stufe"
+  text: "{situation} Wie nah oder fern sollte die Sprache sein? Stufe 1 ist „{links}“, Stufe 5 ist „{rechts}“."
+- id: "stufe-daneben"
+  text: "Du hast {stufe} gewählt. Die Situation zieht mehr zu „{pol}“: {merkmale}"
+- id: "stufe-fehlt"
+  text: "Wähl zuerst eine Stufe."

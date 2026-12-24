@@ -1,0 +1,124 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Passend wählen
+description: Gegenüber, Ort und Anlass bestimmen die Sprache.
+competencies: [sprachregister-waehlen]
+scope: |
+  Ein Sprachregister ist die Art zu reden oder zu schreiben, die zu Gegenüber, Ort und Anlass passt. Wer jemandem
+  fremd ist oder etwas Wichtiges will, redet förmlicher. Förmlich heißt nicht möglichst lang und geschraubt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Anreden
+    blocks:
+      - type: text
+        text: |
+          Am Morgen sagst du zu einer Freundin „Hey!“. Zum Schulleiter sagst du etwas anderes. Rate:
+      - type: single-choice
+        id: anrede-raten
+        text: Was passt, wenn du der Schulleiterin auf dem Flur begegnest?
+        options:
+          - text: "„Na, alles fit?“"
+            correct: false
+            info: "Das ist eine Anrede unter Vertrauten."
+          - text: "„Yo!“"
+            correct: false
+            info: "Das sagt man in der Gruppe."
+          - text: "„Guten Morgen, Frau Sommer.“"
+            correct: true
+            info: "Höflich, mit Namen, ohne zu lang zu sein."
+          - text: "„Ich erlaube mir, Ihnen ehrerbietigst einen guten Morgen zu entbieten.“"
+            correct: false
+            info: "Geschraubt: So redet niemand."
+        explanation: "Passend ist höflich und natürlich."
+  - type: section
+    id: regel
+    title: Drei Fragen
+    blocks:
+      - type: definition
+        term: Sprachregister
+        explanation: "Die Art zu reden oder zu schreiben, die zur Situation passt."
+      - type: table
+        caption: Frag vor dem Reden
+        header: ["Frage", "Näher an Distanz, wenn …"]
+        rows:
+          - ["Wer ist es?", "… du die Person kaum kennst."]
+          - ["Wo und wie?", "… andere mitlesen oder es abgelegt wird."]
+          - ["Wozu?", "… du etwas Wichtiges willst."]
+      - type: note
+        title: "Merke: Höflich heißt nicht geschraubt"
+        blocks:
+          - type: text
+            text: |
+              Fern bedeutet klare, ganze Sätze mit Anrede. Je länger und verschlungener, desto schlechter.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: regler-situation-klar
+        component: Regler
+        props:
+          modus: situation
+          polpaar: naehe-distanz
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-naehe }
+          texte: { data: regler-texte }
+          situationen: { data: regler-situationen-klar }
+        examples:
+          accepted:
+            - answer: { werte: [5] }
+              seed: 1
+          rejected:
+            - answer: { werte: [1] }
+              seed: 1
+      - type: vue-component
+        id: regler-situation-misch
+        component: Regler
+        props:
+          modus: situation
+          polpaar: naehe-distanz
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-naehe }
+          texte: { data: regler-texte }
+          situationen: { data: regler-situationen-misch }
+        examples:
+          accepted:
+            - answer: { werte: [2] }
+              seed: 1
+          rejected:
+            - answer: { werte: [5] }
+              seed: 1
+      - type: single-choice
+        id: warum-chat
+        text: "Du fragst deine Lehrerin im Klassenchat nach einer Aufgabe. Warum schreibst du nicht „ey, was sollen wir machen??“?"
+        options:
+          - text: Weil man in einem Chat keine Fragen stellen darf.
+            correct: false
+            info: "Fragen sind im Chat ganz üblich."
+          - text: Weil eine Lehrerin keine Freundin ist und die Klasse mitliest.
+            correct: true
+            info: "Wer mitliest und wie nah man sich ist, bestimmt das Register."
+          - text: Weil Chats immer so förmlich wie Briefe sein müssen.
+            correct: false
+            info: "Unter Freunden ist ein Chat sehr locker."
+          - text: Weil die Frage zu kurz ist, um höflich zu sein.
+            correct: false
+            info: "Kurz kann höflich sein, etwa „Entschuldigung, was ist auf?“."
+        explanation: "Nicht das Medium allein, sondern Gegenüber und Mitleser entscheiden."
+      - type: multiple-choice
+        id: praktikum-satz
+        text: "Du bewirbst dich schriftlich um ein Praktikum. Welche Sätze passen?"
+        options:
+          - text: "„Ich interessiere mich für ein Praktikum in Ihrem Betrieb.“"
+            correct: true
+            info: "Klar, höflich, mit „Ihrem“."
+          - text: "„Über eine Antwort würde ich mich freuen.“"
+            correct: true
+            info: "Freundlich und knapp."
+          - text: "„Schreibt mir mal zurück, ok?“"
+            correct: false
+            info: "Ohne „Sie“ und viel zu locker."
+          - text: "„Hiermit erdreiste ich mich untertänigst, um Ihre Gunst zu ersuchen.“"
+            correct: false
+            info: "Geschraubt und unverständlich."
+        explanation: "Förmlich und doch klar."

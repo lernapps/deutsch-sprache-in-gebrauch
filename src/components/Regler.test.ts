@@ -149,10 +149,32 @@ it("Nähe-Daten: jede Botschaft mit fünf Stufen, Laut und Schrift kommen bei N�
       daten
         .filter((f) => f.botschaft === b)
         .map((f) => f.stufe)
-        .sort(),
+        .toSorted(),
     ).toEqual([1, 2, 3, 4, 5]);
   for (const stufe of [1, 5])
     expect(new Set(daten.filter((f) => f.stufe === stufe).map((f) => f.schalter))).toEqual(
       new Set(["Laut", "Schrift"]),
     );
+});
+
+it("situation: Stufe wird mit Spielraum geprüft, jede falsche Stufe hat eine Meldung", () => {
+  const p: ReglerProps = {
+    ...props,
+    modus: "situation",
+    situationen: [1, 2, 3, 4, 5].map((stufe) => ({ text: `S${stufe}`, stufe, merkmale: "m" })),
+    texte: [{ id: "stufe-daneben", text: "{stufe} {pol} {merkmale}" }],
+  };
+  const ziele = new Set<number>();
+  for (const seed of seeds) {
+    const task = generate(seed, p);
+    ziele.add(task.ziel ?? 0);
+    expect(check(task, solution(task))).toBe(true);
+    expect(check(task, wrong(task))).toBe(false);
+    for (const w of [1, 2, 3, 4, 5]) {
+      const richtig = Math.abs(w - (task.ziel ?? 0)) <= TOLERANZ;
+      expect(check(task, { werte: [w] })).toBe(richtig);
+      if (!richtig) expect(reason(task, { werte: [w] }, p)).toContain("m");
+    }
+  }
+  expect(ziele.size).toBe(5);
 });

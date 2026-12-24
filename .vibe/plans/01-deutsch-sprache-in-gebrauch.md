@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 1 }
+failedChecks: { checks-pass: 2 }
 ---
 
 # Plan: deutsch-sprache-in-gebrauch, first version
@@ -219,7 +219,7 @@ Je Seite (Einstieg · Wechsel · Ertrag):
 - [x] Kapitel wandel: Wiederholung, frueher-und-heute, art-des-wandels mit Steckbrieffeld wandel
 - [x] Komponente Regler (Kopie) mit Polpaar naehe-distanz; Kapitel naehe: Wiederholung, medium-und-haltung, kreuzfaelle
 - [x] Kapitel jugend: Polpaar jugend-standard, merkmale, uebersetzen
-- [ ] Regler-Modus situation; Kapitel register: passend-waehlen, netiquette
+- [x] Regler-Modus situation; Kapitel register: passend-waehlen, netiquette
 - [ ] Komponente Kommunikationsmodell; Kapitel missverstaendnis: modell, ursachen
 - [ ] Startseite, Glossar und Selbsteinschätzungen
 - [ ] Zwei Prüfer (Kind, Fachprüfung mit Regelwerk), Korrekturen, dann Fable-Prüfer, Korrekturen, Nachprüfung

@@ -14,8 +14,10 @@
 //   der richtigen Reihenfolge stehen.
 // - `zusammen` im Polpaar: Alle Äußerungen einer Aufgabe stammen aus derselben Gruppe (Wortfeld).
 // - `situationen`: Im Modus `fassung` kann eine Situation die vorgegebene Stufe ersetzen.
+// - Modus `situation` (diese App): Das Kind stellt zu einer Situation selbst die Stufe ein; `merkmale` der Situation
+//   begründen die Meldung.
 
-export type Modus = "einordnen" | "fassung" | "reihe";
+export type Modus = "einordnen" | "fassung" | "reihe" | "situation";
 
 export interface Polpaar {
   id: string;
@@ -47,6 +49,8 @@ export interface Situation {
   stufe: number;
   /** Die passenden Botschaften, durch Leerzeichen getrennt; ohne Angabe alle. */
   botschaften?: string;
+  /** Modus `situation`: was an der Situation die Stufe bestimmt, als ein Satz. */
+  merkmale?: string;
 }
 
 export interface Meldung {
@@ -84,6 +88,8 @@ export interface Task {
   ziel?: number | undefined;
   /** Nur `fassung` mit Situationen. */
   situation?: string | undefined;
+  /** Nur `situation`. */
+  merkmale?: string | undefined;
   schalter?: string[] | undefined;
   /** Wie weit die Stufe danebenliegen darf. */
   toleranz: number;
@@ -229,6 +235,13 @@ function reihe(props: ReglerProps, next: () => number): Fassung[] {
   return items;
 }
 
+/** `situation`: eine Situation, deren Stufe das Kind selbst einstellt. */
+function situation(props: ReglerProps, next: () => number): Pick<Task, "items" | "ziel" | "situation" | "merkmale"> {
+  const s = eines(props.situationen ?? [], next);
+  if (!s) throw new Error("Modus situation braucht situationen");
+  return { items: [], ziel: s.stufe, situation: s.text, merkmale: s.merkmale };
+}
+
 export function generate(seed: number, props: ReglerProps): Task {
   const next = random(seed);
   const paar = paarVon(props);
@@ -236,6 +249,7 @@ export function generate(seed: number, props: ReglerProps): Task {
   const grund = { modus: props.modus, paar, stufen: STUFEN, schalter: props.schalter, toleranz };
   if (props.modus === "fassung") return { ...grund, ...fassung(props, next) };
   if (props.modus === "reihe") return { ...grund, items: reihe(props, next) };
+  if (props.modus === "situation") return { ...grund, ...situation(props, next) };
   return { ...grund, items: einordnen(props, paar, next) };
 }
 
@@ -265,6 +279,7 @@ function verdreht(task: Task, werte: readonly number[]): [number, number] | unde
 export function check(task: Task, answer: Answer): boolean {
   if (schalterFalsch(task, answer) >= 0) return false;
   const { werte } = answer;
+  if (task.modus === "situation") return werte.length === 1 && Math.abs((werte[0] ?? 0) - (task.ziel ?? 0)) <= TOLERANZ;
   if (task.modus === "fassung") {
     const gewaehlt = task.items[werte[0] ?? -1];
     return !!gewaehlt && Math.abs(gewaehlt.stufe - (task.ziel ?? 0)) <= task.toleranz;
@@ -276,6 +291,7 @@ export function check(task: Task, answer: Answer): boolean {
 
 export function solution(task: Task): Answer {
   const schalter = task.schalter ? gefragt(task).map((f) => f.schalter ?? "") : undefined;
+  if (task.modus === "situation") return { werte: [task.ziel ?? 0] };
   if (task.modus === "fassung") return { werte: [task.items.findIndex((f) => f.stufe === task.ziel)], schalter };
   if (task.modus === "reihe") {
     const folge = task.items.map((_, i) => i);
@@ -287,6 +303,7 @@ export function solution(task: Task): Answer {
 
 export function wrong(task: Task): Answer {
   const richtig = solution(task);
+  if (task.modus === "situation") return { werte: [(task.ziel ?? 0) <= (STUFEN + 1) / 2 ? STUFEN : 1] };
   if (task.modus === "fassung")
     return { ...richtig, werte: [task.items.findIndex((f) => Math.abs(f.stufe - (task.ziel ?? 0)) > task.toleranz)] };
   if (task.modus === "reihe") return { ...richtig, werte: [...richtig.werte].reverse() };
@@ -321,6 +338,17 @@ export function reason(task: Task, answer: Answer, props: ReglerProps, _lang?: s
   const falsch = schalterFalsch(task, answer);
   if (falsch >= 0) return meldung(props, "schalter", { text: task.items[falsch]?.text ?? "" });
   const { werte } = answer;
+  if (task.modus === "situation") {
+    const w = werte[0] ?? 0;
+    if (!w) return meldung(props, "stufe-fehlt");
+    if (check(task, answer)) return undefined;
+    const pol = w > (task.ziel ?? 0) ? task.paar.links : task.paar.rechts;
+    return meldung(props, "stufe-daneben", {
+      stufe: stufenName(props, task.paar, w),
+      pol,
+      merkmale: task.merkmale ?? "",
+    });
+  }
   if (task.modus === "fassung") {
     const gewaehlt = task.items[werte[0] ?? -1];
     if (!gewaehlt || check(task, answer)) return undefined;
@@ -355,6 +383,7 @@ export function reason(task: Task, answer: Answer, props: ReglerProps, _lang?: s
 }
 
 export function unanswered(props: ReglerProps, _lang?: string): string {
+  if (props.modus === "situation") return meldung(props, "stufe-fehlt");
   const id = props.modus === "fassung" ? "waehle" : props.modus === "reihe" ? "unbewegt" : "unvollstaendig";
   return meldung(props, id);
 }
@@ -364,6 +393,7 @@ export function frage(task: Task, props: ReglerProps): string {
   const werte = { links: task.paar.links, rechts: task.paar.rechts, feld: task.items[0]?.botschaft ?? "" };
   if (task.modus === "reihe") return meldung(props, "frage-reihe", werte);
   if (task.modus === "einordnen") return meldung(props, "frage-einordnen", werte);
+  if (task.modus === "situation") return meldung(props, "frage-stufe", { ...werte, situation: task.situation ?? "" });
   if (task.situation) return meldung(props, "frage-situation", { situation: task.situation });
   return meldung(props, "frage-fassung", { stufe: stufenName(props, task.paar, task.ziel ?? 0) });
 }
@@ -374,7 +404,8 @@ export function describe(task: Task, props: ReglerProps, _lang: string): { task:
   const zeile = (f: Fassung) =>
     `„${f.text}“: ${stufenName(props, task.paar, f.stufe)}${task.schalter ? `, ${f.schalter}` : ""}`;
   let loesung: string;
-  if (task.modus === "fassung") loesung = zeile(task.items[richtig.werte[0] ?? 0] as Fassung);
+  if (task.modus === "situation") loesung = `${stufenName(props, task.paar, task.ziel ?? 0)}. ${task.merkmale ?? ""}`;
+  else if (task.modus === "fassung") loesung = zeile(task.items[richtig.werte[0] ?? 0] as Fassung);
   else {
     const folge = task.modus === "reihe" ? richtig.werte : task.items.map((_, i) => i);
     loesung = folge.map((i, k) => `${k + 1}. ${zeile(task.items[i] as Fassung)}`).join("\n");
