@@ -137,7 +137,7 @@ blocks:
           - text: Weil es aus dem Englischen kam und heute wie ein deutsches Wort gesprochen und verändert wird.
             correct: true
             info: "Aus englisch „cakes“ wurde „Keks“ mit der Mehrzahl „Kekse“."
-          - text: Weil es aus dem Englischen kommt, und englische Wörter sind immer Lehnwörter.
+          - text: Weil es aus dem Englischen kommt, und alle Wörter aus dem Englischen sind nach einiger Zeit immer Lehnwörter.
             correct: false
             info: "Denk an „Team“: Es kommt auch aus dem Englischen und ist fremd geblieben."
           - text: Weil es im Duden steht.

@@ -118,7 +118,7 @@ blocks:
           - text: Weil eine Lehrerin keine Freundin ist und die Klasse mitliest.
             correct: true
             info: "Wer mitliest und wie nah man sich ist, bestimmt das Register."
-          - text: Weil Chats immer so förmlich wie Briefe sein müssen.
+          - text: Weil jeder Chat immer genauso förmlich wie ein Brief an ein Amt sein muss.
             correct: false
             info: "Unter Freunden ist ein Chat sehr locker."
           - text: Weil die Frage zu kurz ist, um höflich zu sein.

@@ -90,7 +90,7 @@ blocks:
           - text: "Du liest erst alle Antworten und schreibst nichts Doppeltes."
             correct: true
             info: "Die Antwort steht schon da."
-          - text: "Du schreibst sofort „Freitag“, damit du schnell bist."
+          - text: "Du schreibst sofort noch einmal „Freitag“, damit du auch mitgeholfen hast."
             correct: false
             info: "Das steht schon da, es macht den Verlauf nur länger."
           - text: "Du schreibst „Lies doch selbst!“"
@@ -110,7 +110,7 @@ blocks:
           - text: "Du leitest es nur an drei enge Freunde weiter."
             correct: false
             info: "Auch von dort verbreitet es sich."
-          - text: "Du leitest es weiter und schreibst dazu „nicht lachen“."
+          - text: "Du leitest es an die ganze Klasse weiter und schreibst freundlich „bitte nicht lachen“ dazu."
             correct: false
             info: "Das Foto ist trotzdem unterwegs."
           - text: "Du leitest es weiter, weil du es nicht selbst gemacht hast."
@@ -121,7 +121,7 @@ blocks:
         id: grenzfall
         text: "Im Forum schreibt jemand nur: „Falsch. Rechne nochmal.“ Was stimmt?"
         options:
-          - text: "Alles gut, denn es kommt kein Schimpfwort vor."
+          - text: "Alles gut, denn es kommt kein Schimpfwort und auch keine Beleidigung darin vor."
             correct: false
             info: "Höflichkeit ist mehr als keine Schimpfwörter."
           - text: "Es kritisiert die Sache, aber ohne Gruß und Grund wirkt es schroff."

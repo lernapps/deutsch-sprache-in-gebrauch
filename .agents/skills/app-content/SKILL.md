@@ -49,7 +49,10 @@ keine abwertenden Beispiele, keine echten Personen oder Marken.
 - Begriffe und Regeln: `matching`, `multiple-choice`, `true-false`.
 - `Wortnetz`, Modus `steckbrief` (Kapitel herkunft, wandel): Daten `src/data/steckbriefe.yaml`.
 - `Regler` (naehe, jugend, register): Daten `src/data/regler-*.yaml`.
-- `Kommunikationsmodell` (missverstaendnis): Daten `src/data/gespraeche.yaml`.
+- `Kommunikationsmodell` (missverstaendnis): Daten `src/data/gespraeche.yaml` (Seite `modell`, `nurStelle`) und
+  `src/data/gespraeche-ursachen.yaml` (Seite `ursachen`), verschiedene Gespräche.
+- Zweite, schwerere Runde nach der ersten: `Regler` mit `nah: true` (Nachbarstufe als Ablenker), `Wortnetz` mit
+  `ohneSpur: true` (Lehn- oder Fremdwort am Wort).
 - Offen: `open-task`.
 
 Optionen: immer 4 bei `single-choice`; die richtige steht an wechselnder Stelle. Die Laufzeit
@@ -83,4 +86,8 @@ Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `src/app.yaml` eintrag
 
 ## Rules learned from mistakes
 
-None yet.
+- Die richtige Option ist nicht durchweg die längste; Ablenker gleich lang und gleich gebaut.
+- Regler `situation`: nur die erlaubten Stufen zählen (`stufe`, `auch`), kein pauschaler Spielraum.
+- Etiketten in Fassungen nennen das Medium nicht („Auf dem Display“ statt „Chat“).
+- Matching nicht über gemeinsame Wörter oder Buchstaben lösbar.
+- Die Probe im Modell: „Hätte es jeder andere auch falsch verstanden?“ Stellen in den Daten folgen ihr.

@@ -18,7 +18,7 @@ blocks:
         id: chat-raten
         text: Warum klingt die Chatnachricht wie Reden?
         options:
-          - text: Weil man im Chat keine Buchstaben benutzt.
+          - text: Weil man im Chat gar keine richtigen Buchstaben benutzt.
             correct: false
             info: "Die Nachricht besteht aus Buchstaben, sie ist geschrieben."
           - text: Weil alle Chats laut vorgelesen werden.

@@ -131,7 +131,7 @@ blocks:
           - text: "Die Ansage im Bahnhof: „Der Zug nach Köln verspätet sich.“"
             correct: true
             info: "Gesprochen, aber förmlich: ein Kreuzfall."
-          - text: "Beim Essen zur Schwester: „Gib mal her!“"
+          - text: "Beim Abendessen sagst du zur Schwester: „Gib mal bitte her!“"
             correct: false
             info: "Laut und nah: Das passt ohne Überkreuzen zusammen."
           - text: "Der Brief einer Behörde: „Wir bitten um Rückmeldung.“"

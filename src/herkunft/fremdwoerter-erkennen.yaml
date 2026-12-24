@@ -91,7 +91,7 @@ blocks:
         id: handy-spur
         text: "Die Spur sagt: „Das Wort Handy ist nur im Deutschen üblich. Auf Englisch heißt das Telefon ‚mobile phone‘.“ Was heißt das für das Merkmal „sieht englisch aus“?"
         options:
-          - text: "Es ist ein Beweis: Alles, was englisch aussieht, kommt aus England."
+          - text: "Es ist ein sicherer Beweis: Jedes Wort, das englisch aussieht, wird auch in England genau so benutzt."
             correct: false
             info: "Lies die Spur noch einmal: Wie nennen Engländer das Telefon?"
           - text: "Es täuscht ein bisschen: Englisch aussehen heißt nicht, dass Engländer das Wort so benutzen."

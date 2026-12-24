@@ -21,7 +21,7 @@ blocks:
           - text: sehr arm an Geld
             correct: false
             info: "Arm sein gehört erst später dazu. Ursprünglich geht es um einen Ort."
-          - text: krank im Bett
+          - text: krank und lange Zeit im Bett liegend
             correct: false
             info: "Von Krankheit war nicht die Rede. Ursprünglich geht es um einen Ort."
           - text: müde von der Arbeit
@@ -83,7 +83,7 @@ blocks:
         id: alte-richtig
         text: "Ben sagt: „Minister heißt eigentlich Diener. Wer damit ein Regierungsmitglied meint, liegt falsch.“ Was stimmt?"
         options:
-          - text: "Ben hat recht, weil die älteste Bedeutung immer gilt."
+          - text: "Ben hat recht, denn bei jedem Wort gilt für immer die allerälteste Bedeutung."
             correct: false
             info: "Dann dürfte „elend“ nur „in der Fremde“ heißen."
           - text: "Die heutige Bedeutung ist richtig, die alte erklärt nur, woher sie kommt."
@@ -100,7 +100,7 @@ blocks:
         id: alter-geselle
         text: "In einem sehr alten Text steht: „Er war mir auf der Reise ein treuer Geselle.“ Was ist hier mit „Geselle“ gemeint?"
         options:
-          - text: ein Handwerker nach der Lehre
+          - text: ein Handwerker, der seine Lehre beendet hat
             correct: false
             info: "Das ist die heutige Bedeutung. Der Text ist alt."
           - text: ein Gefährte, der mit einem unterwegs ist

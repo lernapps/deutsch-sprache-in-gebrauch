@@ -20,7 +20,7 @@ blocks:
           - text: Weil man beim Schreiben den Ton nicht hört.
             correct: true
             info: "Ohne Stimme liest Noah den Punkt selbst als kühl."
-          - text: Weil „ok“ ein englisches Wort ist.
+          - text: Weil „ok“ ein englisches Wort ist, das unhöflich klingt.
             correct: false
             info: "Die Sprache ändert nichts am Ton."
           - text: Weil Noah nicht lesen kann.

@@ -26,7 +26,7 @@ blocks:
           - text: Jonas hat die Lehrerin nicht gesehen.
             correct: false
             info: "Das spielt hier keine Rolle."
-          - text: Jonas wollte absichtlich falsch verstehen.
+          - text: Jonas wollte die Lehrerin absichtlich falsch verstehen, um die Klasse zum Lachen zu bringen.
             correct: false
             info: "Ein Missverständnis passiert meist ohne Absicht."
         explanation: "Das Wort hat zwei Bedeutungen."
@@ -101,7 +101,7 @@ blocks:
           - text: "Das Wort „Maus“ hat zwei Bedeutungen, und die Lehrerin hat nicht gesagt, welche."
             correct: true
             info: "Auch Sender und Nachricht können der Grund sein."
-          - text: "Die Lehrerin ist immer schuld, weil sie spricht."
+          - text: "Die Lehrerin ist in jedem Fall allein schuld, weil bei jedem Gespräch der Sender verantwortlich ist."
             correct: false
             info: "Auch das wäre zu einfach."
           - text: "Eine Maus kann nicht in die Schule."

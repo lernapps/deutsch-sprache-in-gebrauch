@@ -20,7 +20,7 @@ blocks:
           - text: Ich bin sehr müde.
             correct: false
             info: "„lost“ hat mit Müdigkeit nichts zu tun."
-          - text: Ich habe etwas verloren.
+          - text: Ich habe unterwegs etwas verloren.
             correct: false
             info: "Englisch „lost“ heißt verloren, hier ist aber gemeint: nicht zurechtkommen."
           - text: Ich weiß gerade gar nicht weiter.

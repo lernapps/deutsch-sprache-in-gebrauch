@@ -18,7 +18,7 @@ blocks:
         id: mega-raten
         text: Was bewirkt „mega“ in „Die Party war mega laut!“?
         options:
-          - text: Es nennt den Ort der Party.
+          - text: Es nennt den Ort, an dem es war.
             correct: false
             info: "„mega“ sagt nichts darüber, wo gefeiert wurde."
           - text: Es verstärkt, wie laut es war.
@@ -105,7 +105,7 @@ blocks:
         id: wozu
         text: "Jonas redet auf dem Schulhof so: „Das Spiel war übelst krass!“, bei der Großmutter aber: „Das Spiel war sehr spannend.“ Warum?"
         options:
-          - text: Weil er bei der Großmutter das richtige Deutsch nachholt, das er auf dem Schulhof nicht kann.
+          - text: Weil er bei der Großmutter endlich das richtige Deutsch nachholt, das er auf dem Schulhof nicht kann.
             correct: false
             info: "Er kann beides und wählt."
           - text: Weil er auf dem Schulhof zur Gruppe gehören will und bei der Großmutter verstanden werden will.
@@ -122,7 +122,7 @@ blocks:
         id: vorstellung
         text: "Mia will sich um ein Praktikum bewerben und übt: „Also ich fand euren Laden schon immer mega.“ Welcher Rat passt?"
         options:
-          - text: "„Lass den Satz so. Jugendsprache ist kein Fehler, also passt sie überall.“"
+          - text: "„Lass den Satz so. Jugendsprache ist kein falsches Deutsch, also passt sie überall und zu jedem Anlass.“"
             correct: false
             info: "Kein Fehler heißt nicht: überall passend."
           - text: "„Sag nie wieder „mega“, das ist falsches Deutsch.“"
@@ -162,7 +162,7 @@ blocks:
           - text: "Früher gab es noch keine Jugendsprache."
             correct: false
             info: "Der Opa hatte eben eigene Wörter."
-          - text: "Das Wort war falsch und ist deshalb verschwunden."
+          - text: "Das Wort war damals falsches Deutsch und ist deshalb wieder ganz verschwunden."
             correct: false
             info: "Verschwinden heißt nicht, dass es falsch war."
           - text: "Der Opa spricht eine andere Sprache als du."
