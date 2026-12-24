@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { checks-pass: 4 }
 ---
@@ -74,6 +74,13 @@ Seiten (Kapitelordner/Seite; jedes Kapitel beginnt mit einer Wiederholung „Das
 Nicht geübte Voraussetzungen stehen nur in den Wiederholungen (ableitung, sprachen-vergleichen, mehrdeutige-woerter,
 muendlich-und-schriftlich, standard-und-bildungssprache, gespraechsregeln).
 
+- Prüfungen der ganzen App (Lernenden-Prüfer, Fachprüfer mit Regelwerk, Fable-Prüfer, Nachprüfung der beiden ersten):
+  behoben. Fable: Regler-Stufen, verratende Etiketten, lösbare Zuordnungen, Steigerung (schwerere zweite Runden),
+  offene Aufgaben, Länge der richtigen Option. Nachprüfung: Situationen in der schweren Runde, falsche
+  Betonungsregel, unpassende Situationen und Lösungen, schwache Ablenker.
+- Ansehen bei 360 px und Desktop: in Ordnung. Fund an der Vorlage: Ordnungsaufgaben brechen bei 360 px sehr schmal um.
+- Offen und bewusst so: Im ersten Steckbrief nennt die Spur die Sprache (vom Orchestrator freigegeben, die zweite Runde
+  ohne Spur prüft die Gruppe). Reglerstufen bei Situationen lassen Nachbarstufen zu, weil die Grenze fließend ist.
 
 ## Explore
 
@@ -225,11 +232,11 @@ Je Seite (Einstieg · Wechsel · Ertrag):
 - [x] Zwei Prüfer (Kind, Fachprüfung mit Regelwerk), Korrekturen, dann Fable-Prüfer, Korrekturen, Nachprüfung
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
