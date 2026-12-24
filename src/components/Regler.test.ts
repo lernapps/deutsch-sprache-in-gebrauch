@@ -149,7 +149,7 @@ it("Nähe-Daten: jede Botschaft mit fünf Stufen, Laut und Schrift kommen bei N�
       daten
         .filter((f) => f.botschaft === b)
         .map((f) => f.stufe)
-        .toSorted(),
+        .toSorted((a, b) => a - b),
     ).toEqual([1, 2, 3, 4, 5]);
   for (const stufe of [1, 5])
     expect(new Set(daten.filter((f) => f.stufe === stufe).map((f) => f.schalter))).toEqual(

@@ -220,7 +220,7 @@ Je Seite (Einstieg · Wechsel · Ertrag):
 - [x] Komponente Regler (Kopie) mit Polpaar naehe-distanz; Kapitel naehe: Wiederholung, medium-und-haltung, kreuzfaelle
 - [x] Kapitel jugend: Polpaar jugend-standard, merkmale, uebersetzen
 - [x] Regler-Modus situation; Kapitel register: passend-waehlen, netiquette
-- [ ] Komponente Kommunikationsmodell; Kapitel missverstaendnis: modell, ursachen
+- [x] Komponente Kommunikationsmodell; Kapitel missverstaendnis: modell, ursachen
 - [ ] Startseite, Glossar und Selbsteinschätzungen
 - [ ] Zwei Prüfer (Kind, Fachprüfung mit Regelwerk), Korrekturen, dann Fable-Prüfer, Korrekturen, Nachprüfung
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->

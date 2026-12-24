@@ -7,7 +7,7 @@ intro: |
   Du füllst **Steckbriefe** zu Wörtern aus, schiebst Sätze auf einem **Regler** zwischen Nähe und Distanz und
   schaust, wie **Missverständnisse** entstehen.
 languages: [de]
-chapters: [herkunft, wandel, naehe, jugend, register]
+chapters: [herkunft, wandel, naehe, jugend, register, missverstaendnis]
 scope:
   text: |
     Die App übt Herkunft und Bedeutungswandel von Wörtern, Nähe- und Distanzsprache, Jugendsprache, die Wahl des

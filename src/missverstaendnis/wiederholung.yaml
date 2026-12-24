@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Gesprächsregeln helfen beim Verstehen.
+recap: [deutsch/gespraechsregeln]
+scope: Wiederholt wird, dass man im Gespräch zuhört, ausreden lässt und nachfragt.
+recapTitles:
+  deutsch/gespraechsregeln: Gesprächsregeln
+blocks:
+  - type: text
+    text: |
+      **Gesprächsregeln:** Ich kann Gesprächsregeln einhalten: zuhören, ausreden lassen und nachfragen, wenn ich etwas
+      nicht verstehe.
+  - type: self-test
+    question: Was hilft, wenn du etwas nicht verstanden hast?
+    options:
+      - text: nachfragen
+        correct: true
+        info: Nachfragen klärt, bevor etwas schiefgeht.
+      - text: einfach raten
+        correct: false
+        info: Raten führt leicht zu Fehlern.
+      - text: schweigen und hoffen
+        correct: false
+        info: Dann erfährt niemand, dass etwas fehlt.

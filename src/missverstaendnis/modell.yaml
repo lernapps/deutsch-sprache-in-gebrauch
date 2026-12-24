@@ -1,0 +1,99 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sender, Nachricht, Empfänger
+description: Ein einfaches Modell zeigt, wo ein Gespräch kippt.
+competencies: [kommunikationsmodell]
+scope: |
+  Wer etwas sagt, ist der Sender. Was gesagt wird, ist die Nachricht. Wer es hört oder liest, ist der Empfänger.
+  Ein Missverständnis entsteht, wenn der Empfänger etwas anderes versteht, als der Sender meint.
+blocks:
+  - type: section
+    id: einstieg
+    title: Die Maus
+    blocks:
+      - type: text
+        text: |
+          Die Lehrerin sagt: „Bring morgen bitte die Maus mit!“ Jonas bringt seine Rennmaus. Rate, was passiert ist:
+      - type: single-choice
+        id: maus-raten
+        text: Was ist passiert?
+        options:
+          - text: Jonas hat die Maus als Tier verstanden, die Lehrerin meinte das Gerät.
+            correct: true
+            info: "„Maus“ hat zwei Bedeutungen."
+          - text: Die Lehrerin hat zu leise gesprochen.
+            correct: false
+            info: "Jonas hat das Wort gehört, aber anders gemeint verstanden."
+          - text: Jonas hat die Lehrerin nicht gesehen.
+            correct: false
+            info: "Das spielt hier keine Rolle."
+          - text: Jonas wollte absichtlich falsch verstehen.
+            correct: false
+            info: "Ein Missverständnis passiert meist ohne Absicht."
+        explanation: "Das Wort hat zwei Bedeutungen. Ein solches Modell zeigt, wo das Gespräch kippt."
+  - type: section
+    id: regel
+    title: Drei Stellen
+    blocks:
+      - type: definition
+        term: Sender
+        explanation: "Wer etwas sagt oder schreibt."
+      - type: definition
+        term: Nachricht
+        explanation: "Das, was gesagt oder geschrieben wird, mit seinem Ton."
+      - type: definition
+        term: Empfänger
+        explanation: "Wer es hört oder liest."
+      - type: table
+        caption: Wo kann es kippen?
+        header: ["Stelle", "Beispiel"]
+        rows:
+          - ["Sender", "lässt etwas Wichtiges weg"]
+          - ["Nachricht", "hat ein Wort mit zwei Bedeutungen oder einen Ton, der anders klingt"]
+          - ["Empfänger", "hört nicht zu oder weiß etwas nicht"]
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: rollen
+        text: "„Lea schreibt an Ben: ‚Der Film beginnt um sieben.‘“ Ordne zu."
+        pairs:
+          - { left: "Lea", right: "Sender" }
+          - { left: "„Der Film beginnt um sieben.“", right: "Nachricht" }
+          - { left: "Ben", right: "Empfänger" }
+        explanation: "Wer spricht, ist Sender, das Gesagte die Nachricht, wer liest, Empfänger."
+      - type: vue-component
+        id: modell-stellen
+        component: Kommunikationsmodell
+        props:
+          gespraeche: { data: gespraeche }
+          texte: { data: modell-texte }
+        examples:
+          accepted:
+            - answer: ["nachricht", "ton"]
+              seed: 1
+          rejected:
+            - answer: ["sender", "zuhoeren"]
+              seed: 1
+      - type: true-false
+        id: schuld
+        text: "Bei einem Missverständnis ist immer der Empfänger schuld."
+        answer: false
+        explanation: "Auch der Sender kann etwas weglassen, und manche Wörter sind mehrdeutig."
+      - type: single-choice
+        id: nachfragen
+        text: "Der Vater sagt: „Hol bitte Brot.“ Welche Nachfrage verhindert am ehesten ein Missverständnis?"
+        options:
+          - text: Warum magst du Brot?
+            correct: false
+            info: "Das klärt nicht, was zu tun ist."
+          - text: Bis wann brauchst du es?
+            correct: true
+            info: "Die Zeit fehlte in der Nachricht."
+          - text: Hast du Hunger?
+            correct: false
+            info: "Das klärt den Auftrag nicht."
+          - text: Ist Brot gesund?
+            correct: false
+            info: "Das hat mit dem Auftrag nichts zu tun."
+        explanation: "Eine gute Nachfrage holt, was in der Nachricht fehlt."

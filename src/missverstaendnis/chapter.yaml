@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Missverständnisse
+summary: Sender, Nachricht, Empfänger und wo ein Gespräch kippt.
+pages: [wiederholung, modell, ursachen]
