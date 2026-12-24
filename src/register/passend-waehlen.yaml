@@ -12,7 +12,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Am Morgen sagst du zu einer Freundin „Hey!“. Zur Schulleiterin sagst du etwas anderes. Wie nah oder fern, kennst du aus „Nähe und Distanz“. Rate:
+          Am Morgen sagst du zu einer Freundin „Hey!“. Zur Schulleiterin sagst du etwas anderes. Wie man nah oder fern spricht, kennst du aus „Nähe und Distanz“. Rate:
       - type: single-choice
         id: anrede-raten
         text: Welches Sprachregister passt, wenn du der Schulleiterin auf dem Flur begegnest?
@@ -98,9 +98,13 @@ blocks:
           fassungen: { data: regler-naehe }
           texte: { data: regler-texte }
           situationen:
-            - { text: "Du sagst es deinem Bruder.", stufe: 1 }
-            - { text: "Du schreibst an ein Amt.", stufe: 5 }
-            - { text: "Du bittest eine erwachsene Person, die du nicht kennst, höflich.", stufe: 4 }
+            - { text: "Du sagst es deinem Bruder.", stufe: 1, botschaften: "fenster termin verspaetung" }
+            - { text: "Du schreibst an ein Amt.", stufe: 5, botschaften: "absage termin" }
+            - {
+                text: "Du bittest eine erwachsene Person, die du nicht kennst, höflich.",
+                stufe: 4,
+                botschaften: "fenster termin",
+              }
         examples:
           accepted:
             - answer: { werte: [2] }
@@ -154,7 +158,7 @@ blocks:
         points:
           - text: Die drei Nachrichten sind verschieden förmlich.
             source: /register/passend-waehlen/#regel
-          - text: An die Schulleitung stehen eine Anrede und ganze Sätze, ohne Schnörkel.
+          - text: Die Nachricht an die Schulleitung hat eine Anrede und ganze Sätze, ohne Schnörkel.
             source: /register/passend-waehlen/#regel
           - text: Deine Begründung nennt Gegenüber, Ort oder Zweck.
             kind: form

@@ -183,3 +183,14 @@ it("situation: nur die erlaubten Stufen zählen, jede andere hat eine Meldung", 
   }
   expect(ziele.size).toBe(5);
 });
+
+it("nah mit Situationen: Situation und passende Botschaft erscheinen", () => {
+  const p: ReglerProps = { ...props, modus: "fassung", nah: true, situationen: [{ text: "S", stufe: 4 }] };
+  for (const seed of seeds) {
+    const task = generate(seed, p);
+    expect(task.situation).toBe("S");
+    expect(task.ziel).toBe(4);
+    expect(check(task, solution(task))).toBe(true);
+    expect(check(task, wrong(task))).toBe(false);
+  }
+});

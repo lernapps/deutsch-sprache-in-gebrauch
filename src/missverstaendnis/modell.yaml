@@ -107,7 +107,7 @@ blocks:
           - text: "Eine Maus kann nicht in die Schule."
             correct: false
             info: "Das erklärt das Missverständnis nicht."
-        explanation: "Ein Missverständnis hat selten nur eine Ursache bei einer Person."
+        explanation: "Oft liegt es nicht nur an einer Person."
       - type: single-choice
         id: nachfragen
         text: "Der Vater sagt: „Hol bitte Brot.“ Er meint ein dunkles Brot für das Abendessen, du denkst an Brötchen für morgen. Welche Nachfrage klärt genau das?"

@@ -201,11 +201,14 @@ function fassung(props: ReglerProps, next: () => number): Pick<Task, "items" | "
 const NACHBARN: Readonly<Record<number, number>> = { 2: 3, 3: 2, 4: 5, 5: 4 };
 
 /** `fassung` mit `nah`: die gesuchte Fassung, ihre Nachbarstufe und eine weit entfernte. */
-function fassungNah(props: ReglerProps, next: () => number): Pick<Task, "items" | "ziel"> {
-  const ziel = eines(props.ziele ?? [2, 3, 4, 5], next);
+function fassungNah(props: ReglerProps, next: () => number): Pick<Task, "items" | "ziel" | "situation"> {
+  const situation = props.situationen?.length ? eines(props.situationen, next) : undefined;
+  const ziel = situation?.stufe ?? eines(props.ziele ?? [2, 3, 4, 5], next);
   const nachbar = NACHBARN[ziel] ?? 1;
-  const passend = botschaften(props.fassungen).filter((b) =>
-    [ziel, nachbar].every((s) => props.fassungen.some((f) => f.botschaft === b && f.stufe === s)),
+  const passend = botschaften(props.fassungen).filter(
+    (b) =>
+      (!situation?.botschaften || situation.botschaften.split(" ").includes(b)) &&
+      [ziel, nachbar].every((s) => props.fassungen.some((f) => f.botschaft === b && f.stufe === s)),
   );
   const b = eines(passend, next);
   const gruppe = props.fassungen.filter((f) => f.botschaft === b);
@@ -216,7 +219,7 @@ function fassungNah(props: ReglerProps, next: () => number): Pick<Task, "items" 
       next,
     ),
   );
-  return { items: mischen([...items, eines(weit, next)], next), ziel };
+  return { items: mischen([...items, eines(weit, next)], next), ziel, situation: situation?.text };
 }
 
 /** Ob die Stufen der Folge nie kleiner werden. */

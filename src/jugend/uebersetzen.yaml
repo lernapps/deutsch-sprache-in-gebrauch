@@ -85,9 +85,17 @@ blocks:
           fassungen: { data: regler-jugend }
           texte: { data: regler-texte }
           situationen:
-            - { text: "Du sprichst mit deinem besten Freund.", stufe: 1 }
-            - { text: "Du sprichst im Unterricht mit deiner Lehrerin, ganz normal und verständlich.", stufe: 3 }
-            - { text: "Du sprichst bei einer Feier sehr förmlich vor fremden Erwachsenen.", stufe: 5 }
+            - { text: "Du sprichst mit deinem besten Freund.", stufe: 1, botschaften: "aufgabe film party" }
+            - {
+                text: "Du sprichst im Unterricht mit deiner Lehrerin, ganz normal und verständlich.",
+                stufe: 3,
+                botschaften: "aufgabe film party",
+              }
+            - {
+                text: "Du sprichst bei einer Feier sehr förmlich vor fremden Erwachsenen.",
+                stufe: 5,
+                botschaften: "aufgabe film party",
+              }
         examples:
           accepted:
             - answer: { werte: [1] }

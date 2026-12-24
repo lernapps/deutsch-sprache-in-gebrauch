@@ -45,7 +45,7 @@ blocks:
           - ["Endung", "„-tion“, „-ität“, „-eur“"]
           - ["Schreibung", "„eau“, „th“, „sh“"]
           - ["Aussprache", "Buchstabe klingt anders als gewohnt („ea“ wie „i“)"]
-          - ["Betonung", "nicht auf der ersten Silbe"]
+          - ["Betonung", "auf der letzten Silbe (Büro, Nation)"]
       - type: note
         title: "Merke: Ein Merkmal ist ein Hinweis, kein Beweis"
         blocks:
@@ -55,7 +55,7 @@ blocks:
               am Ende, wie im Französischen („bureau“). Auch die Mehrzahl täuscht: „die Computer“ sieht deutsch aus.
               Prüfe deshalb alle vier Stellen, nicht nur eine.
 
-              Auch umgekehrt: „buchstabieren“ hat einen deutschen Stamm, „Handy“ sieht nur englisch aus.
+              Es gibt auch den anderen Fall: „buchstabieren“ hat eine fremde Endung an einem deutschen Stamm.
   - type: section
     id: uebung
     title: Übung

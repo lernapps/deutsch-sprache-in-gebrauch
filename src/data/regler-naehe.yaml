@@ -20,15 +20,15 @@
 - botschaft: verspaetung
   stufe: 4
   schalter: Schrift
-  text: "Auf dem Handy des Trainers: Ich komme leider später, weil mein Bus ausgefallen ist."
+  text: "Als Text auf dem Handy des Trainers: Ich komme leider später, weil mein Bus ausgefallen ist."
   zuLinks: "-"
   zuRechts: „leider“, ein Nebensatz mit „weil“
 - botschaft: verspaetung
   stufe: 5
   schalter: Schrift
-  text: "Im Briefkasten: Leider werde ich mich verspäten, da mein Bus ausfällt."
+  text: "Im Briefkasten: Hiermit teile ich Ihnen mit, dass ich mich verspäten werde."
   zuLinks: "-"
-  zuRechts: „Leider werde ich mich verspäten“ und „da“
+  zuRechts: „Hiermit teile ich Ihnen mit“
 - botschaft: absage
   stufe: 1
   schalter: Laut
@@ -116,6 +116,6 @@
 - botschaft: termin
   stufe: 5
   schalter: Schrift
-  text: "Auf dem Amtspapier: Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet."
+  text: "In einem Amtsschreiben: Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet."
   zuLinks: "-"
   zuRechts: „Ich bitte um Mitteilung“ und „zu welchem Zeitpunkt“, kein Du

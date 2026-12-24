@@ -10,6 +10,7 @@
 - text: Du schreibst an eine Firma, um dich um ein Praktikum zu bewerben.
   stufe: 5
   merkmale: Du kennst die Leute nicht, und es geht um etwas Wichtiges.
+  auch: "4"
 - text: Du schreibst an das Rathaus wegen eines kaputten Spielgeräts.
   stufe: 5
   merkmale: Es ist ein Amt, Fremde lesen es, und es wird abgelegt.

@@ -19,7 +19,7 @@ blocks:
       - text: ein großes Gebäude für Könige
         correct: false
         info: Ein Gebäude klemmt nicht.
-      - text: der Riegel, mit dem man ein Buch zuklappt
+      - text: ein Schlüsselbund
         correct: false
         info: Das heißt nicht „Schloss“.
       - text: "das Ende eines Briefes"

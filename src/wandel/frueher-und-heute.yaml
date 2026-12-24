@@ -105,7 +105,7 @@ blocks:
             info: "Das ist die heutige Bedeutung. Der Text ist alt."
           - text: ein Gefährte, der mit einem unterwegs ist
             correct: true
-            info: "Früher war ein Geselle jemand, mit dem man Unterkunft und Weg teilte."
+            info: "Früher war ein Geselle jemand, mit dem man die Unterkunft teilte."
           - text: ein Lehrling, der noch nichts kann
             correct: false
             info: "Vom Lernen steht nichts im Satz."

@@ -70,7 +70,7 @@ blocks:
         id: frage-zu-ursache
         text: "Welche Ursache steckt dahinter?"
         pairs:
-          - { left: "Oma liest „Nimm den Stick mit“ und packt einen Zweig ein.", right: "mehrdeutiges Wort" }
+          - { left: "Oma liest „Bring die Blätter mit“ und sammelt Laub.", right: "mehrdeutiges Wort" }
           - { left: "Neu im Verein hört Ali: „Wir treffen uns bei Kalle.“", right: "fehlendes Vorwissen" }
           - { left: "„Na super“, sagt Mia und rollt mit den Augen.", right: "Ton, Körpersprache" }
           - { left: "„Ich komme später.“", right: "Nachricht unvollständig" }

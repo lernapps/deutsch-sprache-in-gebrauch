@@ -29,7 +29,7 @@ blocks:
           - text: laut und fern
             correct: true
             info: "Sie wird gesprochen, klingt aber wie ein Bericht."
-        explanation: "Laut kann fern sein. Passen Medium und Haltung so über Kreuz, heißt das Kreuzfall."
+        explanation: "Laut kann fern sein. Gehen Medium und Haltung so über Kreuz, heißt das Kreuzfall."
   - type: section
     id: regel
     title: Umschreiben
@@ -60,9 +60,13 @@ blocks:
           fassungen: { data: regler-naehe }
           texte: { data: regler-texte }
           situationen:
-            - { text: "Dein bester Freund soll es erfahren.", stufe: 1 }
-            - { text: "Jemand aus deiner Klasse, mit dem du selten sprichst, soll es erfahren.", stufe: 3 }
-            - { text: "Fremde sollen es ganz förmlich erfahren.", stufe: 5 }
+            - { text: "Dein bester Freund soll es erfahren.", stufe: 1, botschaften: "verspaetung absage" }
+            - {
+                text: "Jemand aus deiner Klasse, mit dem du selten sprichst, soll es erfahren.",
+                stufe: 3,
+                botschaften: "verspaetung absage",
+              }
+            - { text: "Fremde sollen es ganz förmlich erfahren.", stufe: 5, botschaften: "verspaetung absage" }
         examples:
           accepted:
             - answer: { werte: [1] }
@@ -81,8 +85,8 @@ blocks:
           texte: { data: regler-texte }
           nah: true
           situationen:
-            - { text: "Jemand aus deiner Familie soll es erfahren.", stufe: 2 }
-            - { text: "Eine Lehrkraft soll es höflich erfahren.", stufe: 4 }
+            - { text: "Jemand aus deiner Familie soll es erfahren.", stufe: 2, botschaften: "verspaetung absage" }
+            - { text: "Eine Lehrkraft soll es höflich erfahren.", stufe: 4, botschaften: "verspaetung absage" }
         examples:
           accepted:
             - answer: { werte: [2] }
@@ -109,7 +113,7 @@ blocks:
         explanation: "Passend heißt: fern genug und doch klar."
       - type: multiple-choice
         id: zieht-zu-distanz
-        text: "Welche Änderungen machen „hab Stress, komm nich“ förmlicher, ohne es zu verschrauben?"
+        text: "Welche Änderungen machen „hab Stress, komm nich“ förmlicher, ohne geschraubt zu klingen?"
         options:
           - text: "„Ich habe“ statt „hab“"
             correct: true

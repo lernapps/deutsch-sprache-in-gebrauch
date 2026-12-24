@@ -54,7 +54,7 @@ blocks:
           - text: "Sieht das neue Ding dem alten in der Form ähnlich?"
             correct: false
             info: "Eine Heirat ist ein Fest, kein Bild für ein Fest."
-          - text: "Stammt das Wort heute aus einer anderen Sprache?"
+          - text: "Stammt das Wort aus einer anderen Sprache?"
             correct: false
             info: "Das fragt nach der Herkunft, nicht nach dem Wandel."
         explanation: "Verengung: heute weniger Dinge als früher."
@@ -85,7 +85,7 @@ blocks:
           - { left: "„Schlange“: erst nur das Tier, heute auch Menschen hintereinander", right: "Übertragung" }
           - { left: "„Sache“: erst ein Streit vor Gericht, heute jedes Ding", right: "Erweiterung" }
           - { left: "„List“: erst Wissen, heute ein Trick zum Täuschen", right: "Verschlechterung" }
-          - { left: "„Ritter“: erst jeder Reiter, dann ein Mann von Adel", right: "Verbesserung" }
+          - { left: "„Ritter“: erst ein Reiter, später ein angesehener Mann von Adel", right: "Verbesserung" }
           - { left: "„Leiche“: erst jeder Körper, heute nur ein toter", right: "Verengung" }
         explanation: "Die Fragen sind: mehr oder weniger, besser oder schlechter, oder ein Bild?"
       - type: vue-component
@@ -124,5 +124,5 @@ blocks:
         solution: |
           Beispiel: „folgen“ hieß zuerst, hinter jemandem herzugehen. Heute kannst du im Netz jemandem „folgen“, also
           seine Beiträge sehen, ohne zu gehen. Das ist eine Übertragung, weil das Bild vom Hinterhergehen auf das Netz
-          passt. Auch „Erweiterung“ ist möglich, weil „folgen“ jetzt mehr Dinge meint. Beides gilt hier, weil man das Netz-Folgen als Bild (Übertragung)
-          oder als zusätzliche Bedeutung sehen kann. Wichtig ist, dass deine Begründung zur Art passt.
+          passt.
+          Wichtig ist, dass deine Begründung zur Art passt.

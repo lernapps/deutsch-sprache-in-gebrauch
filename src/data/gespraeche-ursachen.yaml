@@ -21,7 +21,7 @@
   sender: Der Chorleiter
   empfaenger: das neue Mitglied
   satz: Wir beginnen mit dem Kanon.
-  meint: ein Lied, das nacheinander einsetzt
+  meint: ein Lied, bei dem die Stimmen nacheinander einsetzen
   versteht: dass alle gleichzeitig singen
   stellen: empfaenger sender
   ursachen: vorwissen
@@ -42,7 +42,7 @@
   meint: dass er ernsthaft ein Praktikum sucht
   versteht: dass es ein Scherz ist
   stellen: nachricht sender
-  ursachen: ton
+  ursachen: ton unvollstaendig
   frage: Suchst du wirklich ein Praktikum?
 - id: held
   sender: Die Schwester
@@ -51,7 +51,7 @@
   meint: einen liebevollen Scherz
   versteht: Spott
   stellen: nachricht sender
-  ursachen: ton
+  ursachen: ton mehrdeutig
   frage: War das ein Scherz oder ärgerst du dich?
 - id: abholen
   sender: Kim
@@ -68,7 +68,7 @@
   satz: Um fünf, okay?
   meint: dass sie um fünf den Hund ausführt
   versteht: dass er um fünf kocht
-  stellen: sender nachricht empfaenger
+  stellen: sender nachricht
   ursachen: unvollstaendig zuhoeren
   frage: Was soll um fünf passieren?
 - id: turnschuhe
