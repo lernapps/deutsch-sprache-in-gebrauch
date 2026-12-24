@@ -49,6 +49,10 @@ keine abwertenden Beispiele, keine echten Personen oder Marken.
 - Begriffe und Regeln: `matching`, `multiple-choice`, `true-false`.
 - `Wortnetz`, Modus `steckbrief` (Kapitel herkunft, wandel): Daten `src/data/steckbriefe.yaml`.
 - `Regler` (naehe, jugend, register): Daten `src/data/regler-*.yaml`.
+- `Regler` Modus `situation` (Seite `passend-waehlen`): Situation lesen, Stufe einstellen; Daten
+  `regler-situationen-klar.yaml` und `-misch.yaml`. Modus `fassung`: ohne Schalter fällt die Ortsangabe vor dem
+  Doppelpunkt weg; `botschaften` je Situation so wählen, dass Inhalt und Medium passen. Eine Botschaft hat auf
+  allen Stufen denselben Inhalt.
 - `Kommunikationsmodell` (missverstaendnis): Daten `src/data/gespraeche.yaml` (Seite `modell`, `nurStelle`) und
   `src/data/gespraeche-ursachen.yaml` (Seite `ursachen`), verschiedene Gespräche.
 - Zweite, schwerere Runde nach der ersten: `Regler` mit `nah: true` (Nachbarstufe als Ablenker), `Wortnetz` mit
@@ -90,4 +94,5 @@ Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `src/app.yaml` eintrag
 - Regler `situation`: nur die erlaubten Stufen zählen (`stufe`, `auch`), kein pauschaler Spielraum.
 - Etiketten in Fassungen nennen das Medium nicht („Auf dem Display“ statt „Chat“).
 - Matching nicht über gemeinsame Wörter oder Buchstaben lösbar.
+- Zu jeder neuen Aufgabe prüfen, ob die Antwort direkt darüber steht (Beispielwörter nicht wiederverwenden).
 - Die Probe im Modell: „Hätte es jeder andere auch falsch verstanden?“ Stellen in den Daten folgen ihr.

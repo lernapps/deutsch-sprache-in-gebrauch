@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 2 }
+failedChecks: { checks-pass: 4 }
 ---
 
 # Plan: deutsch-sprache-in-gebrauch, first version
@@ -222,9 +222,9 @@ Je Seite (Einstieg · Wechsel · Ertrag):
 - [x] Regler-Modus situation; Kapitel register: passend-waehlen, netiquette
 - [x] Komponente Kommunikationsmodell; Kapitel missverstaendnis: modell, ursachen
 - [x] Startseite, Glossar und Selbsteinschätzungen
-- [ ] Zwei Prüfer (Kind, Fachprüfung mit Regelwerk), Korrekturen, dann Fable-Prüfer, Korrekturen, Nachprüfung
+- [x] Zwei Prüfer (Kind, Fachprüfung mit Regelwerk), Korrekturen, dann Fable-Prüfer, Korrekturen, Nachprüfung
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
