@@ -2,3 +2,11 @@
 title: Nähe und Distanz
 summary: Wie du sprichst und schreibst, hängt davon ab, wie nah du jemandem bist.
 pages: [wiederholung, medium-und-haltung, kreuzfaelle]
+selfAssessment:
+  pages:
+    - exercises:
+        - /naehe/medium-und-haltung/#vier-felder
+        - /naehe/medium-und-haltung/#regler-naehe-schalter
+    - exercises:
+        - /naehe/kreuzfaelle/#regler-einordnen
+        - /naehe/kreuzfaelle/#zieht-zu-distanz

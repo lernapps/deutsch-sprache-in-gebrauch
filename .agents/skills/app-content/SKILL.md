@@ -76,7 +76,8 @@ Keine Bilder. Die Komponenten zeichnen Steckbrief, Zeitleiste, Regler und Modell
 
 ## Adding a chapter or round
 
-Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `src/app.yaml` eintragen; Daten als Datensätze in
+Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `src/app.yaml` eintragen; 2 Übungen je Seite in
+`selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt; Daten als Datensätze in
 `src/data/`; Komponenten nur kopieren oder erweitern; `scope` je Seite; `npx --no -- lernapps check`; Commit.
 
 ## Rules learned from mistakes

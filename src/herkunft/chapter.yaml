@@ -2,3 +2,11 @@
 title: Woher Wörter kommen
 summary: Erbwort, Lehnwort, Fremdwort und wie du sie erkennst.
 pages: [wiederholung, erbwort-lehnwort-fremdwort, fremdwoerter-erkennen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /herkunft/erbwort-lehnwort-fremdwort/#steckbrief-herkunft
+        - /herkunft/erbwort-lehnwort-fremdwort/#lehnwoerter-finden
+    - exercises:
+        - /herkunft/fremdwoerter-erkennen/#merkmal-zuordnen
+        - /herkunft/fremdwoerter-erkennen/#noch-fremd

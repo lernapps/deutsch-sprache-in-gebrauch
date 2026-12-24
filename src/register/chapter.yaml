@@ -2,3 +2,11 @@
 title: Die passende Sprache wählen
 summary: Sprachregister wählen und freundlich im Netz schreiben.
 pages: [wiederholung, passend-waehlen, netiquette]
+selfAssessment:
+  pages:
+    - exercises:
+        - /register/passend-waehlen/#regler-situation-misch
+        - /register/passend-waehlen/#praktikum-satz
+    - exercises:
+        - /register/netiquette/#gute-beitraege
+        - /register/netiquette/#beitrag-bauen

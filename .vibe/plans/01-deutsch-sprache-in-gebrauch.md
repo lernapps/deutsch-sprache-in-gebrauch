@@ -221,7 +221,7 @@ Je Seite (Einstieg · Wechsel · Ertrag):
 - [x] Kapitel jugend: Polpaar jugend-standard, merkmale, uebersetzen
 - [x] Regler-Modus situation; Kapitel register: passend-waehlen, netiquette
 - [x] Komponente Kommunikationsmodell; Kapitel missverstaendnis: modell, ursachen
-- [ ] Startseite, Glossar und Selbsteinschätzungen
+- [x] Startseite, Glossar und Selbsteinschätzungen
 - [ ] Zwei Prüfer (Kind, Fachprüfung mit Regelwerk), Korrekturen, dann Fable-Prüfer, Korrekturen, Nachprüfung
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
