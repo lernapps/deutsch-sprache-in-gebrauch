@@ -24,7 +24,7 @@
 - id: netz.steckbrief.wahl.fremdwort
   text: Fremdwort
 - id: netz.steckbrief.wahl.keine
-  text: aus keiner, es ist geerbt
+  text: aus keiner anderen
 - id: netz.steckbrief.wahl.latein
   text: aus dem Lateinischen
 - id: netz.steckbrief.wahl.franzoesisch
@@ -53,3 +53,5 @@
   text: Sprich „{wort}“ laut. {merkmal} Hörst und siehst du etwas Fremdes?
 - id: netz.steckbrief.falsch.sprache
   text: "Lies die Spur noch einmal: Welche Sprache wird dort genannt?"
+- id: netz.steckbrief.falsch.sprache-keine
+  text: Die Spur nennt andere Sprachen nur zum Vergleich. Sagt sie, dass eine davon „{wort}“ geliefert hat?

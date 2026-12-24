@@ -472,7 +472,8 @@ const steckbrief: Modus = {
       const art = answer[i] === "erbwort" ? "erbwort" : task.richtig?.[i] === "erbwort" ? "verwandt" : answer[i];
       return text(p.texte, `netz.steckbrief.falsch.${art}`, werte);
     }
-    return text(p.texte, `netz.steckbrief.falsch.${f.id}`, werte);
+    const keine = f.id === "sprache" && task.richtig?.[i] === "keine";
+    return text(p.texte, `netz.steckbrief.falsch.${keine ? "sprache-keine" : f.id}`, werte);
   },
   describe(task, p) {
     const felder = task.felder ?? [];
@@ -480,9 +481,12 @@ const steckbrief: Modus = {
     const extra = task.spur ?? (task.heute ? `${text(p.texte, "netz.steckbrief.heute")} ${task.heute}` : "");
     return {
       task: `${task.auftrag} ${extra} ${felder.map(zeile).join(" ")}`,
-      solution: felder
-        .map((f, i) => `${f.name} ${f.optionen.find((o) => o.id === task.richtig?.[i])?.name}`)
-        .join("; "),
+      solution: [
+        felder.map((f, i) => `${f.name} ${f.optionen.find((o) => o.id === task.richtig?.[i])?.name}`).join("; "),
+        task.merkmal ?? "",
+      ]
+        .join(" ")
+        .trim(),
     };
   },
 };

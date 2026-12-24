@@ -3,6 +3,9 @@ title: Das brauchst du hier
 description: Sprachen vergleichen und Wörter aus Bausteinen lesen.
 recap: [deutsch/sprachen-vergleichen, deutsch/ableitung]
 scope: Wiederholt wird, dass man Wörter verschiedener Sprachen vergleichen kann und dass Endungen an einen Stamm treten.
+recapTitles:
+  deutsch/sprachen-vergleichen: Sprachen vergleichen
+  deutsch/ableitung: Ableitung
 blocks:
   - type: text
     text: |
@@ -12,13 +15,16 @@ blocks:
   - type: text
     text: |
       **Ableitung:** Ich kann mit Vorsilben und Nachsilben neue Wörter bilden und ihre Bedeutung erklären. Beispiel:
-      „les“ + „bar“ ergibt „lesbar“. Manche Endungen kommen aus anderen Sprachen, zum Beispiel „-ion“ und „-ität“.
+      „les“ + „-bar“ ergibt „lesbar“. Manche Endungen kommen aus anderen Sprachen, zum Beispiel „-ion“ und „-ität“.
   - type: self-test
-    question: Welches Wort ist mit „Nacht“ verwandt und sieht ihm ähnlich?
+    question: Welches Wort ist mit „Nacht“ verwandt, obwohl es anders aussieht?
     options:
-      - text: englisch „night“
+      - text: lateinisch „nox“
         correct: true
-        info: Die beiden haben eine gemeinsame germanische Wurzel.
+        info: Die beiden stammen von einem gemeinsamen uralten Wort ab.
+      - text: deutsch „Nachricht“
+        correct: false
+        info: „Nachricht“ gehört zu „nach“.
       - text: französisch „soir“
         correct: false
-        info: „soir“ heißt Abend und sieht anders aus.
+        info: „soir“ heißt Abend und kommt von einem anderen Wort.

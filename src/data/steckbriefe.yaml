@@ -1,60 +1,4 @@
 # K-14 Steckbriefe (Herkunft). Jedes Wort am DWDS, Etymologisches Wörterbuch nach Pfeifer, geprüft (2026-12-24).
-- id: vater
-  kern:
-    wort: Vater
-    art: nomen
-    artikel: der
-  nachbarn: []
-  steckbrief:
-    satz: Mein Vater kocht heute.
-    herkunft:
-      art: erbwort
-      sprache: keine
-      spur: "Schon vor über 1200 Jahren stand es im Deutschen, damals als „fater“. Lateinisch heißt es „pater“,
-        englisch „father“: Alle drei haben gemeinsame Ahnen, keines hat das andere abgeschrieben."
-      merkmal: „Vater“ ist kurz, wird vorn betont und hat keine fremde Schreibung oder Aussprache.
-- id: mutter
-  kern:
-    wort: Mutter
-    art: nomen
-    artikel: die
-  nachbarn: []
-  steckbrief:
-    satz: Meine Mutter liest.
-    herkunft:
-      art: erbwort
-      sprache: keine
-      spur: Schon vor über 1200 Jahren stand es im Deutschen, damals als „muoter“. Lateinisch „mater“ und englisch
-        „mother“ sind Verwandte, keine Vorlagen.
-      merkmal: „Mutter“ ist kurz, wird vorn betont und hat keine fremde Schreibung oder Aussprache.
-- id: hand
-  kern:
-    wort: Hand
-    art: nomen
-    artikel: die
-  nachbarn: []
-  steckbrief:
-    satz: Er hebt die Hand.
-    herkunft:
-      art: erbwort
-      sprache: keine
-      spur: "Schon vor über 1200 Jahren stand es im Deutschen, damals als „hant“. Auch Niederländisch und Englisch
-        haben „hand“: gemeinsame germanische Wurzel."
-      merkmal: „Hand“ ist kurz, wird vorn betont und hat keine fremde Schreibung oder Aussprache.
-- id: haus
-  kern:
-    wort: Haus
-    art: nomen
-    artikel: das
-  nachbarn: []
-  steckbrief:
-    satz: Das Haus hat ein rotes Dach.
-    herkunft:
-      art: erbwort
-      sprache: keine
-      spur: Schon vor über 1200 Jahren stand es im Deutschen, damals als „hūs“. Englisch „house“ und niederländisch
-        „huis“ sind Geschwister dieses Worts.
-      merkmal: „Haus“ ist kurz, wird vorn betont und hat keine fremde Schreibung oder Aussprache.
 - id: wasser
   kern:
     wort: Wasser
@@ -66,9 +10,10 @@
     herkunft:
       art: erbwort
       sprache: keine
-      spur: Schon vor über 1200 Jahren stand es im Deutschen, damals als „waʒʒar“. Englisch „water“ ist verwandt,
-        nicht geliehen.
-      merkmal: „Wasser“ ist kurz, wird vorn betont und hat keine fremde Schreibung oder Aussprache.
+      spur:
+        Sprachforscher führen „Wasser“ auf ein sehr altes germanisches Wort zurück. Englisch „water“ und niederländisch
+        „water“ sehen ähnlich aus.
+      merkmal: „Wasser“ ist zweisilbig, vorn betont, Mehrzahl „die Wasser“.
 - id: hund
   kern:
     wort: Hund
@@ -80,23 +25,9 @@
     herkunft:
       art: erbwort
       sprache: keine
-      spur: "Schon vor über 1200 Jahren stand es im Deutschen, damals als „hunt“. Lateinisch „canis“ geht auf dieselbe
-        uralte Wurzel zurück: verwandt, nicht geliehen."
-      merkmal: „Hund“ ist kurz, wird vorn betont und hat keine fremde Schreibung oder Aussprache.
-- id: sonne
-  kern:
-    wort: Sonne
-    art: nomen
-    artikel: die
-  nachbarn: []
-  steckbrief:
-    satz: Die Sonne scheint.
-    herkunft:
-      art: erbwort
-      sprache: keine
-      spur: Schon vor über 1200 Jahren stand es im Deutschen, damals als „sunna“. Englisch „sun“ und niederländisch
-        „zon“ sind Verwandte.
-      merkmal: „Sonne“ ist kurz, wird vorn betont und hat keine fremde Schreibung oder Aussprache.
+      spur: „Hund“ geht auf ein sehr altes germanisches Wort zurück. Die Engländer sagen „hound“ (Jagdhund), die
+        Römer sagten „canis“.
+      merkmal: „Hund“ ist einsilbig, Mehrzahl „die Hunde“.
 - id: feuer
   kern:
     wort: Feuer
@@ -108,22 +39,8 @@
     herkunft:
       art: erbwort
       sprache: keine
-      spur: Schon vor über 1200 Jahren stand es im Deutschen, damals als „fiur“. Englisch „fire“ und niederländisch
-        „vuur“ sind Verwandte.
-      merkmal: „Feuer“ ist kurz, wird vorn betont und hat keine fremde Schreibung oder Aussprache.
-- id: mauer
-  kern:
-    wort: Mauer
-    art: nomen
-    artikel: die
-  nachbarn: []
-  steckbrief:
-    satz: Die Katze sitzt auf der Mauer.
-    herkunft:
-      art: lehnwort
-      sprache: latein
-      spur: Kommt von lateinisch „murus“. Die Germanen übernahmen das Wort, als sie das Bauen mit Stein kennenlernten.
-      merkmal: „Mauer“ wird vorn betont, deutsch geschrieben und bildet die Mehrzahl „Mauern“.
+      spur: „Feuer“ ist germanisch. Englisch „fire“ und griechisch „pyr“ gehen auf dieselbe uralte Wurzel zurück.
+      merkmal: „Feuer“ wird vorn betont, Mehrzahl „die Feuer“.
 - id: fenster
   kern:
     wort: Fenster
@@ -135,8 +52,8 @@
     herkunft:
       art: lehnwort
       sprache: latein
-      spur: Kommt von lateinisch „fenestra“, der Öffnung in der Wand.
-      merkmal: "Betonung vorn, deutsche Endung „-er“, Mehrzahl „die Fenster“: nichts klingt lateinisch."
+      spur: "Die Germanen holten es aus dem Lateinischen: „fenestra“ hieß die Öffnung in der Wand."
+      merkmal: "„Fenster“: Betonung vorn, Ende „-er“, Mehrzahl „die Fenster“."
 - id: keller
   kern:
     wort: Keller
@@ -148,8 +65,8 @@
     herkunft:
       art: lehnwort
       sprache: latein
-      spur: Kommt von lateinisch „cellarium“, der Vorratskammer, mit dem römischen Steinbau.
-      merkmal: Betonung vorn, deutsche Schreibung, Mehrzahl „die Keller“.
+      spur: Das lateinische Wort „cellarium“ (Vorratskammer) kam mit dem römischen Steinbau.
+      merkmal: "„Keller“: Betonung vorn, Mehrzahl „die Keller“."
 - id: ziegel
   kern:
     wort: Ziegel
@@ -162,7 +79,7 @@
       art: lehnwort
       sprache: latein
       spur: Kommt von lateinisch „tegula“, dem Dachziegel.
-      merkmal: Betonung vorn, deutsche Endung „-el“ wie bei „Löffel“.
+      merkmal: "„Ziegel“: Betonung vorn, Ende „-el“ wie bei „Löffel“."
 - id: wein
   kern:
     wort: Wein
@@ -174,8 +91,8 @@
     herkunft:
       art: lehnwort
       sprache: latein
-      spur: Kommt von lateinisch „vinum“. Die Germanen übernahmen es früh.
-      merkmal: Einsilbig, deutsch geschrieben mit „ei“, Mehrzahl „die Weine“.
+      spur: "Die Germanen übernahmen es früh: lateinisch „vinum“."
+      merkmal: "„Wein“: einsilbig, „ei“, Mehrzahl „die Weine“."
 - id: strasse
   kern:
     wort: Straße
@@ -188,7 +105,7 @@
       art: lehnwort
       sprache: latein
       spur: Kommt von spätlateinisch „strata“, der gepflasterten Straße.
-      merkmal: "Betonung vorn, „ß“ und Mehrzahl „Straßen“: typisch deutsch."
+      merkmal: "„Straße“: Betonung vorn, mit „ß“, Mehrzahl „die Straßen“."
 - id: kirsche
   kern:
     wort: Kirsche
@@ -201,20 +118,7 @@
       art: lehnwort
       sprache: latein
       spur: Kam mit dem Obstanbau der Römer aus dem Lateinischen.
-      merkmal: Betonung vorn, deutsche Schreibung, Mehrzahl „Kirschen“.
-- id: kueche
-  kern:
-    wort: Küche
-    art: nomen
-    artikel: die
-  nachbarn: []
-  steckbrief:
-    satz: In der Küche riecht es gut.
-    herkunft:
-      art: lehnwort
-      sprache: latein
-      spur: Kommt von lateinisch „coquina“, zu „coquere“ (kochen).
-      merkmal: "Umlaut „ü“, Betonung vorn: klingt ganz deutsch."
+      merkmal: "„Kirsche“: Betonung vorn, Mehrzahl „die Kirschen“."
 - id: tisch
   kern:
     wort: Tisch
@@ -226,8 +130,8 @@
     herkunft:
       art: lehnwort
       sprache: latein
-      spur: Kommt von lateinisch „discus“, der runden Platte.
-      merkmal: Einsilbig, deutsches „sch“, Mehrzahl „Tische“.
+      spur: Es geht auf lateinisch „discus“ (runde Platte) zurück, ein Wort, das man ins Deutsche holte.
+      merkmal: "„Tisch“: einsilbig, „sch“, Mehrzahl „die Tische“."
 - id: keks
   kern:
     wort: Keks
@@ -240,7 +144,7 @@
       art: lehnwort
       sprache: englisch
       spur: Kommt von englisch „cakes“ (Kuchen), im 19. Jahrhundert.
-      merkmal: „Keks“ wird geschrieben und gesprochen wie ein deutsches Wort, mit Mehrzahl „Kekse“.
+      merkmal: "„Keks“: einsilbig, gesprochen wie geschrieben, Mehrzahl „die Kekse“."
 - id: streik
   kern:
     wort: Streik
@@ -253,20 +157,7 @@
       art: lehnwort
       sprache: englisch
       spur: Kommt von englisch „strike“, im 19. Jahrhundert.
-      merkmal: „Streik“ schreibt man deutsch mit „ei“, und „streiken“ beugt sich wie „weinen“.
-- id: restaurant
-  kern:
-    wort: Restaurant
-    art: nomen
-    artikel: das
-  nachbarn: []
-  steckbrief:
-    satz: Am Sonntag essen wir im Restaurant.
-    herkunft:
-      art: fremdwort
-      sprache: franzoesisch
-      spur: Kommt von französisch „restaurant“, Anfang des 19. Jahrhunderts.
-      merkmal: "Schreibung „au“ wie „o“ und ein Ende, das man durch die Nase spricht: noch französisch."
+      merkmal: "„Streik“: Schreibung „ei“, und „streiken“ wird wie „weinen“ verändert."
 - id: garage
   kern:
     wort: Garage
@@ -279,7 +170,7 @@
       art: fremdwort
       sprache: franzoesisch
       spur: Kommt von französisch „garage“, Anfang des 20. Jahrhunderts.
-      merkmal: "Betonung in der Mitte, „g“ vor „e“ wie „sch“: das ist nicht deutsch gesprochen."
+      merkmal: "„Garage“: Betonung in der Mitte, das zweite „g“ klingt wie „sch“."
 - id: toilette
   kern:
     wort: Toilette
@@ -291,8 +182,8 @@
     herkunft:
       art: fremdwort
       sprache: franzoesisch
-      spur: Kommt von französisch „toilette“, um 1700.
-      merkmal: „oi“ wird wie „oa“ gesprochen, die Betonung liegt in der Mitte.
+      spur: Kommt von französisch „toilette“, ursprünglich ein kleines Tuch.
+      merkmal: "„Toilette“: „oi“ klingt wie „oa“, Betonung in der Mitte."
 - id: computer
   kern:
     wort: Computer
@@ -305,7 +196,7 @@
       art: fremdwort
       sprache: englisch
       spur: Wurde in der Mitte des 20. Jahrhunderts aus dem amerikanischen Englisch übernommen.
-      merkmal: "Man spricht „kom-pju-ter“: „pu“ klingt wie „pju“."
+      merkmal: "„Computer“: man spricht „kom-pju-ter“."
 - id: team
   kern:
     wort: Team
@@ -318,7 +209,7 @@
       art: fremdwort
       sprache: englisch
       spur: Kommt von englisch „team“, um 1900.
-      merkmal: „ea“ spricht man wie „ie“, so schreibt man Deutsch sonst nicht.
+      merkmal: "„Team“: „ea“ klingt wie „ie“, Mehrzahl „die Teams“."
 - id: interview
   kern:
     wort: Interview
@@ -331,7 +222,7 @@
       art: fremdwort
       sprache: englisch
       spur: Kommt von englisch „interview“, um 1870.
-      merkmal: „view“ wird wie „wju“ gesprochen.
+      merkmal: "„Interview“: „view“ klingt wie „wju“."
 - id: jeans
   kern:
     wort: Jeans
@@ -344,7 +235,7 @@
       art: fremdwort
       sprache: englisch
       spur: Kam im 20. Jahrhundert aus dem amerikanischen Englisch.
-      merkmal: „J“ klingt wie „dsch“, „ea“ wie „i“.
+      merkmal: "„Jeans“: „J“ klingt wie „dsch“, „ea“ wie „i“."
 - id: information
   kern:
     wort: Information
@@ -357,7 +248,7 @@
       art: fremdwort
       sprache: latein
       spur: Gehört zu „informieren“ aus lateinisch „informare“ (bilden, unterrichten).
-      merkmal: "Die Endung „-tion“ und die Betonung am Ende: nicht deutsch gebaut."
+      merkmal: "„Information“: Endung „-tion“, Betonung am Ende."
 - id: universitaet
   kern:
     wort: Universität
@@ -370,7 +261,7 @@
       art: fremdwort
       sprache: latein
       spur: Kommt von lateinisch „universitas“ (Gesamtheit).
-      merkmal: Die Endung „-ität“ und die Betonung hinten verraten das Fremde.
+      merkmal: "„Universität“: Endung „-ität“, Betonung am Ende."
 - id: qualitaet
   kern:
     wort: Qualität
@@ -383,4 +274,45 @@
       art: fremdwort
       sprache: latein
       spur: Kommt von lateinisch „qualitas“ (Beschaffenheit), im 16. Jahrhundert.
-      merkmal: Die Endung „-ität“ und die Betonung hinten.
+      merkmal: "„Qualität“: Endung „-ität“, Betonung am Ende."
+- id: stern
+  kern:
+    wort: Stern
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Ein Stern leuchtet.
+    herkunft:
+      art: erbwort
+      sprache: keine
+      spur: „Stern“ ist germanisch und stammt von einem noch viel älteren Wort. Englisch „star“ und niederländisch
+        „ster“ sind ähnlich.
+      merkmal: „Stern“ ist einsilbig, Mehrzahl „die Sterne“.
+- id: auge
+  kern:
+    wort: Auge
+    art: nomen
+    artikel: das
+  nachbarn: []
+  steckbrief:
+    satz: Er hat ein blaues Auge.
+    herkunft:
+      art: erbwort
+      sprache: keine
+      spur: „Auge“ ist germanisch und stammt von einem uralten Wort für „sehen“. Englisch „eye“ und gotisch „augo“
+        sind ähnlich.
+      merkmal: „Auge“ wird vorn betont, Mehrzahl „die Augen“.
+- id: baum
+  kern:
+    wort: Baum
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Der Baum verliert Blätter.
+    herkunft:
+      art: erbwort
+      sprache: keine
+      spur: „Baum“ ist germanisch. Niederländisch „boom“ sieht ähnlich aus, Englisch „beam“ heißt heute „Balken“.
+      merkmal: „Baum“ ist einsilbig, Mehrzahl „die Bäume“.
