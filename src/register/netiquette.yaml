@@ -91,7 +91,7 @@ blocks:
         text: "Bau aus den Teilen einen freundlichen Forenbeitrag."
         items:
           - "„Hallo zusammen,“"
-          - "„ich habe eine Frage zur Aufgabe 3.“"
+          - "„ich habe eine Frage zur dritten Aufgabe.“"
           - "„Ich verstehe den zweiten Schritt nicht. Kann mir jemand helfen?“"
           - "„Danke und viele Grüße!“"
         explanation: "Gruß, Anliegen, Problem, Dank."
