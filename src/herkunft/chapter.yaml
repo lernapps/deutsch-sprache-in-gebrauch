@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Woher Wörter kommen
+summary: Erbwort, Lehnwort, Fremdwort und wie du sie erkennst.
+pages: [wiederholung, erbwort-lehnwort-fremdwort]

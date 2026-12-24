@@ -26,6 +26,7 @@ Kinder füllen Steckbriefe zu Wörtern aus, ordnen Äußerungen auf Regler und S
 
 - Archetyp Explainer, Format 2, `strand: deutsch/sprache`: Erklärseiten mit Übungen, so verlangt es das Issue.
 - Nähe/Distanz nach Koch und Oesterreicher, Darstellung: K. Ulrich, M. Michalak (2019), „Konzeptionelle Mündlichkeit – Konzeptionelle Schriftlichkeit“, lesen.bayern.de (gelesen). Medium getrennt von der Haltung; Kontinuum, keine zwei Fächer. Kindern „Nähe“ und „Distanz“ erklären, die Fachwörter nur nennen.
+- `scope`: ja, die App hat offene Aufgaben; jede Seite bekommt einen.
 - Creator: Die fachlichen und didaktischen Checkpoints beantwortet die Orchestrator-Session; Freigabe, Rechte, Stil der Mensch.
 
 ## Notes
@@ -200,12 +201,12 @@ Je Seite (Einstieg · Wechsel · Ertrag):
 
 - [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Daten und Komponente Wortnetz (Kopie) mit Modus steckbrief, Musterseite herkunft/erbwort-lehnwort-fremdwort mit Wiederholung; zeigt: Steckbrief ausfüllen, sortieren, Rückmeldung mit Merkmal
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->

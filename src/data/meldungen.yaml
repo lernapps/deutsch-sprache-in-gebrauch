@@ -1,0 +1,55 @@
+# Texte der Komponenten für Kinder.
+- id: netz.steckbrief.auftrag.herkunft
+  text: Fülle den Steckbrief für „{wort}“ aus.
+- id: netz.steckbrief.auftrag.wandel
+  text: Fülle die Zeitleiste für „{wort}“ aus.
+- id: netz.steckbrief.spur
+  text: "Spur:"
+- id: netz.steckbrief.frueher
+  text: "früher:"
+- id: netz.steckbrief.heute
+  text: "heute:"
+- id: netz.steckbrief.feld.gruppe
+  text: "Gruppe:"
+- id: netz.steckbrief.feld.sprache
+  text: Aus welcher Sprache?
+- id: netz.steckbrief.feld.frueher
+  text: "Frühere Bedeutung:"
+- id: netz.steckbrief.feld.art
+  text: "Art des Wandels:"
+- id: netz.steckbrief.wahl.erbwort
+  text: Erbwort
+- id: netz.steckbrief.wahl.lehnwort
+  text: Lehnwort
+- id: netz.steckbrief.wahl.fremdwort
+  text: Fremdwort
+- id: netz.steckbrief.wahl.keine
+  text: aus keiner, es ist geerbt
+- id: netz.steckbrief.wahl.latein
+  text: aus dem Lateinischen
+- id: netz.steckbrief.wahl.franzoesisch
+  text: aus dem Französischen
+- id: netz.steckbrief.wahl.englisch
+  text: aus dem Englischen
+- id: netz.steckbrief.wahl.erweiterung
+  text: Erweiterung
+- id: netz.steckbrief.wahl.verengung
+  text: Verengung
+- id: netz.steckbrief.wahl.verbesserung
+  text: Verbesserung
+- id: netz.steckbrief.wahl.verschlechterung
+  text: Verschlechterung
+- id: netz.steckbrief.wahl.uebertragung
+  text: Übertragung
+- id: netz.steckbrief.fehlt
+  text: Fülle zuerst beide Felder aus.
+- id: netz.steckbrief.falsch.erbwort
+  text: "Lies die Spur noch einmal: Hat eine andere Sprache das Wort „{wort}“ geliefert?"
+- id: netz.steckbrief.falsch.verwandt
+  text: "Lies die Spur genau: Verwandte Wörter in anderen Sprachen heißen noch nicht, dass „{wort}“ geliehen ist."
+- id: netz.steckbrief.falsch.lehnwort
+  text: Sprich „{wort}“ laut. {merkmal} Ist wirklich alles daran angepasst?
+- id: netz.steckbrief.falsch.fremdwort
+  text: Sprich „{wort}“ laut. {merkmal} Hörst und siehst du etwas Fremdes?
+- id: netz.steckbrief.falsch.sprache
+  text: "Lies die Spur noch einmal: Welche Sprache wird dort genannt?"

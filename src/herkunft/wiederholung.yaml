@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Sprachen vergleichen und Wörter aus Bausteinen lesen.
+recap: [deutsch/sprachen-vergleichen, deutsch/ableitung]
+scope: Wiederholt wird, dass man Wörter verschiedener Sprachen vergleichen kann und dass Endungen an einen Stamm treten.
+blocks:
+  - type: text
+    text: |
+      **Sprachen vergleichen:** Ich kann Wörter, Sätze und Schreibweisen in verschiedenen Sprachen vergleichen und
+      Gemeinsamkeiten und Unterschiede benennen. Beispiel: „Nacht“, englisch „night“, niederländisch „nacht“ ähneln
+      sich.
+  - type: text
+    text: |
+      **Ableitung:** Ich kann mit Vorsilben und Nachsilben neue Wörter bilden und ihre Bedeutung erklären. Beispiel:
+      „les“ + „bar“ ergibt „lesbar“. Manche Endungen kommen aus anderen Sprachen, zum Beispiel „-ion“ und „-ität“.
+  - type: self-test
+    question: Welches Wort ist mit „Nacht“ verwandt und sieht ihm ähnlich?
+    options:
+      - text: englisch „night“
+        correct: true
+        info: Die beiden haben eine gemeinsame germanische Wurzel.
+      - text: französisch „soir“
+        correct: false
+        info: „soir“ heißt Abend und sieht anders aus.

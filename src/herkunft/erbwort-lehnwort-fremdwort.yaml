@@ -1,0 +1,123 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Erbwort, Lehnwort, Fremdwort
+description: Erkenne an Spur und Aussehen, wie ein Wort ins Deutsche kam.
+competencies: [erbwort-lehnwort-fremdwort]
+scope: |
+  Erbwörter gehören seit den ältesten Zeiten zum deutschen Wortschatz (Vater, Hand, Haus); Verwandte in anderen
+  Sprachen bedeuten nicht, dass sie geliehen sind. Lehnwörter kamen aus einer anderen Sprache und haben sich in
+  Aussprache, Schreibung und Beugung angepasst (Mauer aus lateinisch murus, Fenster aus fenestra, Streik aus
+  englisch strike). Fremdwörter zeigen ihre Herkunft noch (Restaurant, Computer, Information).
+blocks:
+  - type: section
+    id: einstieg
+    title: Vier Wörter, eine Frage
+    blocks:
+      - type: text
+        text: |
+          Du benutzt jeden Tag Wörter, die von weit her kommen. Manche merkt man das an, manche nicht. Rate zuerst:
+          Welches dieser Wörter haben die Deutschen vor langer Zeit aus dem Lateinischen übernommen?
+      - type: single-choice
+        id: rate-latein
+        text: Welches dieser Wörter kam aus dem Lateinischen ins Deutsche?
+        options:
+          - text: Hand
+            correct: false
+            info: „Hand“ gibt es seit den ältesten deutschen Texten, es kam nicht aus Latein.
+          - text: Vater
+            correct: false
+            info: „Vater“ ähnelt lateinisch „pater“, ist aber nur verwandt, nicht geliehen.
+          - text: Fenster
+            correct: true
+            info: „Fenster“ kommt von lateinisch „fenestra“.
+          - text: Haus
+            correct: false
+            info: „Haus“ gehört seit jeher zum deutschen Wortschatz.
+        explanation: „Fenster“ klingt ganz deutsch und kam doch aus dem Lateinischen. Solche Wörter nennt man Lehnwörter.
+  - type: section
+    id: regel
+    title: Drei Gruppen
+    blocks:
+      - type: definition
+        term: Erbwort
+        explanation: Ein Erbwort gehört seit den ältesten Zeiten zum deutschen Wortschatz, zum Beispiel „Vater“, „Hand“, „Haus“.
+      - type: definition
+        term: Lehnwort
+        explanation: Ein Lehnwort kam aus einer anderen Sprache und hat sich in Aussprache, Schreibung und Beugung angepasst.
+      - type: definition
+        term: Fremdwort
+        explanation: Ein Fremdwort kam aus einer anderen Sprache und zeigt seine Herkunft noch, in Aussprache, Schreibung oder Betonung.
+      - type: table
+        caption: Drei Wege ins Deutsche
+        header: ["Wort", "Woher", "Was du heute merkst"]
+        rows:
+          - ["Haus", "geerbt", "nichts Fremdes"]
+          - ["Mauer", "lateinisch „murus“", "nichts, es hat sich angepasst"]
+          - ["Restaurant", "französisch", "Aussprache ist fremd geblieben"]
+      - type: note
+        title: "Merke: verwandt ist nicht geliehen"
+        blocks:
+          - type: text
+            text: |
+              Englisch „father“ und lateinisch „pater“ sehen „Vater“ ähnlich. Trotzdem ist „Vater“ ein Erbwort: Die
+              Wörter haben gemeinsame Ahnen. Ein Lehnwort dagegen wurde aus einer anderen Sprache genommen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: lehnwoerter-finden
+        text: Welche dieser Wörter sind Lehnwörter?
+        options:
+          - text: Keller
+            correct: true
+            info: „Keller“ kommt von lateinisch „cellarium“ und klingt heute deutsch.
+          - text: Restaurant
+            correct: false
+            info: „Restaurant“ spricht man noch französisch aus.
+          - text: Wasser
+            correct: false
+            info: „Wasser“ gibt es seit den ältesten deutschen Texten.
+          - text: Kirsche
+            correct: true
+            info: „Kirsche“ kam mit dem Obstanbau der Römer und hat sich angepasst.
+        explanation: Lehnwörter kommen aus einer anderen Sprache und haben sich angepasst.
+        hint: Zwei Fragen helfen. Kam das Wort von woanders? Merkt man es ihm noch an?
+      - type: vue-component
+        id: steckbrief-herkunft
+        component: Wortnetz
+        props:
+          modus: steckbrief
+          feld: herkunft
+          netze:
+            data: steckbriefe
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: ["lehnwort", "latein"]
+              seed: 1
+          rejected:
+            - answer: ["fremdwort", "englisch"]
+              seed: 1
+      - type: true-false
+        id: verwandt-heisst-geliehen
+        text: "Weil „Mutter“ und englisch „mother“ ähnlich klingen, hat das Deutsche das Wort aus dem Englischen genommen."
+        answer: false
+        explanation: "Ähnlichkeit kann Verwandtschaft sein. „Mutter“ stand schon in den ältesten deutschen Texten und ist ein Erbwort."
+      - type: multiple-choice
+        id: fremdwoerter-im-satz
+        text: "Lies den Satz: „Im Fenster des Restaurants sitzt ein Hund vor dem Computer.“ Welche Nomen sind Fremdwörter?"
+        options:
+          - text: Fenster
+            correct: false
+            info: "„Fenster“ kam aus dem Lateinischen, hat sich aber angepasst. Es ist ein Lehnwort."
+          - text: Restaurant
+            correct: true
+            info: "Die französische Aussprache zeigt die Herkunft noch."
+          - text: Hund
+            correct: false
+            info: "„Hund“ gehört seit jeher zum Deutschen."
+          - text: Computer
+            correct: true
+            info: "Man spricht „kom-pju-ter“: Das Englische ist noch zu hören."
+        explanation: Fremdwörter zeigen ihre Herkunft noch.

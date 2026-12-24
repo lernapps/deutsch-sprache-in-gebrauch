@@ -1,0 +1,386 @@
+# K-14 Steckbriefe (Herkunft). Jedes Wort am DWDS, Etymologisches Wörterbuch nach Pfeifer, geprüft (2026-12-24).
+- id: vater
+  kern:
+    wort: Vater
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Mein Vater kocht heute.
+    herkunft:
+      art: erbwort
+      sprache: keine
+      spur: "Schon vor über 1200 Jahren stand es im Deutschen, damals als „fater“. Lateinisch heißt es „pater“,
+        englisch „father“: Alle drei haben gemeinsame Ahnen, keines hat das andere abgeschrieben."
+      merkmal: „Vater“ ist kurz, wird vorn betont und hat keine fremde Schreibung oder Aussprache.
+- id: mutter
+  kern:
+    wort: Mutter
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: Meine Mutter liest.
+    herkunft:
+      art: erbwort
+      sprache: keine
+      spur: Schon vor über 1200 Jahren stand es im Deutschen, damals als „muoter“. Lateinisch „mater“ und englisch
+        „mother“ sind Verwandte, keine Vorlagen.
+      merkmal: „Mutter“ ist kurz, wird vorn betont und hat keine fremde Schreibung oder Aussprache.
+- id: hand
+  kern:
+    wort: Hand
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: Er hebt die Hand.
+    herkunft:
+      art: erbwort
+      sprache: keine
+      spur: "Schon vor über 1200 Jahren stand es im Deutschen, damals als „hant“. Auch Niederländisch und Englisch
+        haben „hand“: gemeinsame germanische Wurzel."
+      merkmal: „Hand“ ist kurz, wird vorn betont und hat keine fremde Schreibung oder Aussprache.
+- id: haus
+  kern:
+    wort: Haus
+    art: nomen
+    artikel: das
+  nachbarn: []
+  steckbrief:
+    satz: Das Haus hat ein rotes Dach.
+    herkunft:
+      art: erbwort
+      sprache: keine
+      spur: Schon vor über 1200 Jahren stand es im Deutschen, damals als „hūs“. Englisch „house“ und niederländisch
+        „huis“ sind Geschwister dieses Worts.
+      merkmal: „Haus“ ist kurz, wird vorn betont und hat keine fremde Schreibung oder Aussprache.
+- id: wasser
+  kern:
+    wort: Wasser
+    art: nomen
+    artikel: das
+  nachbarn: []
+  steckbrief:
+    satz: Das Wasser kocht.
+    herkunft:
+      art: erbwort
+      sprache: keine
+      spur: Schon vor über 1200 Jahren stand es im Deutschen, damals als „waʒʒar“. Englisch „water“ ist verwandt,
+        nicht geliehen.
+      merkmal: „Wasser“ ist kurz, wird vorn betont und hat keine fremde Schreibung oder Aussprache.
+- id: hund
+  kern:
+    wort: Hund
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Der Hund bellt.
+    herkunft:
+      art: erbwort
+      sprache: keine
+      spur: "Schon vor über 1200 Jahren stand es im Deutschen, damals als „hunt“. Lateinisch „canis“ geht auf dieselbe
+        uralte Wurzel zurück: verwandt, nicht geliehen."
+      merkmal: „Hund“ ist kurz, wird vorn betont und hat keine fremde Schreibung oder Aussprache.
+- id: sonne
+  kern:
+    wort: Sonne
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: Die Sonne scheint.
+    herkunft:
+      art: erbwort
+      sprache: keine
+      spur: Schon vor über 1200 Jahren stand es im Deutschen, damals als „sunna“. Englisch „sun“ und niederländisch
+        „zon“ sind Verwandte.
+      merkmal: „Sonne“ ist kurz, wird vorn betont und hat keine fremde Schreibung oder Aussprache.
+- id: feuer
+  kern:
+    wort: Feuer
+    art: nomen
+    artikel: das
+  nachbarn: []
+  steckbrief:
+    satz: Das Feuer wärmt.
+    herkunft:
+      art: erbwort
+      sprache: keine
+      spur: Schon vor über 1200 Jahren stand es im Deutschen, damals als „fiur“. Englisch „fire“ und niederländisch
+        „vuur“ sind Verwandte.
+      merkmal: „Feuer“ ist kurz, wird vorn betont und hat keine fremde Schreibung oder Aussprache.
+- id: mauer
+  kern:
+    wort: Mauer
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: Die Katze sitzt auf der Mauer.
+    herkunft:
+      art: lehnwort
+      sprache: latein
+      spur: Kommt von lateinisch „murus“. Die Germanen übernahmen das Wort, als sie das Bauen mit Stein kennenlernten.
+      merkmal: „Mauer“ wird vorn betont, deutsch geschrieben und bildet die Mehrzahl „Mauern“.
+- id: fenster
+  kern:
+    wort: Fenster
+    art: nomen
+    artikel: das
+  nachbarn: []
+  steckbrief:
+    satz: Mach bitte das Fenster zu.
+    herkunft:
+      art: lehnwort
+      sprache: latein
+      spur: Kommt von lateinisch „fenestra“, der Öffnung in der Wand.
+      merkmal: "Betonung vorn, deutsche Endung „-er“, Mehrzahl „die Fenster“: nichts klingt lateinisch."
+- id: keller
+  kern:
+    wort: Keller
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Die Äpfel liegen im Keller.
+    herkunft:
+      art: lehnwort
+      sprache: latein
+      spur: Kommt von lateinisch „cellarium“, der Vorratskammer, mit dem römischen Steinbau.
+      merkmal: Betonung vorn, deutsche Schreibung, Mehrzahl „die Keller“.
+- id: ziegel
+  kern:
+    wort: Ziegel
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Ein Ziegel fiel vom Dach.
+    herkunft:
+      art: lehnwort
+      sprache: latein
+      spur: Kommt von lateinisch „tegula“, dem Dachziegel.
+      merkmal: Betonung vorn, deutsche Endung „-el“ wie bei „Löffel“.
+- id: wein
+  kern:
+    wort: Wein
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Der Wein reift im Fass.
+    herkunft:
+      art: lehnwort
+      sprache: latein
+      spur: Kommt von lateinisch „vinum“. Die Germanen übernahmen es früh.
+      merkmal: Einsilbig, deutsch geschrieben mit „ei“, Mehrzahl „die Weine“.
+- id: strasse
+  kern:
+    wort: Straße
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: Die Straße ist nass.
+    herkunft:
+      art: lehnwort
+      sprache: latein
+      spur: Kommt von spätlateinisch „strata“, der gepflasterten Straße.
+      merkmal: "Betonung vorn, „ß“ und Mehrzahl „Straßen“: typisch deutsch."
+- id: kirsche
+  kern:
+    wort: Kirsche
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: Die Kirsche ist reif.
+    herkunft:
+      art: lehnwort
+      sprache: latein
+      spur: Kam mit dem Obstanbau der Römer aus dem Lateinischen.
+      merkmal: Betonung vorn, deutsche Schreibung, Mehrzahl „Kirschen“.
+- id: kueche
+  kern:
+    wort: Küche
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: In der Küche riecht es gut.
+    herkunft:
+      art: lehnwort
+      sprache: latein
+      spur: Kommt von lateinisch „coquina“, zu „coquere“ (kochen).
+      merkmal: "Umlaut „ü“, Betonung vorn: klingt ganz deutsch."
+- id: tisch
+  kern:
+    wort: Tisch
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Das Heft liegt auf dem Tisch.
+    herkunft:
+      art: lehnwort
+      sprache: latein
+      spur: Kommt von lateinisch „discus“, der runden Platte.
+      merkmal: Einsilbig, deutsches „sch“, Mehrzahl „Tische“.
+- id: keks
+  kern:
+    wort: Keks
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Ich nehme noch einen Keks.
+    herkunft:
+      art: lehnwort
+      sprache: englisch
+      spur: Kommt von englisch „cakes“ (Kuchen), im 19. Jahrhundert.
+      merkmal: „Keks“ wird geschrieben und gesprochen wie ein deutsches Wort, mit Mehrzahl „Kekse“.
+- id: streik
+  kern:
+    wort: Streik
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Die Busfahrer sind im Streik.
+    herkunft:
+      art: lehnwort
+      sprache: englisch
+      spur: Kommt von englisch „strike“, im 19. Jahrhundert.
+      merkmal: „Streik“ schreibt man deutsch mit „ei“, und „streiken“ beugt sich wie „weinen“.
+- id: restaurant
+  kern:
+    wort: Restaurant
+    art: nomen
+    artikel: das
+  nachbarn: []
+  steckbrief:
+    satz: Am Sonntag essen wir im Restaurant.
+    herkunft:
+      art: fremdwort
+      sprache: franzoesisch
+      spur: Kommt von französisch „restaurant“, Anfang des 19. Jahrhunderts.
+      merkmal: "Schreibung „au“ wie „o“ und ein Ende, das man durch die Nase spricht: noch französisch."
+- id: garage
+  kern:
+    wort: Garage
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: Das Fahrrad steht in der Garage.
+    herkunft:
+      art: fremdwort
+      sprache: franzoesisch
+      spur: Kommt von französisch „garage“, Anfang des 20. Jahrhunderts.
+      merkmal: "Betonung in der Mitte, „g“ vor „e“ wie „sch“: das ist nicht deutsch gesprochen."
+- id: toilette
+  kern:
+    wort: Toilette
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: Wo ist die Toilette?
+    herkunft:
+      art: fremdwort
+      sprache: franzoesisch
+      spur: Kommt von französisch „toilette“, um 1700.
+      merkmal: „oi“ wird wie „oa“ gesprochen, die Betonung liegt in der Mitte.
+- id: computer
+  kern:
+    wort: Computer
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Der Computer ist aus.
+    herkunft:
+      art: fremdwort
+      sprache: englisch
+      spur: Wurde in der Mitte des 20. Jahrhunderts aus dem amerikanischen Englisch übernommen.
+      merkmal: "Man spricht „kom-pju-ter“: „pu“ klingt wie „pju“."
+- id: team
+  kern:
+    wort: Team
+    art: nomen
+    artikel: das
+  nachbarn: []
+  steckbrief:
+    satz: Unser Team gewinnt.
+    herkunft:
+      art: fremdwort
+      sprache: englisch
+      spur: Kommt von englisch „team“, um 1900.
+      merkmal: „ea“ spricht man wie „ie“, so schreibt man Deutsch sonst nicht.
+- id: interview
+  kern:
+    wort: Interview
+    art: nomen
+    artikel: das
+  nachbarn: []
+  steckbrief:
+    satz: Sie gibt ein Interview.
+    herkunft:
+      art: fremdwort
+      sprache: englisch
+      spur: Kommt von englisch „interview“, um 1870.
+      merkmal: „view“ wird wie „wju“ gesprochen.
+- id: jeans
+  kern:
+    wort: Jeans
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: Die Jeans hat ein Loch.
+    herkunft:
+      art: fremdwort
+      sprache: englisch
+      spur: Kam im 20. Jahrhundert aus dem amerikanischen Englisch.
+      merkmal: „J“ klingt wie „dsch“, „ea“ wie „i“.
+- id: information
+  kern:
+    wort: Information
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: Hast du die Information?
+    herkunft:
+      art: fremdwort
+      sprache: latein
+      spur: Gehört zu „informieren“ aus lateinisch „informare“ (bilden, unterrichten).
+      merkmal: "Die Endung „-tion“ und die Betonung am Ende: nicht deutsch gebaut."
+- id: universitaet
+  kern:
+    wort: Universität
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: Meine Tante studiert an der Universität.
+    herkunft:
+      art: fremdwort
+      sprache: latein
+      spur: Kommt von lateinisch „universitas“ (Gesamtheit).
+      merkmal: Die Endung „-ität“ und die Betonung hinten verraten das Fremde.
+- id: qualitaet
+  kern:
+    wort: Qualität
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: Die Qualität stimmt.
+    herkunft:
+      art: fremdwort
+      sprache: latein
+      spur: Kommt von lateinisch „qualitas“ (Beschaffenheit), im 16. Jahrhundert.
+      merkmal: Die Endung „-ität“ und die Betonung hinten.
