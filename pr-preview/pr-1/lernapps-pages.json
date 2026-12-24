@@ -43,6 +43,25 @@
       "competencies": [
         "bedeutungswandel"
       ]
+    },
+    {
+      "path": "naehe/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/muendlich-und-schriftlich"
+    },
+    {
+      "path": "naehe/medium-und-haltung/",
+      "title": "Laut oder Schrift, nah oder fern",
+      "competencies": [
+        "naehe-und-distanzsprache"
+      ]
+    },
+    {
+      "path": "naehe/kreuzfaelle/",
+      "title": "Umschalten üben",
+      "competencies": [
+        "naehe-und-distanzsprache"
+      ]
     }
   ]
 }
