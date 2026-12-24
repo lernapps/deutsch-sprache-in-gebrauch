@@ -53,5 +53,5 @@ welche gemeint ist. Beispiel: Auf der „Bank“ im Park sitzt man, bei der „B
 Kurztest: „Das Schloss klemmt.“ Was ist gemeint?
 - der Verschluss an einer Tür ✓: Ein Verschluss kann klemmen.
 - ein großes Gebäude für Könige: Ein Gebäude klemmt nicht.
-- ein Ritter: „Schloss“ heißt nicht „Ritter“.
-- eine Farbe: Eine Farbe kann nicht klemmen.
+- der Riegel, mit dem man ein Buch zuklappt: Das heißt nicht „Schloss“.
+- das Ende eines Briefes: Das heißt „Schluss“, nicht „Schloss“.

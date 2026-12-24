@@ -97,16 +97,16 @@ woher die neue kommt.
 
 ### Aufgabe frueher-heute-paare
 
-- Aufgabe: Früher und heute: Welche alte Bedeutung gehört zu welchem Wort?
+- Aufgabe: Welche alte Bedeutung gehört zu welchem Wort? Nutz die Spur in der Klammer.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Mut – Seele, Stimmung, Gefühl; Minister – Diener, Untergebener; Zimmer – Bauholz; Knecht – Junge, junger Mann, Held
-- Erklärung: Die Wörter gibt es noch, aber sie meinen heute etwas anderes.
-- Tipp der App: Überlege, was mit der heutigen Bedeutung zu tun haben könnte, etwa die Form oder die Aufgabe.
+- Lösung: Mut (Spur: „Mir ist traurig zumute“) – Stimmung, Gefühl; Minister (Spur: „Ministranten“ helfen in der Kirche) – Diener; Zimmer (Spur: der „Zimmermann“ baut Balken ein) – Bauholz; Knecht (Spur: englisch „knight“ heißt Ritter) – junger Mann, Held
+- Erklärung: Verwandte Wörter verraten oft die alte Bedeutung.
+- Tipp der App: Was hat das Wort in der Klammer mit einer der Bedeutungen zu tun?
 - Link: [../?via=tutor#frueher-heute-paare](../?via=tutor#frueher-heute-paare)
 
 ### Aufgabe kopf-weg
 
-- Aufgabe: So wurde aus dem Trinkgefäß „Kopf“ dein Kopf. Bring die Bedeutungen in die Reihenfolge von früher nach heute.
+- Aufgabe: Das Wort „Kopf“ hat nacheinander drei Dinge bezeichnet. Bring sie in die Reihenfolge von früher nach heute.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Becher zum Trinken, 2. Hirnschale, der obere Teil des Schädels, 3. Haupt, der ganze Kopf
 - Erklärung: Die runde Form hat das Wort vom Becher zum Schädel und dann zum ganzen Haupt gebracht.
@@ -115,10 +115,15 @@ woher die neue kommt.
 
 ### Aufgabe alte-richtig
 
-- Aufgabe: Wer heute „Minister“ sagt, benutzt das Wort falsch, denn eigentlich heißt es „Diener“.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Die heutige Bedeutung ist genauso richtig. Die alte erklärt nur die Herkunft.
+- Aufgabe: Ben sagt: „Minister heißt eigentlich Diener. Wer damit ein Regierungsmitglied meint, liegt falsch.“ Was stimmt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ben hat recht, weil die älteste Bedeutung immer gilt. – Dann dürfte „elend“ nur „in der Fremde“ heißen.
+  - ✓ Die heutige Bedeutung ist richtig, die alte erklärt nur, woher sie kommt. – Wörter meinen, was die Sprechenden heute damit meinen.
+  - ✗ Beide Bedeutungen gelten heute gleich viel, man darf frei wählen. – Heute versteht kaum jemand „Diener“, wenn du „Minister“ sagst.
+  - ✗ Die heutige Bedeutung ist nur ein Fehler, an den man sich gewöhnt hat. – Bedeutungswandel ist kein Fehler.
+- Lösung: Die heutige Bedeutung ist richtig, die alte erklärt nur, woher sie kommt.
+- Erklärung: Sprache ändert sich. Die alte Bedeutung ist nicht die richtigere.
 - Link: [../?via=tutor#alte-richtig](../?via=tutor#alte-richtig)
 
 ### Aufgabe alter-geselle

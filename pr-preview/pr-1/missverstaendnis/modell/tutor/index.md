@@ -45,7 +45,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Sender, Nachricht, Empfänger“
 
-Ein einfaches Modell zeigt, wo ein Gespräch kippt.
+Ein einfaches Modell zeigt, wo ein Gespräch schiefgeht.
 
 ### Die Maus
 
@@ -61,11 +61,23 @@ Die Lehrerin sagt: „Bring morgen bitte die Maus mit!“ Jonas bringt seine Ren
 
 - **Empfänger**: Wer es hört oder liest.
 
-Wo kann es kippen?:
+Wo kann es schiefgehen?:
 - Stelle | Beispiel
 - Sender | lässt etwas Wichtiges weg
 - Nachricht | hat ein Wort mit zwei Bedeutungen oder einen Ton, der anders klingt
 - Empfänger | hört nicht zu oder weiß etwas nicht
+
+**Die Maus im Modell:** Die Lehrerin (Sender) meint das Gerät. Die Nachricht lautet „Bring morgen bitte die Maus
+mit!“. Jonas (Empfänger) versteht das Tier.
+
+**So klappt es:** „Bring morgen bitte die Computermaus mit!“ Jetzt meint und versteht man dasselbe.
+
+**Probe:** Hätte es jeder andere auch falsch verstanden? Dann liegt es am Sender oder an der Nachricht. Nur
+dieser Empfänger? Dann liegt es am Empfänger.
+
+**Merke: Merke: Such nicht den Schuldigen, such die Stelle**
+
+„Der hat halt nicht aufgepasst“ ist oft zu schnell. Prüf zuerst mit der Probe.
 
 ### Übung
 
@@ -82,12 +94,12 @@ Wo kann es kippen?:
 - Aufgabe: Was ist passiert?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Lehrerin hat zu leise gesprochen. – Jonas hat das Wort gehört, aber anders gemeint verstanden.
+  - ✗ Die Lehrerin hat zu leise gesprochen. – Jonas hat das Wort gehört, aber etwas anderes verstanden.
   - ✓ Jonas hat die Maus als Tier verstanden, die Lehrerin meinte das Gerät. – „Maus“ hat zwei Bedeutungen.
   - ✗ Jonas hat die Lehrerin nicht gesehen. – Das spielt hier keine Rolle.
   - ✗ Jonas wollte absichtlich falsch verstehen. – Ein Missverständnis passiert meist ohne Absicht.
 - Lösung: Jonas hat die Maus als Tier verstanden, die Lehrerin meinte das Gerät.
-- Erklärung: Das Wort hat zwei Bedeutungen. Ein solches Modell zeigt, wo das Gespräch kippt.
+- Erklärung: Das Wort hat zwei Bedeutungen.
 - Link: [../?via=tutor#maus-raten](../?via=tutor#maus-raten)
 
 ### Aufgabe rollen
@@ -108,12 +120,12 @@ Wo kann es kippen?:
 - Link zu Nummer n: `../?modell-stellen=n&via=tutor#modell-stellen`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Wo geht das Gespräch schief? Der Bruder: „Na toll, danke! (verdreht die Augen)“ Der Bruder meint: dass er genervt ist die Schwester versteht: dass er sich freut → Lösung: Nachricht. Meinst du das ernst oder genervt?
-  - Nr. 2: Wo geht das Gespräch schief? Die Lehrerin: „Macht nur die Aufgabe drei.“ Die Lehrerin meint: nur Aufgabe 3 Kim (packt schon ein) versteht: Aufgaben 1 bis 3 → Lösung: Empfänger. Welche Aufgaben sollen wir machen?
-  - Nr. 3: Wo geht das Gespräch schief? Sami: „Wir treffen uns am üblichen Ort.“ Sami meint: den Spielplatz hinter der Schule Lena versteht: den Bahnhof → Lösung: Empfänger. Wo ist der übliche Ort?
+  - Nr. 2: Wo geht das Gespräch schief? Die Lehrerin: „Macht nur die Aufgabe drei.“ Die Lehrerin meint: nur Aufgabe 3 Kim versteht: Aufgaben 1 bis 3 → Lösung: Empfänger. Welche Aufgaben sollen wir machen?
+  - Nr. 3: Wo geht das Gespräch schief? Sami: „Wir treffen uns am üblichen Ort.“ Sami meint: den Spielplatz hinter der Schule Lena, neu in der Gruppe, versteht: den Bahnhof → Lösung: Empfänger. Wo ist der übliche Ort?
   - Nr. 4: Wo geht das Gespräch schief? Frau Sommer: „Wir sehen uns dann im Raum.“ Frau Sommer meint: den Musikraum im zweiten Stock die Klasse versteht: den eigenen Klassenraum → Lösung: Sender. In welchem Raum?
   - Nr. 5: Wo geht das Gespräch schief? Die Trainerin: „Heute ist wieder HIIT dran.“ Die Trainerin meint: ein schweres Training mit Pausen das neue Kind versteht: eine Sportart, von der es nie gehört hat → Lösung: Empfänger. Was bedeutet HIIT?
   - Nr. 6: Wo geht das Gespräch schief? Die Lehrerin: „Bring morgen bitte die Maus mit!“ Die Lehrerin meint: die Computermaus Jonas versteht: das Tier → Lösung: Nachricht. Welche Maus meinst du?
-  - Nr. 7: Wo geht das Gespräch schief? Ali: „Die Probe ist um vier, nicht um drei.“ Ali meint: Probe um vier Uhr Paul (mit Kopfhörern) versteht: Probe um drei Uhr → Lösung: Empfänger. Kannst du die Uhrzeit wiederholen?
+  - Nr. 7: Wo geht das Gespräch schief? Ali: „Die Probe ist um vier, nicht um drei.“ Ali meint: Probe um vier Uhr Paul versteht: Probe um drei Uhr → Lösung: Empfänger. Kannst du die Uhrzeit wiederholen?
   - Nr. 8: Wo geht das Gespräch schief? Der Vater: „Hol bitte Brot.“ Der Vater meint: Brot vor dem Abendessen die Tochter versteht: irgendwann in dieser Woche → Lösung: Sender. Bis wann brauchst du das Brot?
   - Nr. 9: Wo geht das Gespräch schief? Elif: „ok.“ Elif meint: dass alles passt Noah versteht: dass Elif sauer ist → Lösung: Nachricht. Ist alles in Ordnung?
   - Nr. 10: Wo geht das Gespräch schief? Opa: „Ich warte an der Bank.“ Opa meint: die Sitzbank im Park Mia versteht: die Filiale mit dem Geld → Lösung: Nachricht. Welche Bank: im Park oder die mit dem Geld?
@@ -133,13 +145,13 @@ Wo kann es kippen?:
 
 ### Aufgabe nachfragen
 
-- Aufgabe: Der Vater sagt: „Hol bitte Brot.“ Welche Nachfrage verhindert am ehesten ein Missverständnis?
+- Aufgabe: Der Vater sagt: „Hol bitte Brot.“ Er meint ein dunkles Brot für das Abendessen, du denkst an Brötchen für morgen. Welche Nachfrage klärt genau das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Warum magst du Brot? – Das klärt nicht, was zu tun ist.
-  - ✗ Hast du Hunger? – Das klärt den Auftrag nicht.
-  - ✓ Bis wann brauchst du es? – Die Zeit fehlte in der Nachricht.
-  - ✗ Ist Brot gesund? – Das hat mit dem Auftrag nichts zu tun.
-- Lösung: Bis wann brauchst du es?
-- Erklärung: Eine gute Nachfrage holt, was in der Nachricht fehlt.
+  - ✗ Soll ich gleich losgehen? – Das klärt die Zeit, nicht, was du holen sollst.
+  - ✓ Welches Brot und wofür? – Sie holt, was in der Nachricht fehlte.
+  - ✗ Wie viel Geld soll ich mitnehmen? – Das ändert nichts daran, welches Brot gemeint ist.
+  - ✗ Zu welchem Bäcker soll ich gehen? – Der Ort klärt nicht, was gemeint ist.
+- Lösung: Welches Brot und wofür?
+- Erklärung: Eine gute Nachfrage holt genau das, was fehlt.
 - Link: [../?via=tutor#nachfragen](../?via=tutor#nachfragen)

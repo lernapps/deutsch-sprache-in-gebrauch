@@ -49,7 +49,7 @@ Endung, Schreibung, Aussprache und Betonung zeigen, ob ein Wort noch fremd ist.
 
 ### Das Ende verrät etwas
 
-Manche Wörter erkennst du auch ohne Wörterbuch. Du schaust und hörst genau hin. Probiere es:
+Schau und hör genau hin:
 
 - Aufgabe `endung-raten` (unten)
 
@@ -62,13 +62,15 @@ Vier Stellen zum Prüfen:
 - Endung | „-tion“, „-ität“, „-eur“
 - Schreibung | „eau“, „th“, „sh“
 - Aussprache | Buchstabe klingt anders als gewohnt („ea“ wie „i“)
-- Betonung | nicht vorn, sondern am Ende
+- Betonung | nicht auf der ersten Silbe
 
 **Merke: Merke: Ein Merkmal ist ein Hinweis, kein Beweis**
 
 Sieh dir „Büro“ an: Das „ü“ sieht deutsch aus. Trotzdem ist „Büro“ ein Fremdwort, denn die Betonung liegt
 am Ende, wie im Französischen („bureau“). Auch die Mehrzahl täuscht: „die Computer“ sieht deutsch aus.
 Prüfe deshalb alle vier Stellen, nicht nur eine.
+
+Auch umgekehrt: „buchstabieren“ hat einen deutschen Stamm, „Handy“ sieht nur englisch aus.
 
 ### Übung
 
@@ -99,11 +101,11 @@ Prüfe deshalb alle vier Stellen, nicht nur eine.
 
 ### Aufgabe merkmal-zuordnen
 
-- Aufgabe: Woran merkst du am deutlichsten, dass das Wort fremd ist?
+- Aufgabe: Welche Prüfstelle verrät am deutlichsten, dass das Wort fremd ist?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Niveau – Schreibung „eau“, gesprochen wie „o“; Nation – Endung „-tion“, Betonung am Ende; Computer – Aussprache „kom-pju-ter“; Theater – Schreibung „th“, Betonung auf dem „a“
-- Erklärung: Ein Fremdwort zeigt sich an Schreibung, Endung, Aussprache oder Betonung.
-- Tipp der App: Sprich jedes Wort laut und schau auf Buchstaben, die deutsche Wörter selten haben.
+- Lösung: Qualität – Endung; Thema – Schreibung; Computer – Aussprache; Büro – Betonung
+- Erklärung: Endung „-ität“, Schreibung „th“, „u“ wie „ju“ und Betonung am Ende.
+- Tipp der App: Sprich jedes Wort laut und geh die vier Stellen aus der Tabelle durch.
 - Link: [../?via=tutor#merkmal-zuordnen](../?via=tutor#merkmal-zuordnen)
 
 ### Aufgabe noch-fremd
@@ -129,7 +131,7 @@ Prüfe deshalb alle vier Stellen, nicht nur eine.
   - ✗ Es ist egal: „Handy“ ist ein Erbwort. – Ein Erbwort stammt von den Vorfahren des Deutschen. „Handy“ ist erst wenige Jahrzehnte alt.
   - ✗ Es ist falsch: „Handy“ sieht ganz deutsch aus. – Sprich es: Man sagt „Händi“, das „a“ klingt englisch.
 - Lösung: Es täuscht ein bisschen: Englisch aussehen heißt nicht, dass Engländer das Wort so benutzen.
-- Erklärung: Ein Merkmal ist ein Hinweis, kein Beweis. Die Spur entscheidet mit.
+- Erklärung: Die Spur entscheidet mit.
 - Link: [../?via=tutor#handy-spur](../?via=tutor#handy-spur)
 
 ### Aufgabe anglizismen-satz

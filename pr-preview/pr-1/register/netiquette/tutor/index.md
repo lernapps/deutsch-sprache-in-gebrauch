@@ -57,22 +57,28 @@ Jemand schreibt im Klassenforum: „WANN IST DAS ENDLICH FERTIG???“ Rate, wie 
 
 - **Netiquette**: Regeln für höfliches Verhalten beim Schreiben im Netz.
 
-Vier Regeln:
+Sechs Regeln:
 - Regel | Warum
 - Grüße und bitte höflich | Dein Gegenüber ist ein Mensch.
 - Schreib nicht alles groß | Das wirkt wie Schreien.
 - Kritisiere die Sache | Beleidigen verletzt.
 - Lies vor dem Senden | Gesendetes lässt sich oft nicht zurückholen.
+- Lies erst, dann antworte | Vielleicht steht die Antwort schon da.
+- Stell niemanden bloß | Weitergeleitetes verbreitet sich.
 
 **Merke: Merke: Höflich auch im Netz**
 
-Was du einer Person nicht ins Gesicht sagen würdest, schreib ihr auch nicht.
+Was du einer Person nicht ins Gesicht sagen würdest, schreib ihr auch nicht. Ein Beitrag hat Gruß, Anliegen, Problem und Dank.
 
 ### Übung
 
 - Aufgabe `regel-beitrag` (unten)
 
 - Aufgabe `gute-beitraege` (unten)
+
+- Aufgabe `schon-beantwortet` (unten)
+
+- Aufgabe `foto-weiter` (unten)
 
 - Aufgabe `grenzfall` (unten)
 
@@ -117,16 +123,42 @@ Was du einer Person nicht ins Gesicht sagen würdest, schreib ihr auch nicht.
 - Erklärung: Freundlich und klar geht auch mit Kritik.
 - Link: [../?via=tutor#gute-beitraege](../?via=tutor#gute-beitraege)
 
+### Aufgabe schon-beantwortet
+
+- Aufgabe: Im Forum hat jemand gefragt, wann der Test ist. Zwei Antworten darunter steht schon: „Freitag“. Du willst auch helfen. Was passt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Du liest erst alle Antworten und schreibst nichts Doppeltes. – Die Antwort steht schon da.
+  - ✗ Du schreibst sofort „Freitag“, damit du schnell bist. – Das steht schon da, es macht den Verlauf nur länger.
+  - ✗ Du schreibst „Lies doch selbst!“ – Das ist schroff und hilft nicht.
+  - ✗ Du schreibst alles groß, damit man es findet. – Das wirkt wie Schreien.
+- Lösung: Du liest erst alle Antworten und schreibst nichts Doppeltes.
+- Erklärung: Lies erst, dann antworte.
+- Link: [../?via=tutor#schon-beantwortet](../?via=tutor#schon-beantwortet)
+
+### Aufgabe foto-weiter
+
+- Aufgabe: Jemand schickt dir ein peinliches Foto von einem Mitschüler mit „Schick das weiter!“. Was passt zur Netiquette?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Du leitest es nicht weiter und sagst, dass das den Mitschüler bloßstellt. – Stell niemanden bloß.
+  - ✗ Du leitest es nur an drei enge Freunde weiter. – Auch von dort verbreitet es sich.
+  - ✗ Du leitest es weiter und schreibst dazu „nicht lachen“. – Das Foto ist trotzdem unterwegs.
+  - ✗ Du leitest es weiter, weil du es nicht selbst gemacht hast. – Weiterleiten verbreitet es genauso.
+- Lösung: Du leitest es nicht weiter und sagst, dass das den Mitschüler bloßstellt.
+- Erklärung: Was andere bloßstellt, gibt man nicht weiter.
+- Link: [../?via=tutor#foto-weiter](../?via=tutor#foto-weiter)
+
 ### Aufgabe grenzfall
 
 - Aufgabe: Im Forum schreibt jemand nur: „Falsch. Rechne nochmal.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Alles gut, denn es kommt kein Schimpfwort vor. – Höflichkeit ist mehr als keine Schimpfwörter.
-  - ✓ Es greift die Sache an, aber ohne Gruß und Grund wirkt es schroff. – Die Person wird nicht beleidigt, hilfreich ist es trotzdem kaum.
+  - ✓ Es kritisiert die Sache, aber ohne Gruß und Grund wirkt es schroff. – Die Person wird nicht beleidigt, hilfreich ist es trotzdem kaum.
   - ✗ Es ist eine Beleidigung der Person. – Über die Person steht dort nichts.
   - ✗ Es ist zu förmlich für ein Forum. – Förmlich wäre das Gegenteil: Anrede und ganze Sätze.
-- Lösung: Es greift die Sache an, aber ohne Gruß und Grund wirkt es schroff.
+- Lösung: Es kritisiert die Sache, aber ohne Gruß und Grund wirkt es schroff.
 - Erklärung: Besser: „Hallo, ich komme auf ein anderes Ergebnis, weil …“
 - Link: [../?via=tutor#grenzfall](../?via=tutor#grenzfall)
 
