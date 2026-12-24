@@ -215,7 +215,7 @@ Je Seite (Einstieg · Wechsel · Ertrag):
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Ja, die anderen Seiten folgen diesem Muster. (Orchestrator für den Creator: Keks-Ablenker als echte Fehlschlüsse; spätere Runden entscheiden die Gruppe am Wort selbst, Grenzfälle wie Büro, Computer; Rückmeldung nennt das Merkmal.)
-- [ ] Kapitel herkunft: fremdwoerter-erkennen mit offener Aufgabe
+- [x] Kapitel herkunft: fremdwoerter-erkennen mit offener Aufgabe
 - [ ] Kapitel wandel: Wiederholung, frueher-und-heute, art-des-wandels mit Steckbrieffeld wandel
 - [ ] Komponente Regler (Kopie) mit Polpaar naehe-distanz; Kapitel naehe: Wiederholung, medium-und-haltung, kreuzfaelle
 - [ ] Kapitel jugend: Polpaar jugend-standard, merkmale, uebersetzen
