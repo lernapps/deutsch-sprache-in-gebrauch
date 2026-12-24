@@ -67,8 +67,8 @@ blocks:
           - { left: "Qualität", right: "Endung" }
           - { left: "Thema", right: "Schreibung" }
           - { left: "Computer", right: "Aussprache" }
-          - { left: "Büro", right: "Betonung" }
-        explanation: "Endung „-ität“, Schreibung „th“, „u“ wie „ju“ und Betonung am Ende."
+          - { left: "Hotel", right: "Betonung" }
+        explanation: "Endung „-ität“, Schreibung „th“, „u“ wie „ju“ und „Hotel“ betont man am Ende."
         hint: "Sprich jedes Wort laut und geh die vier Stellen aus der Tabelle durch."
       - type: multiple-choice
         id: noch-fremd
@@ -106,15 +106,15 @@ blocks:
         explanation: "Die Spur entscheidet mit."
       - type: multiple-choice
         id: anglizismen-satz
-        text: "Lies den Satz: „Nach dem Training lädt das Team zur Party ein, obwohl der Streik noch läuft.“ Welche Anglizismen sind noch Fremdwörter?"
+        text: "Lies den Satz: „Vor dem Start des Trainings läuft ein Film, danach steigt die Party.“ Welche Anglizismen sind noch Fremdwörter?"
         options:
+          - text: Start
+            correct: false
+            info: "Man spricht es wie „Sch-tart“, ganz deutsch."
           - text: Training
             correct: true
             info: "Man spricht „Träning“, die Schreibung mit „ai“ passt nicht dazu."
-          - text: Team
-            correct: true
-            info: "„ea“ klingt wie „ie“."
-          - text: Streik
+          - text: Film
             correct: false
             info: "Auch aus dem Englischen, aber heute deutsch geschrieben und gesprochen."
           - text: Party

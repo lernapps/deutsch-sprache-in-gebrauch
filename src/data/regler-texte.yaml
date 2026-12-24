@@ -54,3 +54,5 @@
   text: "Du hast {stufe} gewählt. Die Situation zieht mehr zu „{pol}“: {merkmale}"
 - id: "stufe-fehlt"
   text: "Wähl zuerst eine Stufe."
+- id: mitte-daneben
+  text: "„{text}“ ist normale {mitte}. Gesucht ist etwas, das mehr nach „{pol}“ klingt."

@@ -80,11 +80,15 @@ export const unanswered = (props: Props): string =>
 
 export function describe(task: Task, props: Props, _lang: string): { task: string; solution: string } {
   const g = task.gespraech;
-  const [s, u] = solution(task) as [string, string | undefined];
+  const [, u] = solution(task) as [string, string | undefined];
+  const alle = (liste_: typeof task.stellen, ids: string) =>
+    liste(ids)
+      .map((id) => nenn(liste_, id))
+      .join(" oder ");
   const nenn = (l: Task["stellen"], id: string) => l.find((x) => x.id === id)?.name ?? id;
   return {
     task: `${text(props.texte, task.ursachen.length ? "modell.auftrag" : "modell.auftrag.stelle")} ${g.sender}: „${g.satz}“ ${g.sender} ${text(props.texte, "modell.meint")} ${g.meint} ${g.empfaenger} ${text(props.texte, "modell.versteht")} ${g.versteht}`,
-    solution: `${nenn(task.stellen, s)}${u ? `; ${nenn(task.ursachen, u)}` : ""}. ${g.frage}`,
+    solution: `${alle(task.stellen, g.stellen)}${u ? `; ${alle(task.ursachen, g.ursachen)}` : ""}. ${g.frage}`,
   };
 }
 

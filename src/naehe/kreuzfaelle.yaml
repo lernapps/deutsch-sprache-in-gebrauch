@@ -45,7 +45,7 @@ blocks:
           - type: text
             text: |
               Ändere Anrede, Wortwahl und Satzbau. Lass den Grund und die Tatsache stehen. „Fern“ heißt nicht
-              „möglichst lang und geschraubt“.
+              „möglichst lang und geschraubt“, also gekünstelt und umständlich.
   - type: section
     id: uebung
     title: Übung

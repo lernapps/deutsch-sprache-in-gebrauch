@@ -23,7 +23,7 @@
   satz: Wir beginnen mit dem Kanon.
   meint: ein Lied, bei dem die Stimmen nacheinander einsetzen
   versteht: dass alle gleichzeitig singen
-  stellen: empfaenger sender
+  stellen: empfaenger
   ursachen: vorwissen
   frage: Was ist ein Kanon?
 - id: regel
@@ -32,7 +32,7 @@
   satz: Jetzt gilt wieder die Hofregel.
   meint: eine Sonderregel der Gruppe
   versteht: die Schulordnung
-  stellen: empfaenger sender
+  stellen: empfaenger
   ursachen: vorwissen
   frage: Wie geht die Hofregel?
 - id: anfrage

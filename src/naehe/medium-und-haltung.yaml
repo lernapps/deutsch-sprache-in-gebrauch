@@ -117,16 +117,16 @@ blocks:
         id: radio-wird-nachricht
         text: "Du gibst die Radiomeldung „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uhr“ als Sprachnachricht an deine Freundin weiter. Was passt?"
         options:
-          - text: "Laut und nah: „Du, das geht um sechs los.“"
+          - text: "„Du, das geht um sechs los.“"
             correct: true
             info: "Das Medium bleibt laut, die Haltung wird nah."
-          - text: "Laut und fern: „Nach Angaben der Stadt um achtzehn Uhr.“"
+          - text: "„Nach Angaben der Stadt beginnt die Sitzung um achtzehn Uhr.“"
             correct: false
-            info: "So redet man nicht mit einer Freundin."
-          - text: "Schrift und nah: „du, um 6 gehts los \U0001F60A“"
+            info: "Das ist der Radioton, gesprochen, aber fern."
+          - text: "„Kurze Meldung: Beginn achtzehn Uhr laut Stadt.“"
             correct: false
-            info: "Eine Sprachnachricht hört man, sie ist laut."
-          - text: "Schrift und fern: „Die Sitzung beginnt um 18 Uhr.“"
+            info: "So meldet es das Radio, nicht du deiner Freundin."
+          - text: "„Sehr geehrte Freundin, die Sitzung beginnt um achtzehn Uhr.“"
             correct: false
-            info: "Weder das Medium noch die Haltung passen."
+            info: "Eine Anrede wie im Brief passt nicht zur Freundin."
         explanation: "Medium und Haltung ändern sich unabhängig voneinander."

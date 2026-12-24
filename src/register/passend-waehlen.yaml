@@ -83,7 +83,7 @@ blocks:
           situationen: { data: regler-situationen-misch }
         examples:
           accepted:
-            - answer: { werte: [2] }
+            - answer: { werte: [3] }
               seed: 1
           rejected:
             - answer: { werte: [5] }

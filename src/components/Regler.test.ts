@@ -194,3 +194,9 @@ it("nah mit Situationen: Situation und passende Botschaft erscheinen", () => {
     expect(check(task, wrong(task))).toBe(false);
   }
 });
+
+it("fassung ohne Schalter zeigt keine Ortsangabe", () => {
+  const { schalter: _, ...ohne } = props;
+  const p: ReglerProps = { ...ohne, modus: "fassung" };
+  for (const seed of seeds) for (const f of generate(seed, p).items) expect(f.text).not.toMatch(/^[^:„]+: /);
+});

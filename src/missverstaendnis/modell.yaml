@@ -17,16 +17,16 @@ blocks:
         id: maus-raten
         text: Was ist passiert?
         options:
-          - text: Die Lehrerin hat zu leise gesprochen.
+          - text: Die Lehrerin wollte ein Haustier sehen, und Jonas lag richtig.
             correct: false
-            info: "Jonas hat das Wort gehört, aber etwas anderes verstanden."
+            info: "Sie meinte das Gerät für den Computer."
           - text: Jonas hat die Maus als Tier verstanden, die Lehrerin meinte das Gerät.
             correct: true
             info: "„Maus“ hat zwei Bedeutungen."
           - text: Jonas hat die Lehrerin nicht gesehen.
             correct: false
             info: "Das spielt hier keine Rolle."
-          - text: Jonas wollte die Lehrerin absichtlich falsch verstehen, um die Klasse zum Lachen zu bringen.
+          - text: Jonas hat nur das Ende des Satzes gehört und das Wort geraten.
             correct: false
             info: "Ein Missverständnis passiert meist ohne Absicht."
         explanation: "Das Wort hat zwei Bedeutungen."
@@ -104,9 +104,9 @@ blocks:
           - text: "Die Lehrerin ist in jedem Fall allein schuld, weil bei jedem Gespräch der Sender verantwortlich ist."
             correct: false
             info: "Auch das wäre zu einfach."
-          - text: "Eine Maus kann nicht in die Schule."
+          - text: "Jonas hat gut zugehört, also kann es gar nicht an ihm liegen."
             correct: false
-            info: "Das erklärt das Missverständnis nicht."
+            info: "Zuhören allein reicht nicht, das Wort hat zwei Bedeutungen."
         explanation: "Oft liegt es nicht nur an einer Person."
       - type: single-choice
         id: nachfragen

@@ -48,7 +48,7 @@ blocks:
         header: ["Wort", "früher, dann heute"]
         rows:
           - ["Herberge", "Lager für ein Heer, heute einfaches Gasthaus"]
-          - ["Geselle", "Mitbewohner im Saal, heute Handwerker nach der Lehre"]
+          - ["Geselle", "Gefährte, der Saal oder Zimmer teilte, heute Handwerker nach der Lehre"]
       - type: note
         title: "Merke: Die alte Bedeutung ist nicht die richtige"
         blocks:
@@ -83,7 +83,7 @@ blocks:
         id: alte-richtig
         text: "Ben sagt: „Minister heißt eigentlich Diener. Wer damit ein Regierungsmitglied meint, liegt falsch.“ Was stimmt?"
         options:
-          - text: "Ben hat recht, denn bei jedem Wort gilt für immer die allerälteste Bedeutung."
+          - text: "Ben hat recht, denn die erste Bedeutung eines Wortes ist die eigentliche."
             correct: false
             info: "Dann dürfte „elend“ nur „in der Fremde“ heißen."
           - text: "Die heutige Bedeutung ist richtig, die alte erklärt nur, woher sie kommt."

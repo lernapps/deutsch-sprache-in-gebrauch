@@ -32,13 +32,13 @@
 - botschaft: absage
   stufe: 1
   schalter: Laut
-  text: "Über den Schulhof gerufen: Nee, heute nich, hab Stress!"
+  text: "Über den Schulhof gerufen: Nee, heute nich, muss lernen!"
   zuLinks: „Nee“, „nich“ und ein abgekürzter Satz
   zuRechts: "-"
 - botschaft: absage
   stufe: 2
   schalter: Schrift
-  text: "Auf dem Display: sorry, kann heute nicht, hab noch mathe 😩"
+  text: "Auf dem Display: sorry, kann heute nicht, muss noch lernen 😩"
   zuLinks: Emoji, kein „ich“, alles klein
   zuRechts: ein Grund
 - botschaft: absage
@@ -50,13 +50,13 @@
 - botschaft: absage
   stufe: 4
   schalter: Laut
-  text: "Jemand meldet sich in der Versammlung: Ich muss mich für heute entschuldigen, weil ich einen anderen Termin habe."
+  text: "Jemand meldet sich in der Versammlung: Ich muss mich für heute entschuldigen, weil ich noch lernen muss."
   zuLinks: "-"
   zuRechts: „mich entschuldigen“ und ein Nebensatz
 - botschaft: absage
   stufe: 5
   schalter: Schrift
-  text: "Im Briefkasten: Hiermit teile ich Ihnen mit, dass ich an der Sitzung nicht teilnehmen kann."
+  text: "Im Briefkasten: Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann."
   zuLinks: "-"
   zuRechts: „Hiermit“, „Ihnen“ und eine feste Formel
 - botschaft: fenster

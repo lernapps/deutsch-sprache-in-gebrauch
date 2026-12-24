@@ -173,7 +173,13 @@ function einordnen(props: ReglerProps, paar: Polpaar, next: () => number): Fassu
 
 /** `fassung`: eine Fassung auf der gesuchten Stufe und zwei, die mehr als die Toleranz davon entfernt sind. */
 function fassung(props: ReglerProps, next: () => number): Pick<Task, "items" | "ziel" | "situation"> {
-  if (props.nah) return fassungNah(props, next);
+  const task = props.nah ? fassungNah(props, next) : fassungWeit(props, next);
+  // Ohne Schalter fällt die Ortsangabe vor dem Doppelpunkt weg, sie würde die Lösung verraten.
+  if (props.schalter) return task;
+  return { ...task, items: task.items.map((f) => ({ ...f, text: f.text.replace(/^[^:„]+: /, "") })) };
+}
+
+function fassungWeit(props: ReglerProps, next: () => number): Pick<Task, "items" | "ziel" | "situation"> {
   const situation = props.situationen?.length ? eines(props.situationen, next) : undefined;
   const ziel = situation?.stufe ?? eines(props.ziele ?? [1, 3, STUFEN], next);
   const passend = botschaften(props.fassungen).filter((b) => {
@@ -368,6 +374,10 @@ export function reason(task: Task, answer: Answer, props: ReglerProps, _lang?: s
     if (props.nah && Math.abs(gewaehlt.stufe - (task.ziel ?? 0)) === 1)
       return meldung(props, `nah-${Math.min(gewaehlt.stufe, task.ziel ?? 0)}`);
     const wer = task.situation ? `${meldung(props, "wer", { situation: task.situation })} ` : "";
+    if (task.paar.mitte && gewaehlt.stufe === (STUFEN + 1) / 2) {
+      const pol = zuWeitLinks ? task.paar.rechts : task.paar.links;
+      return `${wer}${meldung(props, "mitte-daneben", { text: gewaehlt.text, mitte: task.paar.mitte, pol })}`;
+    }
     return `${wer}${zug(props, task.paar, gewaehlt, zuWeitLinks)} ${meldung(props, "gesucht-anders")}`;
   }
   if (werte.length !== task.items.length) return meldung(props, "unvollstaendig");

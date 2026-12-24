@@ -110,9 +110,9 @@ blocks:
           - text: "Du leitest es nur an drei enge Freunde weiter."
             correct: false
             info: "Auch von dort verbreitet es sich."
-          - text: "Du leitest es an die ganze Klasse weiter und schreibst freundlich „bitte nicht lachen“ dazu."
+          - text: "Du leitest es nicht weiter, zeigst es aber in der Pause auf deinem Handy herum."
             correct: false
-            info: "Das Foto ist trotzdem unterwegs."
+            info: "Auch Herumzeigen stellt den Mitschüler bloß."
           - text: "Du leitest es weiter, weil du es nicht selbst gemacht hast."
             correct: false
             info: "Weiterleiten verbreitet es genauso."
