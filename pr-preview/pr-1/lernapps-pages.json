@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "strand": "deutsch/sprache",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "herkunft/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/sprachen-vergleichen",
+        "deutsch/ableitung"
+      ]
+    },
+    {
+      "path": "herkunft/erbwort-lehnwort-fremdwort/",
+      "title": "Erbwort, Lehnwort, Fremdwort",
+      "competencies": [
+        "erbwort-lehnwort-fremdwort"
+      ]
+    }
+  ]
+}
