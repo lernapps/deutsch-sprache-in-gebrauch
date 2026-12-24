@@ -57,7 +57,7 @@ anderen nicht. Am Ende dieser Seite kannst du drei Gruppen unterscheiden. Rate z
 
 ### Drei Gruppen
 
-- **Erbwort**: Ein Erbwort ist geerbt: Keine andere Sprache hat es geliefert. Es stammt von den germanischen Vorfahren des Deutschen und ist sehr alt, zum Beispiel „Vater“, „Hand“, „Haus“.
+- **Erbwort**: Ein Erbwort ist geerbt: Keine andere Sprache hat es geliefert. Es stammt von den Germanen, den Vorfahren der Deutschen, und ist sehr alt, zum Beispiel „Vater“, „Hand“, „Haus“.
 
 - **Lehnwort**: Ein Lehnwort ist geliehen: Es kam aus einer anderen Sprache und hat sich angepasst, sodass man ihm nichts Fremdes mehr anmerkt.
 
@@ -66,7 +66,7 @@ anderen nicht. Am Ende dieser Seite kannst du drei Gruppen unterscheiden. Rate z
 Drei Wege ins Deutsche:
 - Wort | Was du heute merkst
 - Haus (geerbt) | nichts Fremdes
-- Mauer (lat. „murus“) | nichts, es hat sich angepasst
+- Mauer (lateinisch „murus“) | nichts, es hat sich angepasst
 - Restaurant (französisch) | die Aussprache ist fremd geblieben
 
 **Merke: Probe: Ist es noch fremd?**
@@ -75,7 +75,7 @@ Bei einem Wort aus einer anderen Sprache fragst du:
 
 - **Sprich es:** Liegt die Betonung vorn wie bei deutschen Wörtern? Klingt jeder Laut deutsch?
 - **Schreib es:** Passt die Schreibung zu den deutschen Regeln?
-- **Verändere es:** Bildet es die Mehrzahl wie ein deutsches Wort („Mauern“)?
+- **Verändere es:** Bildet es die Mehrzahl wie ein deutsches Wort („Mauern“)? (Das ist nur ein Hinweis.)
 - **Schau auf das Ende:** „-tion“ und „-ität“ bleiben fremd.
 
 Alles deutsch: Lehnwort. Etwas bleibt fremd: Fremdwort.
@@ -103,8 +103,8 @@ stammen von einem noch älteren Wort ab, keines hat das andere geholt.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Küche – „Küche“ kommt von lateinisch „coquina“.
-  - ✗ Herz – „Herz“ sieht lateinisch „cor“ nicht sehr ähnlich und wurde nicht von dort geholt: Die beiden sind nur sehr ferne Verwandte.
-  - ✗ Mutter – „Mutter“ ähnelt lateinisch „mater“, ist aber nur verwandt, nicht geliehen.
+  - ✗ Herz – „Herz“ ist mit dem lateinischen „cor“ nur verwandt, nicht von dort geliehen.
+  - ✗ Mutter – „Mutter“ ähnelt dem lateinischen „mater“, ist aber nur verwandt, nicht geliehen.
   - ✗ Sonne – „Sonne“ ist germanisch und hat keine lateinische Vorlage.
 - Lösung: Küche
 - Erklärung: „Küche“ klingt ganz deutsch und kam doch aus dem Lateinischen. Solche Wörter nennt man Lehnwörter.
@@ -112,7 +112,7 @@ stammen von einem noch älteren Wort ab, keines hat das andere geholt.
 
 ### Aufgabe lehnwoerter-finden
 
-- Aufgabe: Welche dieser Wörter sind Lehnwörter?
+- Aufgabe: Welche dieser Wörter sind Lehnwörter? Aus dem Wörterbuch: „Tisch“ kommt von lateinisch „discus“, „Information“ von lateinisch „informare“, „Straße“ von lateinisch „strata“. „Stern“ ist germanisch.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Tisch – Kam aus dem Lateinischen („discus“) und wird heute wie ein deutsches Wort gesprochen.
@@ -138,7 +138,7 @@ stammen von einem noch älteren Wort ab, keines hat das andere geholt.
   - Nr. 2: Fülle den Steckbrief für „Interview“ aus. Kommt von englisch „interview“, um 1870. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Fremdwort; Aus welcher Sprache? aus dem Englischen „Interview“: „view“ klingt wie „wju“.
   - Nr. 3: Fülle den Steckbrief für „Feuer“ aus. „Feuer“ ist germanisch. Englisch „fire“ und griechisch „pyr“ gehen auf dieselbe uralte Wurzel zurück. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Erbwort; Aus welcher Sprache? aus keiner anderen „Feuer“ wird vorn betont, Mehrzahl „die Feuer“.
   - Nr. 4: Fülle den Steckbrief für „Information“ aus. Gehört zu „informieren“ aus lateinisch „informare“ (bilden, unterrichten). Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Fremdwort; Aus welcher Sprache? aus dem Lateinischen „Information“: Endung „-tion“, Betonung am Ende.
-  - Nr. 5: Fülle den Steckbrief für „Baum“ aus. „Baum“ ist germanisch. Niederländisch „boom“ sieht ähnlich aus, Englisch „beam“ heißt heute „Balken“. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Erbwort; Aus welcher Sprache? aus keiner anderen „Baum“ ist einsilbig, Mehrzahl „die Bäume“.
+  - Nr. 5: Fülle den Steckbrief für „Fuß“ aus. „Fuß“ ist germanisch. Englisch „foot“ und lateinisch „pes“ gehen auf dieselbe uralte Wurzel zurück. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Erbwort; Aus welcher Sprache? aus keiner anderen „Fuß“ ist einsilbig, Mehrzahl „die Füße“.
   - Nr. 6: Fülle den Steckbrief für „Garage“ aus. Kommt von französisch „garage“, Anfang des 20. Jahrhunderts. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Fremdwort; Aus welcher Sprache? aus dem Französischen „Garage“: Betonung in der Mitte, das zweite „g“ klingt wie „sch“.
   - Nr. 7: Fülle den Steckbrief für „Toilette“ aus. Kommt von französisch „toilette“, ursprünglich ein kleines Tuch. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Fremdwort; Aus welcher Sprache? aus dem Französischen „Toilette“: „oi“ klingt wie „oa“, Betonung in der Mitte.
   - Nr. 8: Fülle den Steckbrief für „Hund“ aus. „Hund“ geht auf ein sehr altes germanisches Wort zurück. Die Engländer sagen „hound“ (Jagdhund), die Römer sagten „canis“. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Erbwort; Aus welcher Sprache? aus keiner anderen „Hund“ ist einsilbig, Mehrzahl „die Hunde“.
@@ -156,7 +156,7 @@ stammen von einem noch älteren Wort ab, keines hat das andere geholt.
   - Nr. 20: Fülle den Steckbrief für „Fenster“ aus. Die Germanen holten es aus dem Lateinischen: „fenestra“ hieß die Öffnung in der Wand. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Lehnwort; Aus welcher Sprache? aus dem Lateinischen „Fenster“: Betonung vorn, Ende „-er“, Mehrzahl „die Fenster“.
   - Nr. 21: Fülle den Steckbrief für „Wasser“ aus. Sprachforscher führen „Wasser“ auf ein sehr altes germanisches Wort zurück. Englisch „water“ und niederländisch „water“ sehen ähnlich aus. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Erbwort; Aus welcher Sprache? aus keiner anderen „Wasser“ ist zweisilbig, vorn betont, Mehrzahl „die Wasser“.
   - Nr. 22: Fülle den Steckbrief für „Keller“ aus. Das lateinische Wort „cellarium“ (Vorratskammer) kam mit dem römischen Steinbau. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Lehnwort; Aus welcher Sprache? aus dem Lateinischen „Keller“: Betonung vorn, Mehrzahl „die Keller“.
-  - Nr. 23: Fülle den Steckbrief für „Auge“ aus. „Auge“ ist germanisch und stammt von einem uralten Wort für „sehen“. Englisch „eye“ und gotisch „augo“ sind ähnlich. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Erbwort; Aus welcher Sprache? aus keiner anderen „Auge“ wird vorn betont, Mehrzahl „die Augen“.
+  - Nr. 23: Fülle den Steckbrief für „Auge“ aus. „Auge“ ist germanisch. Englisch „eye“ und gotisch „augo“ sind ähnlich. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Erbwort; Aus welcher Sprache? aus keiner anderen „Auge“ wird vorn betont, Mehrzahl „die Augen“.
   - Nr. 24: Fülle den Steckbrief für „Qualität“ aus. Kommt von lateinisch „qualitas“ (Beschaffenheit), im 16. Jahrhundert. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Fremdwort; Aus welcher Sprache? aus dem Lateinischen „Qualität“: Endung „-ität“, Betonung am Ende.
 
 ### Aufgabe lea-hat-recht

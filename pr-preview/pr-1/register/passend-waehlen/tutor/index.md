@@ -49,7 +49,7 @@ Gegenüber, Ort und Anlass bestimmen die Sprache.
 
 ### Zwei Anreden
 
-Am Morgen sagst du zu einer Freundin „Hey!“. Zum Schulleiter sagst du etwas anderes. Rate:
+Am Morgen sagst du zu einer Freundin „Hey!“. Zur Schulleiterin sagst du etwas anderes. Wie nah oder fern, kennst du aus „Nähe und Distanz“. Rate:
 
 - Aufgabe `anrede-raten` (unten)
 
@@ -79,7 +79,7 @@ Fern bedeutet klare, ganze Sätze mit Anrede. Je länger und verschlungener, des
 
 ### Aufgabe anrede-raten
 
-- Aufgabe: Was passt, wenn du der Schulleiterin auf dem Flur begegnest?
+- Aufgabe: Welches Sprachregister passt, wenn du der Schulleiterin auf dem Flur begegnest?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Na, alles fit?“ – Das ist eine Anrede unter Vertrauten.

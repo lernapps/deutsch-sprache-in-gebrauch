@@ -67,7 +67,8 @@ Vier Stellen zum Prüfen:
 **Merke: Merke: Ein Merkmal ist ein Hinweis, kein Beweis**
 
 Sieh dir „Büro“ an: Das „ü“ sieht deutsch aus. Trotzdem ist „Büro“ ein Fremdwort, denn die Betonung liegt
-am Ende, wie im Französischen („bureau“). Prüfe deshalb alle vier Stellen, nicht nur eine.
+am Ende, wie im Französischen („bureau“). Auch die Mehrzahl täuscht: „die Computer“ sieht deutsch aus.
+Prüfe deshalb alle vier Stellen, nicht nur eine.
 
 ### Übung
 

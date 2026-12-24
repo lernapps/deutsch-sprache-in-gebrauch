@@ -80,7 +80,7 @@ woher die neue kommt.
 
 - Aufgabe `alte-richtig` (unten)
 
-- Aufgabe `wandel-finden` (unten)
+- Aufgabe `alter-geselle` (unten)
 
 ### Aufgabe elend-frueher
 
@@ -108,28 +108,28 @@ woher die neue kommt.
 
 - Aufgabe: So wurde aus dem Trinkgefäß „Kopf“ dein Kopf. Bring die Bedeutungen in die Reihenfolge von früher nach heute.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Becher zum Trinken, 2. Gefäß in Form einer Schale, 3. Hirnschale, der obere Teil des Schädels, 4. Haupt, der ganze Kopf
+- Lösung: 1. Becher zum Trinken, 2. Hirnschale, der obere Teil des Schädels, 3. Haupt, der ganze Kopf
 - Erklärung: Die runde Form hat das Wort vom Becher zum Schädel und dann zum ganzen Haupt gebracht.
 - Tipp der App: Überlege: Was ähnelt zuerst einem Becher, der Schädel oben oder der ganze Kopf?
 - Link: [../?via=tutor#kopf-weg](../?via=tutor#kopf-weg)
 
 ### Aufgabe alte-richtig
 
-- Aufgabe: Heute benutzt man „Herberge“ falsch, denn es heißt eigentlich „Heerlager“.
+- Aufgabe: Wer heute „Minister“ sagt, benutzt das Wort falsch, denn eigentlich heißt es „Diener“.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
 - Erklärung: Die heutige Bedeutung ist genauso richtig. Die alte erklärt nur die Herkunft.
 - Link: [../?via=tutor#alte-richtig](../?via=tutor#alte-richtig)
 
-### Aufgabe wandel-finden
+### Aufgabe alter-geselle
 
-- Aufgabe: Welche Wörter haben eine neue Bedeutung bekommen?
-- Antwortformat: alle richtigen Antworten wählen
+- Aufgabe: In einem sehr alten Text steht: „Er war mir auf der Reise ein treuer Geselle.“ Was ist hier mit „Geselle“ gemeint?
+- Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Geselle – Früher Mitbewohner, heute Handwerker nach der Lehre.
-  - ✓ Herberge – Früher Heerlager, heute einfaches Gasthaus.
-  - ✗ Vater – „Vater“ meint heute wie früher den Vater.
-  - ✗ Hand – „Hand“ meint heute wie früher die Hand.
-- Lösung: Geselle; Herberge
-- Erklärung: Manche Wörter ändern ihre Bedeutung, viele bleiben gleich.
-- Link: [../?via=tutor#wandel-finden](../?via=tutor#wandel-finden)
+  - ✗ ein Handwerker nach der Lehre – Das ist die heutige Bedeutung. Der Text ist alt.
+  - ✓ ein Gefährte, der mit einem unterwegs ist – Früher war ein Geselle jemand, mit dem man Unterkunft und Weg teilte.
+  - ✗ ein Lehrling, der noch nichts kann – Vom Lernen steht nichts im Satz.
+  - ✗ ein Gasthaus am Weg – Ein Geselle ist eine Person.
+- Lösung: ein Gefährte, der mit einem unterwegs ist
+- Erklärung: Alte Texte muss man mit der alten Bedeutung lesen.
+- Link: [../?via=tutor#alter-geselle](../?via=tutor#alter-geselle)

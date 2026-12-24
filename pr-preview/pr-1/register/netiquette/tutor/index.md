@@ -62,9 +62,9 @@ Vier Regeln:
 - Grüße und bitte höflich | Dein Gegenüber ist ein Mensch.
 - Schreib nicht alles groß | Das wirkt wie Schreien.
 - Kritisiere die Sache | Beleidigen verletzt.
-- Lies vor dem Senden | Gelöschtes kann gespeichert sein.
+- Lies vor dem Senden | Gesendetes lässt sich oft nicht zurückholen.
 
-**Merke: Merke: Auch im Netz gilt es**
+**Merke: Merke: Höflich auch im Netz**
 
 Was du einer Person nicht ins Gesicht sagen würdest, schreib ihr auch nicht.
 
@@ -74,7 +74,7 @@ Was du einer Person nicht ins Gesicht sagen würdest, schreib ihr auch nicht.
 
 - Aufgabe `gute-beitraege` (unten)
 
-- Aufgabe `netz-anders` (unten)
+- Aufgabe `grenzfall` (unten)
 
 - Aufgabe `beitrag-bauen` (unten)
 
@@ -99,7 +99,7 @@ Was du einer Person nicht ins Gesicht sagen würdest, schreib ihr auch nicht.
 
 - Aufgabe: Welche Regel wird im Beitrag verletzt?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „ICH BRAUCHE DAS SOFORT!!!“ – nicht alles groß schreiben; „Wer das nicht kapiert, ist echt zu dumm.“ – die Sache kritisieren, nicht die Person; „Schick mir die Lösung.“ – grüßen und bitten
+- Lösung: „HALLO, KANN MIR BITTE JEMAND HELFEN???“ – nicht alles groß schreiben; „Wer das nicht kapiert, ist echt zu dumm.“ – die Sache kritisieren, nicht die Person; „Schick mir die Lösung.“ – grüßen und bitten
 - Erklärung: Ein Beitrag kann mehrere Regeln verletzen; hier zählt die deutlichste.
 - Tipp der App: Frag: Wie würde sich die angesprochene Person fühlen?
 - Link: [../?via=tutor#regel-beitrag](../?via=tutor#regel-beitrag)
@@ -117,19 +117,24 @@ Was du einer Person nicht ins Gesicht sagen würdest, schreib ihr auch nicht.
 - Erklärung: Freundlich und klar geht auch mit Kritik.
 - Link: [../?via=tutor#gute-beitraege](../?via=tutor#gute-beitraege)
 
-### Aufgabe netz-anders
+### Aufgabe grenzfall
 
-- Aufgabe: Im Netz gelten die Regeln der Höflichkeit nicht.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Auch hinter einer Nachricht steht ein Mensch.
-- Link: [../?via=tutor#netz-anders](../?via=tutor#netz-anders)
+- Aufgabe: Im Forum schreibt jemand nur: „Falsch. Rechne nochmal.“ Was stimmt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Alles gut, denn es kommt kein Schimpfwort vor. – Höflichkeit ist mehr als keine Schimpfwörter.
+  - ✓ Es greift die Sache an, aber ohne Gruß und Grund wirkt es schroff. – Die Person wird nicht beleidigt, hilfreich ist es trotzdem kaum.
+  - ✗ Es ist eine Beleidigung der Person. – Über die Person steht dort nichts.
+  - ✗ Es ist zu förmlich für ein Forum. – Förmlich wäre das Gegenteil: Anrede und ganze Sätze.
+- Lösung: Es greift die Sache an, aber ohne Gruß und Grund wirkt es schroff.
+- Erklärung: Besser: „Hallo, ich komme auf ein anderes Ergebnis, weil …“
+- Link: [../?via=tutor#grenzfall](../?via=tutor#grenzfall)
 
 ### Aufgabe beitrag-bauen
 
 - Aufgabe: Bau aus den Teilen einen freundlichen Forenbeitrag.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. „Hallo zusammen,“, 2. „ich habe eine Frage zur dritten Aufgabe.“, 3. „Ich verstehe den zweiten Schritt nicht. Kann mir jemand helfen?“, 4. „Danke und viele Grüße!“
+- Lösung: 1. „Hallo zusammen,“, 2. „Ich habe eine Frage zur dritten Aufgabe.“, 3. „Ich verstehe den zweiten Schritt nicht. Kann mir jemand helfen?“, 4. „Danke und viele Grüße!“
 - Erklärung: Gruß, Anliegen, Problem, Dank.
 - Tipp der App: Womit beginnt und womit endet ein Beitrag?
 - Link: [../?via=tutor#beitrag-bauen](../?via=tutor#beitrag-bauen)

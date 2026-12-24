@@ -96,7 +96,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A8: Aufgabe art-zuordnen der Seite „Fünf Arten des Wandels“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A9: Aufgabe vier-felder der Seite „Laut oder Schrift, nah oder fern“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A10: Aufgabe regler-naehe-schalter der Seite „Laut oder Schrift, nah oder fern“
-- A11: Aufgabe regler-einordnen der Seite „Umschalten üben“
+- A11: Aufgabe regler-umschalten der Seite „Umschalten üben“
 - A12: Aufgabe zieht-zu-distanz der Seite „Umschalten üben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A13: Aufgabe merkmal-beispiel der Seite „Woran du sie erkennst“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A14: Aufgabe regler-jugend der Seite „Woran du sie erkennst“

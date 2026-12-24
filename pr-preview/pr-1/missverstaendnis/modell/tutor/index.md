@@ -92,10 +92,10 @@ Wo kann es kippen?:
 
 ### Aufgabe rollen
 
-- Aufgabe: „Lea schreibt an Ben: ‚Der Film beginnt um sieben.‘“ Ordne zu.
+- Aufgabe: Jonas fragt zurück: „Meinen Sie die Computermaus?“ Wer ist jetzt was?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Lea – Sender; „Der Film beginnt um sieben.“ – Nachricht; Ben – Empfänger
-- Erklärung: Wer spricht, ist Sender, das Gesagte die Nachricht, wer liest, Empfänger.
+- Lösung: Jonas – Sender; „Meinen Sie die Computermaus?“ – Nachricht; die Lehrerin – Empfänger
+- Erklärung: Wer gerade spricht, ist Sender. Im Gespräch wechseln die Rollen.
 - Link: [../?via=tutor#rollen](../?via=tutor#rollen)
 
 ### Aufgabe modell-stellen
@@ -107,23 +107,28 @@ Wo kann es kippen?:
   - F1: Dem Empfänger die Schuld geben, obwohl der Sender etwas weggelassen hat.
 - Link zu Nummer n: `../?modell-stellen=n&via=tutor#modell-stellen`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Wo kippt das Gespräch, und warum? Der Bruder: „Na toll, danke!“ Der Bruder meint: dass er genervt ist die Schwester versteht: dass er sich freut → Lösung: Nachricht; Ton oder Körpersprache. Meinst du das ernst oder genervt?
-  - Nr. 2: Wo kippt das Gespräch, und warum? Die Lehrerin: „Macht nur die Aufgabe drei.“ Die Lehrerin meint: nur Aufgabe 3 Kim versteht: Aufgaben 1 bis 3, weil Kim schon beim Einpacken war → Lösung: Empfänger; nicht richtig zugehört. Welche Aufgaben sollen wir machen?
-  - Nr. 3: Wo kippt das Gespräch, und warum? Sami: „Wir treffen uns am üblichen Ort.“ Sami meint: den Spielplatz hinter der Schule Lena versteht: den Bahnhof → Lösung: Empfänger; fehlendes Vorwissen. Wo ist der übliche Ort?
-  - Nr. 4: Wo kippt das Gespräch, und warum? Frau Sommer: „Wir sehen uns dann im Raum.“ Frau Sommer meint: den Musikraum im zweiten Stock die Klasse versteht: den eigenen Klassenraum → Lösung: Sender; die Nachricht ist unvollständig. In welchem Raum?
-  - Nr. 5: Wo kippt das Gespräch, und warum? Die Trainerin: „Heute ist wieder HIIT dran.“ Die Trainerin meint: ein schweres Training mit Pausen das neue Kind versteht: eine Sportart, von der es nie gehört hat → Lösung: Empfänger; fehlendes Vorwissen. Was bedeutet HIIT?
-  - Nr. 6: Wo kippt das Gespräch, und warum? Die Lehrerin: „Bring morgen bitte die Maus mit!“ Die Lehrerin meint: die Computermaus Jonas versteht: das Tier → Lösung: Nachricht; ein mehrdeutiges Wort. Welche Maus meinst du?
-  - Nr. 7: Wo kippt das Gespräch, und warum? Ali: „Die Probe ist um vier, nicht um drei.“ Ali meint: Probe um vier Uhr Paul versteht: Probe um drei Uhr, weil er beim Hören auf sein Handy schaute → Lösung: Empfänger; nicht richtig zugehört. Kannst du die Uhrzeit wiederholen?
-  - Nr. 8: Wo kippt das Gespräch, und warum? Der Vater: „Hol bitte Brot.“ Der Vater meint: Brot vor dem Abendessen die Tochter versteht: irgendwann in dieser Woche → Lösung: Sender; die Nachricht ist unvollständig. Bis wann brauchst du das Brot?
-  - Nr. 9: Wo kippt das Gespräch, und warum? Elif: „ok.“ Elif meint: dass alles passt Noah versteht: dass Elif sauer ist → Lösung: Nachricht; Ton oder Körpersprache. Ist alles in Ordnung?
-  - Nr. 10: Wo kippt das Gespräch, und warum? Opa: „Ich warte an der Bank.“ Opa meint: die Sitzbank im Park Mia versteht: die Filiale mit dem Geld → Lösung: Nachricht; ein mehrdeutiges Wort. Welche Bank: im Park oder die mit dem Geld?
+  - Nr. 1: Wo geht das Gespräch schief? Der Bruder: „Na toll, danke! (verdreht die Augen)“ Der Bruder meint: dass er genervt ist die Schwester versteht: dass er sich freut → Lösung: Nachricht. Meinst du das ernst oder genervt?
+  - Nr. 2: Wo geht das Gespräch schief? Die Lehrerin: „Macht nur die Aufgabe drei.“ Die Lehrerin meint: nur Aufgabe 3 Kim (packt schon ein) versteht: Aufgaben 1 bis 3 → Lösung: Empfänger. Welche Aufgaben sollen wir machen?
+  - Nr. 3: Wo geht das Gespräch schief? Sami: „Wir treffen uns am üblichen Ort.“ Sami meint: den Spielplatz hinter der Schule Lena versteht: den Bahnhof → Lösung: Empfänger. Wo ist der übliche Ort?
+  - Nr. 4: Wo geht das Gespräch schief? Frau Sommer: „Wir sehen uns dann im Raum.“ Frau Sommer meint: den Musikraum im zweiten Stock die Klasse versteht: den eigenen Klassenraum → Lösung: Sender. In welchem Raum?
+  - Nr. 5: Wo geht das Gespräch schief? Die Trainerin: „Heute ist wieder HIIT dran.“ Die Trainerin meint: ein schweres Training mit Pausen das neue Kind versteht: eine Sportart, von der es nie gehört hat → Lösung: Empfänger. Was bedeutet HIIT?
+  - Nr. 6: Wo geht das Gespräch schief? Die Lehrerin: „Bring morgen bitte die Maus mit!“ Die Lehrerin meint: die Computermaus Jonas versteht: das Tier → Lösung: Nachricht. Welche Maus meinst du?
+  - Nr. 7: Wo geht das Gespräch schief? Ali: „Die Probe ist um vier, nicht um drei.“ Ali meint: Probe um vier Uhr Paul (mit Kopfhörern) versteht: Probe um drei Uhr → Lösung: Empfänger. Kannst du die Uhrzeit wiederholen?
+  - Nr. 8: Wo geht das Gespräch schief? Der Vater: „Hol bitte Brot.“ Der Vater meint: Brot vor dem Abendessen die Tochter versteht: irgendwann in dieser Woche → Lösung: Sender. Bis wann brauchst du das Brot?
+  - Nr. 9: Wo geht das Gespräch schief? Elif: „ok.“ Elif meint: dass alles passt Noah versteht: dass Elif sauer ist → Lösung: Nachricht. Ist alles in Ordnung?
+  - Nr. 10: Wo geht das Gespräch schief? Opa: „Ich warte an der Bank.“ Opa meint: die Sitzbank im Park Mia versteht: die Filiale mit dem Geld → Lösung: Nachricht. Welche Bank: im Park oder die mit dem Geld?
 
 ### Aufgabe schuld
 
-- Aufgabe: Bei einem Missverständnis ist immer der Empfänger schuld.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Auch der Sender kann etwas weglassen, und manche Wörter sind mehrdeutig.
+- Aufgabe: Mia sagt: „Beim Missverständnis mit der Maus ist allein Jonas schuld.“ Was spricht dagegen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Jonas hätte gar nicht zuhören dürfen. – Zuhören ist richtig.
+  - ✓ Das Wort „Maus“ hat zwei Bedeutungen, und die Lehrerin hat nicht gesagt, welche. – Auch Sender und Nachricht können der Grund sein.
+  - ✗ Die Lehrerin ist immer schuld, weil sie spricht. – Auch das wäre zu einfach.
+  - ✗ Eine Maus kann nicht in die Schule. – Das erklärt das Missverständnis nicht.
+- Lösung: Das Wort „Maus“ hat zwei Bedeutungen, und die Lehrerin hat nicht gesagt, welche.
+- Erklärung: Ein Missverständnis hat selten nur eine Ursache bei einer Person.
 - Link: [../?via=tutor#schuld](../?via=tutor#schuld)
 
 ### Aufgabe nachfragen

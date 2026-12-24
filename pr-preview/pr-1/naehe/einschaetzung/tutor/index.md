@@ -88,5 +88,5 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - A1: Aufgabe vier-felder der Seite „Laut oder Schrift, nah oder fern“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A2: Aufgabe regler-naehe-schalter der Seite „Laut oder Schrift, nah oder fern“
-- A3: Aufgabe regler-einordnen der Seite „Umschalten üben“
+- A3: Aufgabe regler-umschalten der Seite „Umschalten üben“
 - A4: Aufgabe zieht-zu-distanz der Seite „Umschalten üben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

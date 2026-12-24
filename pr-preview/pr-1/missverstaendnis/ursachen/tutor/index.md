@@ -101,20 +101,20 @@ Eine kurze Frage klärt oft alles. Niemand muss sich dafür schämen.
   - F1: Dem Empfänger die Schuld geben, obwohl der Sender etwas weggelassen hat.
 - Link zu Nummer n: `../?modell-ursachen=n&via=tutor#modell-ursachen`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Wo kippt das Gespräch, und warum? Der Bruder: „Na toll, danke!“ Der Bruder meint: dass er genervt ist die Schwester versteht: dass er sich freut → Lösung: Nachricht; Ton oder Körpersprache. Meinst du das ernst oder genervt?
-  - Nr. 2: Wo kippt das Gespräch, und warum? Die Lehrerin: „Macht nur die Aufgabe drei.“ Die Lehrerin meint: nur Aufgabe 3 Kim versteht: Aufgaben 1 bis 3, weil Kim schon beim Einpacken war → Lösung: Empfänger; nicht richtig zugehört. Welche Aufgaben sollen wir machen?
-  - Nr. 3: Wo kippt das Gespräch, und warum? Sami: „Wir treffen uns am üblichen Ort.“ Sami meint: den Spielplatz hinter der Schule Lena versteht: den Bahnhof → Lösung: Empfänger; fehlendes Vorwissen. Wo ist der übliche Ort?
-  - Nr. 4: Wo kippt das Gespräch, und warum? Frau Sommer: „Wir sehen uns dann im Raum.“ Frau Sommer meint: den Musikraum im zweiten Stock die Klasse versteht: den eigenen Klassenraum → Lösung: Sender; die Nachricht ist unvollständig. In welchem Raum?
-  - Nr. 5: Wo kippt das Gespräch, und warum? Die Trainerin: „Heute ist wieder HIIT dran.“ Die Trainerin meint: ein schweres Training mit Pausen das neue Kind versteht: eine Sportart, von der es nie gehört hat → Lösung: Empfänger; fehlendes Vorwissen. Was bedeutet HIIT?
-  - Nr. 6: Wo kippt das Gespräch, und warum? Die Lehrerin: „Bring morgen bitte die Maus mit!“ Die Lehrerin meint: die Computermaus Jonas versteht: das Tier → Lösung: Nachricht; ein mehrdeutiges Wort. Welche Maus meinst du?
-  - Nr. 7: Wo kippt das Gespräch, und warum? Ali: „Die Probe ist um vier, nicht um drei.“ Ali meint: Probe um vier Uhr Paul versteht: Probe um drei Uhr, weil er beim Hören auf sein Handy schaute → Lösung: Empfänger; nicht richtig zugehört. Kannst du die Uhrzeit wiederholen?
-  - Nr. 8: Wo kippt das Gespräch, und warum? Der Vater: „Hol bitte Brot.“ Der Vater meint: Brot vor dem Abendessen die Tochter versteht: irgendwann in dieser Woche → Lösung: Sender; die Nachricht ist unvollständig. Bis wann brauchst du das Brot?
-  - Nr. 9: Wo kippt das Gespräch, und warum? Elif: „ok.“ Elif meint: dass alles passt Noah versteht: dass Elif sauer ist → Lösung: Nachricht; Ton oder Körpersprache. Ist alles in Ordnung?
-  - Nr. 10: Wo kippt das Gespräch, und warum? Opa: „Ich warte an der Bank.“ Opa meint: die Sitzbank im Park Mia versteht: die Filiale mit dem Geld → Lösung: Nachricht; ein mehrdeutiges Wort. Welche Bank: im Park oder die mit dem Geld?
+  - Nr. 1: Wo geht das Gespräch schief, und warum? Der Bruder: „Na toll, danke! (verdreht die Augen)“ Der Bruder meint: dass er genervt ist die Schwester versteht: dass er sich freut → Lösung: Nachricht; Ton oder Körpersprache. Meinst du das ernst oder genervt?
+  - Nr. 2: Wo geht das Gespräch schief, und warum? Die Lehrerin: „Macht nur die Aufgabe drei.“ Die Lehrerin meint: nur Aufgabe 3 Kim (packt schon ein) versteht: Aufgaben 1 bis 3 → Lösung: Empfänger; nicht richtig zugehört. Welche Aufgaben sollen wir machen?
+  - Nr. 3: Wo geht das Gespräch schief, und warum? Sami: „Wir treffen uns am üblichen Ort.“ Sami meint: den Spielplatz hinter der Schule Lena versteht: den Bahnhof → Lösung: Empfänger; fehlendes Vorwissen. Wo ist der übliche Ort?
+  - Nr. 4: Wo geht das Gespräch schief, und warum? Frau Sommer: „Wir sehen uns dann im Raum.“ Frau Sommer meint: den Musikraum im zweiten Stock die Klasse versteht: den eigenen Klassenraum → Lösung: Sender; die Nachricht ist unvollständig. In welchem Raum?
+  - Nr. 5: Wo geht das Gespräch schief, und warum? Die Trainerin: „Heute ist wieder HIIT dran.“ Die Trainerin meint: ein schweres Training mit Pausen das neue Kind versteht: eine Sportart, von der es nie gehört hat → Lösung: Empfänger; fehlendes Vorwissen. Was bedeutet HIIT?
+  - Nr. 6: Wo geht das Gespräch schief, und warum? Die Lehrerin: „Bring morgen bitte die Maus mit!“ Die Lehrerin meint: die Computermaus Jonas versteht: das Tier → Lösung: Nachricht; ein mehrdeutiges Wort. Welche Maus meinst du?
+  - Nr. 7: Wo geht das Gespräch schief, und warum? Ali: „Die Probe ist um vier, nicht um drei.“ Ali meint: Probe um vier Uhr Paul (mit Kopfhörern) versteht: Probe um drei Uhr → Lösung: Empfänger; nicht richtig zugehört. Kannst du die Uhrzeit wiederholen?
+  - Nr. 8: Wo geht das Gespräch schief, und warum? Der Vater: „Hol bitte Brot.“ Der Vater meint: Brot vor dem Abendessen die Tochter versteht: irgendwann in dieser Woche → Lösung: Sender; die Nachricht ist unvollständig. Bis wann brauchst du das Brot?
+  - Nr. 9: Wo geht das Gespräch schief, und warum? Elif: „ok.“ Elif meint: dass alles passt Noah versteht: dass Elif sauer ist → Lösung: Nachricht; Ton oder Körpersprache. Ist alles in Ordnung?
+  - Nr. 10: Wo geht das Gespräch schief, und warum? Opa: „Ich warte an der Bank.“ Opa meint: die Sitzbank im Park Mia versteht: die Filiale mit dem Geld → Lösung: Nachricht; ein mehrdeutiges Wort. Welche Bank: im Park oder die mit dem Geld?
 
 ### Aufgabe frage-zu-ursache
 
-- Aufgabe: Welche Frage passt zu welcher Ursache?
+- Aufgabe: Welche Nachfrage passt zu welcher Äußerung?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: „Treffen wir uns am üblichen Ort.“ – Wo ist der übliche Ort?; „Na super.“ mit Augenrollen – Meinst du das ernst?; „Ich sitze an der Bank.“ – An welcher Bank: im Park oder beim Geld?; „Ich komme später.“ – Wie viel später?
 - Erklärung: Die Frage holt genau das, was fehlt.
@@ -126,10 +126,10 @@ Eine kurze Frage klärt oft alles. Niemand muss sich dafür schämen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ „Bring morgen die Computermaus in den Informatikraum mit.“ – Ding, Zeit und Ort sind genannt.
-  - ✓ „Wir treffen uns am Samstag um zehn vor dem Kino.“ – Tag, Uhrzeit und Ort stehen da.
+  - ✓ „Wir treffen uns am Samstag um 10 Uhr vor dem Kino.“ – Tag, Uhrzeit und Ort stehen da.
   - ✗ „Bring das Ding mit.“ – Was ist „das Ding“?
   - ✗ „Komm dann mal, wie immer.“ – Wann und wohin?
-- Lösung: „Bring morgen die Computermaus in den Informatikraum mit.“; „Wir treffen uns am Samstag um zehn vor dem Kino.“
+- Lösung: „Bring morgen die Computermaus in den Informatikraum mit.“; „Wir treffen uns am Samstag um 10 Uhr vor dem Kino.“
 - Erklärung: Genaue Angaben lassen wenig Platz für zwei Deutungen.
 - Link: [../?via=tutor#klar-sagen](../?via=tutor#klar-sagen)
 
