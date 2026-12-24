@@ -89,6 +89,8 @@ export interface Props {
   verbindungen?: string[] | undefined;
   /** Modus `steckbrief`: herkunft oder wandel. */
   feld?: string | undefined;
+  /** Modus `steckbrief`, herkunft: ohne Spur, nur Lehn- oder Fremdwort am Wort selbst. */
+  ohneSpur?: boolean | undefined;
   /** Nur diese Netze (ids); ohne: alle, die zum Modus passen. */
   auswahl?: string[] | undefined;
   /** Nur diese Wortart beim Bauen (nomen, adjektiv, verb); ohne: wechselt. */
@@ -415,6 +417,7 @@ const steckbrief: Modus = {
     const feld = p.feld ?? "herkunft";
     const hat = (n: Netz) => (feld === "herkunft" ? !!n.steckbrief?.herkunft : !!n.steckbrief?.wandel);
     let netze = netzeFuer(p, hat);
+    if (p.ohneSpur) netze = netze.filter((n) => n.steckbrief?.herkunft?.art !== "erbwort");
     // erst die Gruppe ziehen, dann das Wort: sonst wäre die größte Gruppe am häufigsten richtig
     const gruppe = (n: Netz) => (feld === "herkunft" ? n.steckbrief?.herkunft?.art : n.steckbrief?.wandel?.art);
     const gruppen = [...new Set(netze.map(gruppe))];
@@ -433,6 +436,19 @@ const steckbrief: Modus = {
     };
     if (feld === "herkunft") {
       const h = sb.herkunft as NonNullable<Steckbrief["herkunft"]>;
+      if (p.ohneSpur)
+        return leer({
+          ...grund,
+          merkmal: h.merkmal,
+          felder: [
+            {
+              id: "gruppe",
+              name: text(p.texte, "netz.steckbrief.feld.gruppe"),
+              optionen: liste(HERKUNFT.filter((g) => g !== "erbwort")),
+            },
+          ],
+          richtig: [h.art],
+        });
       return leer({
         ...grund,
         spur: h.spur,
@@ -473,7 +489,8 @@ const steckbrief: Modus = {
   },
   reason(task, answer, p) {
     const felder = task.felder ?? [];
-    if (felder.some((_, i) => !answer[i])) return text(p.texte, "netz.steckbrief.fehlt");
+    if (felder.some((_, i) => !answer[i]))
+      return text(p.texte, felder.length > 1 ? "netz.steckbrief.fehlt" : "netz.steckbrief.fehlt.eins");
     const i = felder.findIndex((_, k) => !passt(task, k, answer[k]));
     const f = felder[i];
     if (!f) return undefined;

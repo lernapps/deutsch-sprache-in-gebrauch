@@ -13,7 +13,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Manche Wörter erkennst du auch ohne Wörterbuch. Du schaust und hörst genau hin. Probiere es:
+          Schau und hör genau hin:
       - type: single-choice
         id: endung-raten
         text: Welches Wort zeigt an seiner Endung, dass es aus einer fremden Sprache kommt?
@@ -45,7 +45,7 @@ blocks:
           - ["Endung", "„-tion“, „-ität“, „-eur“"]
           - ["Schreibung", "„eau“, „th“, „sh“"]
           - ["Aussprache", "Buchstabe klingt anders als gewohnt („ea“ wie „i“)"]
-          - ["Betonung", "nicht vorn, sondern am Ende"]
+          - ["Betonung", "nicht auf der ersten Silbe"]
       - type: note
         title: "Merke: Ein Merkmal ist ein Hinweis, kein Beweis"
         blocks:
@@ -54,20 +54,22 @@ blocks:
               Sieh dir „Büro“ an: Das „ü“ sieht deutsch aus. Trotzdem ist „Büro“ ein Fremdwort, denn die Betonung liegt
               am Ende, wie im Französischen („bureau“). Auch die Mehrzahl täuscht: „die Computer“ sieht deutsch aus.
               Prüfe deshalb alle vier Stellen, nicht nur eine.
+
+              Auch umgekehrt: „buchstabieren“ hat einen deutschen Stamm, „Handy“ sieht nur englisch aus.
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: matching
         id: merkmal-zuordnen
-        text: Woran merkst du am deutlichsten, dass das Wort fremd ist?
+        text: "Welche Prüfstelle verrät am deutlichsten, dass das Wort fremd ist?"
         pairs:
-          - { left: Niveau, right: "Schreibung „eau“, gesprochen wie „o“" }
-          - { left: Nation, right: "Endung „-tion“, Betonung am Ende" }
-          - { left: Computer, right: "Aussprache „kom-pju-ter“" }
-          - { left: Theater, right: "Schreibung „th“, Betonung auf dem „a“" }
-        explanation: "Ein Fremdwort zeigt sich an Schreibung, Endung, Aussprache oder Betonung."
-        hint: "Sprich jedes Wort laut und schau auf Buchstaben, die deutsche Wörter selten haben."
+          - { left: "Qualität", right: "Endung" }
+          - { left: "Thema", right: "Schreibung" }
+          - { left: "Computer", right: "Aussprache" }
+          - { left: "Büro", right: "Betonung" }
+        explanation: "Endung „-ität“, Schreibung „th“, „u“ wie „ju“ und Betonung am Ende."
+        hint: "Sprich jedes Wort laut und geh die vier Stellen aus der Tabelle durch."
       - type: multiple-choice
         id: noch-fremd
         text: Alle vier Wörter kamen aus anderen Sprachen. Welche sind heute noch Fremdwörter?
@@ -101,7 +103,7 @@ blocks:
           - text: "Es ist falsch: „Handy“ sieht ganz deutsch aus."
             correct: false
             info: "Sprich es: Man sagt „Händi“, das „a“ klingt englisch."
-        explanation: "Ein Merkmal ist ein Hinweis, kein Beweis. Die Spur entscheidet mit."
+        explanation: "Die Spur entscheidet mit."
       - type: multiple-choice
         id: anglizismen-satz
         text: "Lies den Satz: „Nach dem Training lädt das Team zur Party ein, obwohl der Streik noch läuft.“ Welche Anglizismen sind noch Fremdwörter?"

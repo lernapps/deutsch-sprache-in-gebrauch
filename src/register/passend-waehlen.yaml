@@ -23,9 +23,9 @@ blocks:
           - text: "„Yo!“"
             correct: false
             info: "Das sagt man in der Gruppe."
-          - text: "„Ich erlaube mir, Ihnen ehrerbietigst einen guten Morgen zu entbieten.“"
+          - text: "„Ich wünsche Ihnen hiermit einen angenehmen guten Morgen.“"
             correct: false
-            info: "Geschraubt: So redet niemand."
+            info: "Höflich gemeint, aber geschraubt: So redet man auf dem Flur nicht."
           - text: "„Guten Morgen, Frau Sommer.“"
             correct: true
             info: "Höflich, mit Namen, ohne zu lang zu sein."
@@ -88,6 +88,26 @@ blocks:
           rejected:
             - answer: { werte: [5] }
               seed: 1
+      - type: vue-component
+        id: regler-register-fassung
+        component: Regler
+        props:
+          modus: fassung
+          polpaar: naehe-distanz
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-naehe }
+          texte: { data: regler-texte }
+          situationen:
+            - { text: "Du sagst es deinem Bruder.", stufe: 1 }
+            - { text: "Du schreibst an ein Amt.", stufe: 5 }
+            - { text: "Du bittest eine erwachsene Person, die du nicht kennst, höflich.", stufe: 4 }
+        examples:
+          accepted:
+            - answer: { werte: [2] }
+              seed: 1
+          rejected:
+            - answer: { werte: [-1] }
+              seed: 1
       - type: single-choice
         id: warum-chat
         text: "Du fragst deine Lehrerin im Klassenchat nach einer Aufgabe. Warum schreibst du nicht „ey, was sollen wir machen??“?"
@@ -118,7 +138,27 @@ blocks:
           - text: "„Schreibt mir mal zurück, ok?“"
             correct: false
             info: "Ohne „Sie“ und viel zu locker."
-          - text: "„Hiermit erdreiste ich mich untertänigst, um Ihre Gunst zu ersuchen.“"
+          - text: "„Ich möchte hiermit höflichst anfragen, ob eventuell die Möglichkeit eines Praktikums bestünde.“"
             correct: false
-            info: "Geschraubt und unverständlich."
+            info: "Höflich gemeint, aber umständlich: „Gibt es bei Ihnen ein Praktikum?“ sagt dasselbe."
         explanation: "Förmlich und doch klar."
+  - type: section
+    id: offen
+    title: Eine Bitte, drei Fassungen
+    blocks:
+      - type: open-task
+        id: drei-fassungen
+        task: |
+          Du kommst morgen später und willst Bescheid geben: einmal einer Freundin, einmal deiner Trainerin oder deinem
+          Trainer, einmal der Schulleitung. Schreib die drei Nachrichten. Begründe für eine mit „weil“, warum sie so klingt.
+        points:
+          - text: Die drei Nachrichten sind verschieden förmlich.
+            source: /register/passend-waehlen/#regel
+          - text: An die Schulleitung stehen eine Anrede und ganze Sätze, ohne Schnörkel.
+            source: /register/passend-waehlen/#regel
+          - text: Deine Begründung nennt Gegenüber, Ort oder Zweck.
+            kind: form
+        solution: |
+          Freundin: „komm morgen später 🙈“. Trainer: „Hallo Herr Kaya, ich komme morgen etwas später.“ Schulleitung:
+          „Sehr geehrte Frau Sommer, morgen komme ich später, weil ich einen Arzttermin habe. Mit freundlichen Grüßen“.
+          Die letzte ist förmlich, weil ich die Schulleiterin wenig kenne und etwas Wichtiges mitteile.

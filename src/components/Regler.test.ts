@@ -157,11 +157,16 @@ it("N채he-Daten: jede Botschaft mit f체nf Stufen, Laut und Schrift kommen bei N�
     );
 });
 
-it("situation: Stufe wird mit Spielraum gepr체ft, jede falsche Stufe hat eine Meldung", () => {
+it("situation: nur die erlaubten Stufen z채hlen, jede andere hat eine Meldung", () => {
   const p: ReglerProps = {
     ...props,
     modus: "situation",
-    situationen: [1, 2, 3, 4, 5].map((stufe) => ({ text: `S${stufe}`, stufe, merkmale: "m" })),
+    situationen: [1, 2, 3, 4, 5].map((stufe) => ({
+      text: `S${stufe}`,
+      stufe,
+      merkmale: "m",
+      ...(stufe === 4 ? { auch: "3" } : {}),
+    })),
     texte: [{ id: "stufe-daneben", text: "{stufe} {pol} {merkmale}" }],
   };
   const ziele = new Set<number>();
@@ -171,7 +176,7 @@ it("situation: Stufe wird mit Spielraum gepr체ft, jede falsche Stufe hat eine Me
     expect(check(task, solution(task))).toBe(true);
     expect(check(task, wrong(task))).toBe(false);
     for (const w of [1, 2, 3, 4, 5]) {
-      const richtig = Math.abs(w - (task.ziel ?? 0)) <= TOLERANZ;
+      const richtig = w === task.ziel || (task.ziel === 4 && w === 3);
       expect(check(task, { werte: [w] })).toBe(richtig);
       if (!richtig) expect(reason(task, { werte: [w] }, p)).toContain("m");
     }

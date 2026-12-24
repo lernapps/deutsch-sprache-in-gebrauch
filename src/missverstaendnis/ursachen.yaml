@@ -57,7 +57,7 @@ blocks:
         id: modell-ursachen
         component: Kommunikationsmodell
         props:
-          gespraeche: { data: gespraeche }
+          gespraeche: { data: gespraeche-ursachen }
           texte: { data: modell-texte }
         examples:
           accepted:
@@ -68,29 +68,30 @@ blocks:
               seed: 1
       - type: matching
         id: frage-zu-ursache
-        text: Welche Nachfrage passt zu welcher Äußerung?
+        text: "Welche Ursache steckt dahinter?"
         pairs:
-          - { left: "„Treffen wir uns am üblichen Ort.“", right: "Wo ist der übliche Ort?" }
-          - { left: "„Na super.“ mit Augenrollen", right: "Meinst du das ernst?" }
-          - { left: "„Ich sitze an der Bank.“", right: "An welcher Bank: im Park oder beim Geld?" }
-          - { left: "„Ich komme später.“", right: "Wie viel später?" }
-        explanation: "Die Frage holt genau das, was fehlt."
-      - type: multiple-choice
+          - { left: "Oma liest „Nimm den Stick mit“ und packt einen Zweig ein.", right: "mehrdeutiges Wort" }
+          - { left: "Neu im Verein hört Ali: „Wir treffen uns bei Kalle.“", right: "fehlendes Vorwissen" }
+          - { left: "„Na super“, sagt Mia und rollt mit den Augen.", right: "Ton, Körpersprache" }
+          - { left: "„Ich komme später.“", right: "Nachricht unvollständig" }
+          - { left: "Tom tippt am Handy, während Lea den Termin nennt.", right: "nicht zugehört" }
+        explanation: "Jede Ursache hat eine eigene Hilfe aus der Tabelle."
+      - type: single-choice
         id: klar-sagen
-        text: "Welche Nachrichten sind so klar, dass kaum ein Missverständnis entsteht?"
+        text: "Im Ort gibt es zwei Kinos. Welche Nachricht lässt am wenigsten Platz für Missverständnisse?"
         options:
-          - text: "„Bring morgen die Computermaus in den Informatikraum mit.“"
-            correct: true
-            info: "Ding, Zeit und Ort sind genannt."
-          - text: "„Wir treffen uns am Samstag um 10 Uhr vor dem Kino.“"
-            correct: true
-            info: "Tag, Uhrzeit und Ort stehen da."
-          - text: "„Bring das Ding mit.“"
+          - text: "„Samstag um 10 Uhr vor dem Kino.“"
             correct: false
-            info: "Was ist „das Ding“?"
-          - text: "„Komm dann mal, wie immer.“"
+            info: "Vor welchem der beiden Kinos?"
+          - text: "„Am Wochenende vor dem Stadtkino, früh.“"
             correct: false
-            info: "Wann und wohin?"
+            info: "Welcher Tag und welche Uhrzeit?"
+          - text: "„Samstag um 10 Uhr vor dem Stadtkino.“"
+            correct: true
+            info: "Tag, Uhrzeit und der genaue Ort stehen da."
+          - text: "„Samstag vor dem Stadtkino, wie immer.“"
+            correct: false
+            info: "„wie immer“ setzt Vorwissen voraus."
         explanation: "Genaue Angaben lassen wenig Platz für zwei Deutungen."
   - type: section
     id: offen

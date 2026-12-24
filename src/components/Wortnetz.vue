@@ -14,6 +14,7 @@ const props = defineProps<{
   verbindungen?: string[];
   /** Modus steckbrief: herkunft oder wandel. @verbatim */
   feld?: string;
+  ohneSpur?: boolean;
   /** Nur diese Netze. @verbatim */
   auswahl?: string[];
   /** Nur diese Wortart beim Bauen. @verbatim */

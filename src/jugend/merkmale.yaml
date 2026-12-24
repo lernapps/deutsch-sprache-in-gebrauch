@@ -59,14 +59,31 @@ blocks:
     blocks:
       - type: matching
         id: merkmal-beispiel
-        text: Welches Merkmal zeigt das Beispiel?
+        text: "Welches Merkmal zeigt das Beispiel?"
         pairs:
-          - { left: "„Voll gut!“", right: "Verstärker" }
-          - { left: "„Lass uns chillen.“", right: "Wort aus dem Englischen" }
-          - { left: "„lol, das war knapp!“", right: "Abkürzung" }
-          - { left: "„Krasses Tor!“", right: "neue Bedeutung eines Wortes" }
-        explanation: "Ein Wort kann mehr als ein Merkmal haben. Hier zählt das deutlichste."
+          - { left: "„Echt lustig!“", right: "Verstärker" }
+          - { left: "„Bist du safe dabei?“", right: "Wort aus dem Englischen" }
+          - { left: "„kp, frag Ali.“ (kein Plan)", right: "Abkürzung" }
+          - { left: "„Fettes Geschenk!“", right: "neue Bedeutung eines Wortes" }
+        explanation: "Hier zählt das Merkmal, das am stärksten auffällt."
         hint: "Such das Wort, das auffällt, und frag: Was ist daran besonders?"
+      - type: multiple-choice
+        id: zwei-merkmale
+        text: "Welche zwei Merkmale stecken in „übelst nice“?"
+        options:
+          - text: "Verstärker"
+            correct: true
+            info: "„übelst“ heißt hier „sehr“."
+          - text: "Wort aus dem Englischen"
+            correct: true
+            info: "„nice“ ist Englisch."
+          - text: "Abkürzung"
+            correct: false
+            info: "Kein Wort ist gekürzt."
+          - text: "Anrede"
+            correct: false
+            info: "Niemand wird angesprochen."
+        explanation: "Ein Satz kann mehrere Merkmale haben."
       - type: vue-component
         id: regler-jugend
         component: Regler
@@ -79,7 +96,7 @@ blocks:
           anzahl: 3
         examples:
           accepted:
-            - answer: { werte: [5, 1, 3] }
+            - answer: { werte: [2, 5, 1] }
               seed: 1
           rejected:
             - answer: { werte: [1, 1, 1] }
@@ -118,3 +135,37 @@ blocks:
             correct: false
             info: "Die Lautstärke ändert die Wortwahl nicht."
         explanation: "Ob Jugendsprache passt, hängt von Gegenüber und Anlass ab."
+      - type: single-choice
+        id: abgrenzen
+        text: "Die Mutter sagt beim Essen „Das war ja mega cringe, oder?“, und die Kinder verdrehen die Augen. Welche Aufgabe der Jugendsprache erklärt das am besten?"
+        options:
+          - text: "Sie grenzt ab: Das Wort gehört zur Gruppe der Jungen."
+            correct: true
+            info: "Benutzen es Erwachsene, ist die Grenze verwischt."
+          - text: "Sie ist falsches Deutsch, das Erwachsene nicht kennen dürfen."
+            correct: false
+            info: "Jugendsprache ist kein falsches Deutsch."
+          - text: "Sie macht Spaß, deshalb darf sie jeder überall benutzen."
+            correct: false
+            info: "Spaß ist ein Zweck, aber nicht die Erklärung hier."
+          - text: "Sie ist förmlich und passt nicht an den Esstisch."
+            correct: false
+            info: "Jugendsprache ist gerade nicht förmlich."
+        explanation: "Zugehörigkeit und Abgrenzung gehören zusammen."
+      - type: single-choice
+        id: aendert-sich
+        text: "Dein Opa sagt: „Zu meiner Zeit war alles knorke.“ Kaum jemand in deinem Alter sagt das. Was zeigt das?"
+        options:
+          - text: "Jugendwörter ändern sich: Was einmal neu war, klingt später alt."
+            correct: true
+            info: "Jede Generation hat eigene Wörter."
+          - text: "Früher gab es noch keine Jugendsprache."
+            correct: false
+            info: "Der Opa hatte eben eigene Wörter."
+          - text: "Das Wort war falsch und ist deshalb verschwunden."
+            correct: false
+            info: "Verschwinden heißt nicht, dass es falsch war."
+          - text: "Der Opa spricht eine andere Sprache als du."
+            correct: false
+            info: "Es ist Deutsch, nur mit anderen Wörtern."
+        explanation: "Jugendsprache ändert sich schnell."

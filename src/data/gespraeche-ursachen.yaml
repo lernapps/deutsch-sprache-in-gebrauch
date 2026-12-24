@@ -1,0 +1,91 @@
+# Gespräche für die Seite Ursachen (andere als auf der Seite Modell). Erfundene Namen.
+- id: birne
+  sender: Die Mutter
+  empfaenger: Jan
+  satz: Nimm bitte die Birne mit in den Flur.
+  meint: die Glühbirne
+  versteht: das Obst
+  stellen: nachricht sender
+  ursachen: mehrdeutig
+  frage: "Welche Birne: die zum Essen oder die für die Lampe?"
+- id: schloss
+  sender: Die Tante
+  empfaenger: Nele
+  satz: Schau bitte nach dem Schloss.
+  meint: das Türschloss
+  versteht: das alte Schloss im Park
+  stellen: nachricht sender
+  ursachen: mehrdeutig
+  frage: Welches Schloss meinst du?
+- id: kanon
+  sender: Der Chorleiter
+  empfaenger: das neue Mitglied
+  satz: Wir beginnen mit dem Kanon.
+  meint: ein Lied, das nacheinander einsetzt
+  versteht: dass alle gleichzeitig singen
+  stellen: empfaenger sender
+  ursachen: vorwissen
+  frage: Was ist ein Kanon?
+- id: regel
+  sender: Tarik
+  empfaenger: Mara, die neu mitspielt,
+  satz: Jetzt gilt wieder die Hofregel.
+  meint: eine Sonderregel der Gruppe
+  versteht: die Schulordnung
+  stellen: empfaenger sender
+  ursachen: vorwissen
+  frage: Wie geht die Hofregel?
+- id: anfrage
+  sender: Ben
+  empfaenger: die Chefin eines Ladens
+  satz: Yo, habt ihr was frei?
+  meint: dass er ernsthaft ein Praktikum sucht
+  versteht: dass es ein Scherz ist
+  stellen: nachricht sender
+  ursachen: ton
+  frage: Suchst du wirklich ein Praktikum?
+- id: held
+  sender: Die Schwester
+  empfaenger: der Bruder
+  satz: Du Held!
+  meint: einen liebevollen Scherz
+  versteht: Spott
+  stellen: nachricht sender
+  ursachen: ton
+  frage: War das ein Scherz oder ärgerst du dich?
+- id: abholen
+  sender: Kim
+  empfaenger: der Vater
+  satz: Hol mich bitte ab.
+  meint: um 18 Uhr an der Sporthalle
+  versteht: sofort an der Schule
+  stellen: sender nachricht
+  ursachen: unvollstaendig
+  frage: Wann und wo soll ich dich abholen?
+- id: fuenf
+  sender: Opa
+  empfaenger: Lea, die Musik hört,
+  satz: Um fünf, okay?
+  meint: dass sie um fünf den Hund ausführt
+  versteht: dass er um fünf kocht
+  stellen: sender nachricht empfaenger
+  ursachen: unvollstaendig zuhoeren
+  frage: Was soll um fünf passieren?
+- id: turnschuhe
+  sender: Die Lehrerin
+  empfaenger: Ole
+  satz: Kein Schwimmen nächste Woche, bringt Turnschuhe.
+  meint: Sport in der Halle
+  versteht: Schwimmunterricht wie immer
+  stellen: empfaenger
+  ursachen: zuhoeren
+  frage: Was brauchen wir nächste Woche?
+- id: sonntag
+  sender: Der Vater
+  empfaenger: Ida
+  satz: Wir fahren Sonntag, nicht Samstag.
+  meint: Abfahrt am Sonntag
+  versteht: Abfahrt am Samstag
+  stellen: empfaenger
+  ursachen: zuhoeren
+  frage: An welchem Tag fahren wir?

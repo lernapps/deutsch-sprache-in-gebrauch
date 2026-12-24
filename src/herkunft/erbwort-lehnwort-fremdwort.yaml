@@ -78,6 +78,23 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: vue-component
+        id: steckbrief-herkunft
+        component: Wortnetz
+        props:
+          modus: steckbrief
+          feld: herkunft
+          netze:
+            data: steckbriefe
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: ["lehnwort", "latein"]
+              seed: 1
+          rejected:
+            - answer: ["fremdwort", "englisch"]
+              seed: 1
       - type: multiple-choice
         id: lehnwoerter-finden
         text: "Welche dieser Wörter sind Lehnwörter? Aus dem Wörterbuch: „Tisch“ kommt von lateinisch „discus“, „Information“ von lateinisch „informare“, „Straße“ von lateinisch „strata“. „Stern“ ist germanisch."
@@ -96,36 +113,19 @@ blocks:
             info: "Kam aus dem Lateinischen („strata“) und hat sich angepasst."
         explanation: "Lehnwörter kommen aus einer anderen Sprache und haben sich angepasst."
         hint: "Zwei Fragen: Wurde das Wort geholt? Merkt man ihm noch etwas Fremdes an?"
-      - type: vue-component
-        id: steckbrief-herkunft
-        component: Wortnetz
-        props:
-          modus: steckbrief
-          feld: herkunft
-          netze:
-            data: steckbriefe
-          texte:
-            data: meldungen
-        examples:
-          accepted:
-            - answer: ["lehnwort", "latein"]
-              seed: 1
-          rejected:
-            - answer: ["fremdwort", "englisch"]
-              seed: 1
       - type: single-choice
         id: lea-hat-recht
-        text: "Lea sagt: „Nase (lateinisch „nasus“) und Pforte (lateinisch „porta“) sind beide Lehnwörter, sie sehen ja lateinisch aus.“ Die Spur: „Pforte“ hat man aus „porta“ geholt. „Nase“ und „nasus“ stammen von gemeinsamen Vorfahren. Hat Lea recht?"
+        text: "Lea sagt: „Nase und Pforte sind beide Lehnwörter, sie sehen ja lateinisch aus.“ Im Wörterbuch steht: „Pforte, aus lateinisch porta“ und „Nase, verwandt mit lateinisch nasus“. Hat Lea recht?"
         options:
           - text: "Ja. Ähnliche Wörter bedeuten, dass das Deutsche sie geholt hat."
             correct: false
             info: "Ähnlich kann auch heißen: gemeinsame Vorfahren."
           - text: "Nein. Nur „Nase“ ist geliehen, „Pforte“ ist ein Erbwort."
             correct: false
-            info: "Lies die Spur: Welches Wort hat man aus „porta“ geholt?"
+            info: "Vergleich „aus“ und „verwandt mit“."
           - text: "Nein. Nur „Pforte“ ist geliehen, „Nase“ ist ein Erbwort."
             correct: true
-            info: "Verwandte Wörter sehen ähnlich aus, ohne dass eines vom anderen geholt wurde."
+            info: "„aus“ heißt geholt, „verwandt mit“ heißt nur: gemeinsame Vorfahren."
           - text: "Ja. Beide sehen lateinisch aus, also sind beide Fremdwörter."
             correct: false
             info: "Ein Fremdwort erkennt man an Aussprache oder Schreibung, nicht an der Ähnlichkeit."
@@ -143,24 +143,42 @@ blocks:
           - text: Weil es im Duden steht.
             correct: false
             info: "Im Duden stehen Erbwörter, Lehnwörter und Fremdwörter."
-          - text: Weil jedes Wort, das man mit K schreibt, ein Lehnwort ist.
+          - text: Weil es kurz ist, nur eine Silbe hat und deshalb nicht mehr fremd sein kann.
             correct: false
-            info: "„Kind“ schreibt man mit K, und es wurde nicht geliehen."
+            info: "Auch „Team“ ist kurz und trotzdem fremd."
         explanation: "Ein Lehnwort hat sich in Aussprache, Schreibung und Veränderung angepasst."
+      - type: vue-component
+        id: steckbrief-ohne-spur
+        component: Wortnetz
+        props:
+          modus: steckbrief
+          feld: herkunft
+          ohneSpur: true
+          netze:
+            data: steckbriefe
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: ["fremdwort"]
+              seed: 1
+          rejected:
+            - answer: ["lehnwort"]
+              seed: 1
       - type: multiple-choice
         id: fremdwoerter-im-satz
-        text: "Lies den Satz: „Das Team sucht im Keller eine Information über die alte Pforte.“ Welche Nomen sind Fremdwörter?"
+        text: "Lies den Satz: „Im Restaurant steht am Fenster ein Computer neben der alten Mauer.“ Welche Nomen sind Fremdwörter?"
         options:
-          - text: Team
+          - text: "Restaurant"
             correct: true
-            info: "„ea“ klingt wie „ie“: Das Englische ist noch zu hören."
-          - text: Keller
+            info: "Die französische Aussprache am Ende ist geblieben."
+          - text: "Fenster"
             correct: false
-            info: "„Keller“ kam aus dem Lateinischen, hat sich aber angepasst."
-          - text: Information
+            info: "Kam aus dem Lateinischen, hat sich aber angepasst."
+          - text: "Computer"
             correct: true
-            info: "Die Endung „-tion“ und die Betonung am Ende bleiben fremd."
-          - text: Pforte
+            info: "Man spricht es englisch: „kom-pju-ter“."
+          - text: "Mauer"
             correct: false
-            info: "„Pforte“ wurde früh geholt und klingt heute ganz deutsch."
+            info: "Früh geholt, klingt heute ganz deutsch."
         explanation: "Fremdwörter zeigen ihre Herkunft noch."

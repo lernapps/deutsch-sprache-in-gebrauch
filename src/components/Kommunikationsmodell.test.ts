@@ -3,6 +3,7 @@
 import { expect, test } from "vite-plus/test";
 import { parse } from "yaml";
 import gespraecheRoh from "../data/gespraeche.yaml?raw";
+import ursachenRoh from "../data/gespraeche-ursachen.yaml?raw";
 import texteRoh from "../data/modell-texte.yaml?raw";
 import {
   check,
@@ -47,6 +48,17 @@ test("Lösung richtig, jede Wahl außerhalb der erlaubten falsch mit Meldung, al
     for (const s of STELLEN) for (const u of URSACHEN) if (!check(task, [s, u])) fertig(reason(task, [s, u], props));
   }
   expect(ursachen.size).toBe(URSACHEN.length);
+});
+
+test("Gespräche der Ursachen-Seite: gültig, je Ursache zwei, Lösung besteht", () => {
+  const p: Props = { ...props, gespraeche: parse(ursachenRoh) };
+  for (const u of URSACHEN)
+    expect(p.gespraeche.filter((g) => g.ursachen.startsWith(u)).length).toBeGreaterThanOrEqual(2);
+  for (let seed = 1; seed <= 300; seed++) {
+    const task = generate(seed, p);
+    expect(check(task, solution(task))).toBe(true);
+    expect(check(task, wrong(task))).toBe(false);
+  }
 });
 
 test("nurStelle: nur die Stelle zählt", () => {

@@ -2,43 +2,43 @@
 - botschaft: verspaetung
   stufe: 1
   schalter: Schrift
-  text: "Chat: bin gleich da, der dino hat meinen bus gegessen 🙈"
+  text: "Auf dem Display: komm später, der dino hat meinen bus gegessen 🙈"
   zuLinks: Emoji, kleine Buchstaben, kein „ich“ und ein Scherz
   zuRechts: "-"
 - botschaft: verspaetung
   stufe: 2
   schalter: Laut
-  text: "Telefon: Hey, ich komm später, mein Bus ist weg."
+  text: "Aus dem Hörer: Hey, ich komm später, mein Bus ist weg."
   zuLinks: „Hey“ und „komm“ ohne „e“
   zuRechts: ein ganzer Satz
 - botschaft: verspaetung
   stufe: 3
   schalter: Laut
-  text: "Gesprochen: Ich komme ein bisschen später, mein Bus ist ausgefallen."
+  text: "Am Küchentisch: Ich komme ein bisschen später, mein Bus ist ausgefallen."
   zuLinks: „ein bisschen“
   zuRechts: ein ganzer Satz
 - botschaft: verspaetung
   stufe: 4
   schalter: Schrift
-  text: "Nachricht: Ich komme leider später, weil mein Bus ausgefallen ist."
+  text: "Auf dem Handy des Trainers: Ich komme leider später, weil mein Bus ausgefallen ist."
   zuLinks: "-"
   zuRechts: „leider“, ein Nebensatz mit „weil“
 - botschaft: verspaetung
   stufe: 5
   schalter: Schrift
-  text: "Brief: Leider verspätete ich mich, da mein Bus ausgefallen war."
+  text: "Im Briefkasten: Leider werde ich mich verspäten, da mein Bus ausfällt."
   zuLinks: "-"
-  zuRechts: „Leider verspätete ich mich“, „da“ und eine förmliche Form
+  zuRechts: „Leider werde ich mich verspäten“ und „da“
 - botschaft: absage
   stufe: 1
   schalter: Laut
-  text: "Schulhof: Nee, heute nich, hab Stress!"
+  text: "Über den Schulhof gerufen: Nee, heute nich, hab Stress!"
   zuLinks: „Nee“, „nich“ und ein abgekürzter Satz
   zuRechts: "-"
 - botschaft: absage
   stufe: 2
   schalter: Schrift
-  text: "Chat: sorry, kann heute nicht, hab noch mathe 😩"
+  text: "Auf dem Display: sorry, kann heute nicht, hab noch mathe 😩"
   zuLinks: Emoji, kein „ich“, alles klein
   zuRechts: ein Grund
 - botschaft: absage
@@ -50,72 +50,72 @@
 - botschaft: absage
   stufe: 4
   schalter: Laut
-  text: "Wortmeldung: Ich muss mich für heute entschuldigen, weil ich einen anderen Termin habe."
+  text: "Jemand meldet sich in der Versammlung: Ich muss mich für heute entschuldigen, weil ich einen anderen Termin habe."
   zuLinks: "-"
   zuRechts: „mich entschuldigen“ und ein Nebensatz
 - botschaft: absage
   stufe: 5
   schalter: Schrift
-  text: "Brief: Hiermit teile ich Ihnen mit, dass ich an der Sitzung nicht teilnehmen kann."
+  text: "Im Briefkasten: Hiermit teile ich Ihnen mit, dass ich an der Sitzung nicht teilnehmen kann."
   zuLinks: "-"
   zuRechts: „Hiermit“, „Ihnen“ und eine feste Formel
 - botschaft: fenster
   stufe: 1
   schalter: Laut
-  text: "Gesprochen: Boah, mach ma zu, zieht!"
+  text: "Am Küchentisch: Boah, mach ma zu, zieht!"
   zuLinks: „Boah“, „ma“ und fehlendes „es“
   zuRechts: "-"
 - botschaft: fenster
   stufe: 2
   schalter: Laut
-  text: "Gesprochen: Kannst du kurz zumachen? Mir ist kalt."
-  zuLinks: „kurz“ und „du“
+  text: "Am Küchentisch: Kannst du kurz zumachen? Mir ist kalt."
+  zuLinks: „kurz“ und „zumachen“
   zuRechts: eine Frage
 - botschaft: fenster
   stufe: 3
   schalter: Laut
-  text: "Gesprochen: Kannst du bitte das Fenster schließen? Es zieht."
+  text: "Im Zugabteil: Kannst du bitte das Fenster schließen? Es zieht."
   zuLinks: "-"
   zuRechts: „bitte“ und zwei ganze Sätze
 - botschaft: fenster
   stufe: 4
   schalter: Laut
-  text: "Gesprochen: Entschuldigen Sie, dürfte ich das Fenster schließen?"
+  text: "Vor der Bürotür: Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht."
   zuLinks: "-"
   zuRechts: „Entschuldigen Sie“ und „dürfte ich“
 - botschaft: fenster
   stufe: 5
   schalter: Laut
-  text: "Ansage: Wir bitten alle Fahrgäste, die Fenster während der Fahrt geschlossen zu halten."
+  text: "Aus dem Lautsprecher: Wir bitten Sie, das Fenster zu schließen, da es zu Zugluft kommt."
   zuLinks: "-"
-  zuRechts: „Wir bitten“, „Fahrgäste“ und ein langer Satz
+  zuRechts: „Wir bitten Sie“, „da“ und „Zugluft“
 - botschaft: termin
   stufe: 1
   schalter: Schrift
-  text: "Chat: wann geht ihr? 🤔"
+  text: "Auf dem Display: wann gehts los? 🤔"
   zuLinks: Emoji und eine ganz kurze Frage
   zuRechts: "-"
 - botschaft: termin
   stufe: 2
   schalter: Laut
-  text: "Gesprochen: Sag mal, wann geht's los?"
-  zuLinks: „Sag mal“ und „geht's“
+  text: "Am Küchentisch: Sag mal, wann geht's los?"
+  zuLinks: „Sag mal“ und „geht’s“
   zuRechts: eine Frage
 - botschaft: termin
   stufe: 3
   schalter: Laut
-  text: "Gesprochen: Weißt du, wann das Treffen anfängt?"
+  text: "Im Treppenhaus: Weißt du, wann das Treffen anfängt?"
   zuLinks: "-"
   zuRechts: ein ganzer Satz
 - botschaft: termin
   stufe: 4
   schalter: Schrift
-  text: "E-Mail: Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?"
+  text: "Im Postfach: Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?"
   zuLinks: "-"
   zuRechts: Anrede, „könnten Sie“ und „stattfindet“
 - botschaft: termin
   stufe: 5
-  schalter: Laut
-  text: "Ansage: Hiermit wird bekannt gegeben, dass die Sitzung auf achtzehn Uhr festgesetzt ist."
+  schalter: Schrift
+  text: "Auf dem Amtspapier: Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet."
   zuLinks: "-"
-  zuRechts: „Hiermit wird bekannt gegeben“ und „festgesetzt“, niemand wird angeredet
+  zuRechts: „Ich bitte um Mitteilung“ und „zu welchem Zeitpunkt“, kein Du

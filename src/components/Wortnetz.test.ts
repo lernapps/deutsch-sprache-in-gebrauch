@@ -89,3 +89,17 @@ test("steckbrief wandel: Lösung richtig, jede andere Wahl falsch mit Meldung, a
   expect(Object.keys(arten)).toHaveLength(5);
   for (const g of Object.values(arten)) expect(g).toBeGreaterThan(80);
 });
+
+test("steckbrief ohne Spur: nur Lehn- oder Fremdwort, beide kommen vor", () => {
+  const p: Props = { ...herkunft, ohneSpur: true };
+  const gruppen = new Set<string>();
+  for (let seed = 1; seed <= 200; seed++) {
+    const task = generate(seed, p);
+    expect(task.spur).toBeUndefined();
+    expect(check(task, solution(task))).toBe(true);
+    expect(check(task, wrong(task))).toBe(false);
+    fertig(reason(task, wrong(task), p));
+    gruppen.add(solution(task)[0] as string);
+  }
+  expect([...gruppen].toSorted((a, b) => a.localeCompare(b))).toEqual(["fremdwort", "lehnwort"]);
+});

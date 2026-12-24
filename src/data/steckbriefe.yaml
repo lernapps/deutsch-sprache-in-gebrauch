@@ -316,3 +316,16 @@
       sprache: keine
       spur: „Fuß“ ist germanisch. Englisch „foot“ und lateinisch „pes“ gehen auf dieselbe uralte Wurzel zurück.
       merkmal: „Fuß“ ist einsilbig, Mehrzahl „die Füße“.
+- id: buero
+  kern:
+    wort: Büro
+    art: nomen
+    artikel: das
+  nachbarn: []
+  steckbrief:
+    satz: Sie arbeitet im Büro.
+    herkunft:
+      art: fremdwort
+      sprache: franzoesisch
+      spur: Kommt von französisch „bureau“ (Schreibstube).
+      merkmal: „Büro“ wird am Ende betont, Mehrzahl „die Büros“.

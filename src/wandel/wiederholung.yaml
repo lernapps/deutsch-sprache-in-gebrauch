@@ -19,9 +19,9 @@ blocks:
       - text: ein großes Gebäude für Könige
         correct: false
         info: Ein Gebäude klemmt nicht.
-      - text: ein Ritter
+      - text: der Riegel, mit dem man ein Buch zuklappt
         correct: false
-        info: „Schloss“ heißt nicht „Ritter“.
-      - text: "eine Farbe"
+        info: Das heißt nicht „Schloss“.
+      - text: "das Ende eines Briefes"
         correct: false
-        info: "Eine Farbe kann nicht klemmen."
+        info: "Das heißt „Schluss“, nicht „Schloss“."

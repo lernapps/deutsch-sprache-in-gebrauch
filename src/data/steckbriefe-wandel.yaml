@@ -6,13 +6,15 @@
     artikel: die
   nachbarn: []
   steckbrief:
-    satz: "Die Hochzeit ist im Mai."
+    satz: Die Hochzeit ist im Mai.
     wandel:
-      frueher: "jedes große Fest"
-      falsch: ["die schönste Jahreszeit", "ein Geschenk für das Haus"]
-      heute: "das Fest der Eheschließung"
+      frueher: jedes große Fest
+      falsch:
+        - die schönste Jahreszeit
+        - ein Geschenk für das Brautpaar
+      heute: das Fest der Eheschließung
       art: verengung
-      spur: "Das Wort ist aus „hoch“ und „Zeit“ gebaut."
+      spur: Das Wort ist aus „hoch“ und „Zeit“ gebaut.
 - id: getreide
   kern:
     wort: Getreide
@@ -20,26 +22,30 @@
     artikel: das
   nachbarn: []
   steckbrief:
-    satz: "Das Getreide ist reif."
+    satz: Das Getreide ist reif.
     wandel:
-      frueher: "alles, was man trägt oder erntet"
-      falsch: ["ein Gebäude zum Wohnen", "ein Werkzeug zum Mahlen"]
-      heute: "Körnerfrüchte wie Weizen und Roggen"
+      frueher: alles, was man trägt oder erntet
+      falsch:
+        - nur das gemahlene Mehl
+        - ein Korb zum Tragen
+      heute: Körnerfrüchte wie Weizen und Roggen
       art: verengung
-      spur: "Das Wort hängt mit „tragen“ zusammen."
+      spur: Das Wort hängt mit „tragen“ zusammen.
 - id: fahren
   kern:
     wort: fahren
     art: verb
   nachbarn: []
   steckbrief:
-    satz: "Wir fahren mit dem Bus."
+    satz: Wir fahren mit dem Bus.
     wandel:
-      frueher: "sich irgendwie fortbewegen, auch zu Fuß"
-      falsch: ["einen Wagen bauen", "nur auf dem Wasser schwimmen"]
-      heute: "sich mit einem Fahrzeug bewegen"
+      frueher: sich irgendwie fortbewegen, auch zu Fuß
+      falsch:
+        - einen Wagen bauen
+        - nur mit Pferden reisen
+      heute: sich mit einem Fahrzeug bewegen
       art: verengung
-      spur: "Noch heute heißen Leute, die umherziehen, „fahrendes Volk“."
+      spur: Noch heute heißen Leute, die umherziehen, „fahrendes Volk“.
 - id: sache
   kern:
     wort: Sache
@@ -47,11 +53,13 @@
     artikel: die
   nachbarn: []
   steckbrief:
-    satz: "Pack deine Sachen ein."
+    satz: Pack deine Sachen ein.
     wandel:
-      frueher: "Streit vor Gericht"
-      falsch: ["ein Sack zum Tragen", "ein Beruf"]
-      heute: "Gegenstand oder Angelegenheit"
+      frueher: Streit vor Gericht
+      falsch:
+        - ein Sack zum Tragen
+        - ein Handel auf dem Markt
+      heute: Gegenstand oder Angelegenheit
       art: erweiterung
       spur: "Vor Gericht sagt man noch: „in Sachen Müller gegen Maier“."
 - id: ding
@@ -61,13 +69,15 @@
     artikel: das
   nachbarn: []
   steckbrief:
-    satz: "Was ist das für ein Ding?"
+    satz: Was ist das für ein Ding?
     wandel:
-      frueher: "eine Versammlung, die auch Gericht hielt"
-      falsch: ["ein kleines Tier", "ein Stück Land"]
-      heute: "beliebiger Gegenstand"
+      frueher: eine Versammlung, die auch Gericht hielt
+      falsch:
+        - ein Werkzeug der Richter
+        - ein Stück Land
+      heute: beliebiger Gegenstand
       art: erweiterung
-      spur: "Das Wort „dingfest“ (jemanden festnehmen) erinnert noch daran."
+      spur: Das Wort „dingfest“ (jemanden festnehmen) erinnert noch daran.
 - id: gefaehrte
   kern:
     wort: Gefährte
@@ -75,27 +85,32 @@
     artikel: der
   nachbarn: []
   steckbrief:
-    satz: "Er war mein Gefährte."
+    satz: Er war mein Gefährte.
     wandel:
-      frueher: "jemand, der auf einer Reise mitfährt"
-      falsch: ["ein Fahrzeug", "ein Feind im Kampf"]
-      heute: "Begleiter und Freund"
+      frueher: jemand, der auf einer Reise mitfährt
+      falsch:
+        - ein Wagen für die Reise
+        - ein Gegner auf dem Weg
+      heute: Begleiter und Freund
       art: erweiterung
-      auch: ["uebertragung"]
-      spur: "Im Wort steckt „Fahrt“."
+      auch:
+        - uebertragung
+      spur: Im Wort steckt „Fahrt“.
 - id: toll
   kern:
     wort: toll
     art: adjektiv
   nachbarn: []
   steckbrief:
-    satz: "Das war ein tolles Spiel."
+    satz: Das war ein tolles Spiel.
     wandel:
-      frueher: "verrückt, nicht bei Sinnen"
-      falsch: ["hoch und steil", "müde und langsam"]
-      heute: "großartig"
+      frueher: verrückt, nicht bei Sinnen
+      falsch:
+        - besonders klug
+        - fröhlich und freundlich
+      heute: großartig
       art: verbesserung
-      spur: "Die Krankheit „Tollwut“ trägt das alte Wort."
+      spur: Die Krankheit „Tollwut“ trägt das alte Wort.
 - id: marschall
   kern:
     wort: Marschall
@@ -103,13 +118,15 @@
     artikel: der
   nachbarn: []
   steckbrief:
-    satz: "Der Marschall führte das Heer."
+    satz: Der Marschall führte das Heer.
     wandel:
-      frueher: "Knecht, der auf die Pferde aufpasst"
-      falsch: ["Koch am Königshof", "Bote zwischen Dörfern"]
-      heute: "höchster Offiziersrang"
+      frueher: Knecht, der auf die Pferde aufpasst
+      falsch:
+        - Koch am Königshof
+        - Bote zwischen Dörfern
+      heute: höchster Offiziersrang
       art: verbesserung
-      spur: "Der erste Teil des Wortes hängt mit „Mähre“ (Pferd) zusammen."
+      spur: Der erste Teil des Wortes hängt mit „Mähre“ (Pferd) zusammen.
 - id: arbeit
   kern:
     wort: Arbeit
@@ -117,13 +134,16 @@
     artikel: die
   nachbarn: []
   steckbrief:
-    satz: "Meine Arbeit macht mir Spaß."
+    satz: Meine Arbeit macht mir Spaß.
     wandel:
-      frueher: "Mühsal und Plage"
-      falsch: ["ein Lohn in Münzen", "ein Spiel für Kinder"]
-      heute: "Tätigkeit, oft ein Beruf"
+      frueher: Mühsal und Plage
+      falsch:
+        - ein Lohn in Münzen
+        - ein Werkstück aus Holz
+      heute: Tätigkeit, oft ein Beruf
       art: verbesserung
-      auch: ["erweiterung"]
+      auch:
+        - erweiterung
       spur: "Wer sehr schuftet, stöhnt noch heute: „Das war eine Arbeit!“"
 - id: billig
   kern:
@@ -131,10 +151,12 @@
     art: adjektiv
   nachbarn: []
   steckbrief:
-    satz: "Die Tasche ist billig und geht schnell kaputt."
+    satz: Die Tasche ist billig und geht schnell kaputt.
     wandel:
-      frueher: "angemessen und gerecht"
-      falsch: ["sehr teuer", "leicht zu tragen"]
+      frueher: angemessen und gerecht
+      falsch:
+        - günstig im Preis
+        - kostenlos
       heute: "preiswert, oft auch: von geringem Wert"
       art: verschlechterung
       spur: "Man sagt noch: „Das ist recht und billig.“"
@@ -144,11 +166,13 @@
     art: adjektiv
   nachbarn: []
   steckbrief:
-    satz: "Das Wetter ist schlecht."
+    satz: Das Wetter ist schlecht.
     wandel:
-      frueher: "schlicht und einfach"
-      falsch: ["besonders selten", "sehr kalt"]
-      heute: "nicht gut"
+      frueher: schlicht und einfach
+      falsch:
+        - besonders fein
+        - krank und schwach
+      heute: nicht gut
       art: verschlechterung
       spur: "„Schlecht und recht“ heißt: einfach, so gut es geht."
 - id: gemein
@@ -157,13 +181,15 @@
     art: adjektiv
   nachbarn: []
   steckbrief:
-    satz: "Das war gemein von dir."
+    satz: Das war gemein von dir.
     wandel:
-      frueher: "allen gemeinsam"
-      falsch: ["besonders klug", "sehr klein"]
-      heute: "niederträchtig"
+      frueher: allen gemeinsam
+      falsch:
+        - nur einem gehörend
+        - von vornehmem Stand
+      heute: niederträchtig
       art: verschlechterung
-      spur: "Das Wort „Gemeinde“ gehört dazu."
+      spur: Das Wort „Gemeinde“ gehört dazu.
 - id: maus
   kern:
     wort: Maus
@@ -171,13 +197,15 @@
     artikel: die
   nachbarn: []
   steckbrief:
-    satz: "Klick mit der Maus."
+    satz: Klick mit der Maus.
     wandel:
-      frueher: "ein kleines Nagetier"
-      falsch: ["ein Schalter für Licht", "ein Muster auf Stoff"]
+      frueher: ein kleines Nagetier
+      falsch:
+        - ein Schalter für Licht
+        - eine Taste am Gerät
       heute: "auch: ein Gerät zum Steuern am Computer"
       art: uebertragung
-      spur: "Sieh dir Form und Kabel des Geräts an."
+      spur: Sieh dir Form und Kabel des Geräts an.
 - id: birne
   kern:
     wort: Birne
@@ -185,13 +213,15 @@
     artikel: die
   nachbarn: []
   steckbrief:
-    satz: "Die Birne in der Lampe ist kaputt."
+    satz: Die Birne in der Lampe ist kaputt.
     wandel:
-      frueher: "eine Frucht vom Baum"
-      falsch: ["ein Gefäß für Öl", "ein Teil der Tür"]
+      frueher: eine Frucht vom Baum
+      falsch:
+        - eine Lampe mit Öl
+        - ein Gefäß aus Glas
       heute: "auch: eine Glühlampe"
       art: uebertragung
-      spur: "Denk an die Form der Lampe."
+      spur: Denk an die Form der Lampe.
 - id: fluegel
   kern:
     wort: Flügel
@@ -199,10 +229,12 @@
     artikel: der
   nachbarn: []
   steckbrief:
-    satz: "Sie spielt auf dem Flügel."
+    satz: Sie spielt auf dem Flügel.
     wandel:
-      frueher: "ein Körperteil zum Fliegen"
-      falsch: ["ein Tisch zum Schreiben", "ein Vorhang"]
+      frueher: ein Körperteil zum Fliegen
+      falsch:
+        - ein großer Tisch aus Holz
+        - ein Raum für Musik
       heute: "auch: ein großes Klavier"
       art: uebertragung
-      spur: "Sieh dir das Instrument von oben an."
+      spur: Sieh dir das Instrument von oben an.

@@ -38,19 +38,21 @@ blocks:
         term: Netiquette
         explanation: "Regeln für höfliches Verhalten beim Schreiben im Netz."
       - type: table
-        caption: Vier Regeln
+        caption: Sechs Regeln
         header: ["Regel", "Warum"]
         rows:
           - ["Grüße und bitte höflich", "Dein Gegenüber ist ein Mensch."]
           - ["Schreib nicht alles groß", "Das wirkt wie Schreien."]
           - ["Kritisiere die Sache", "Beleidigen verletzt."]
           - ["Lies vor dem Senden", "Gesendetes lässt sich oft nicht zurückholen."]
+          - ["Lies erst, dann antworte", "Vielleicht steht die Antwort schon da."]
+          - ["Stell niemanden bloß", "Weitergeleitetes verbreitet sich."]
       - type: note
         title: "Merke: Höflich auch im Netz"
         blocks:
           - type: text
             text: |
-              Was du einer Person nicht ins Gesicht sagen würdest, schreib ihr auch nicht.
+              Was du einer Person nicht ins Gesicht sagen würdest, schreib ihr auch nicht. Ein Beitrag hat Gruß, Anliegen, Problem und Dank.
   - type: section
     id: uebung
     title: Übung
@@ -82,13 +84,47 @@ blocks:
             info: "Alles groß und drängend."
         explanation: "Freundlich und klar geht auch mit Kritik."
       - type: single-choice
+        id: schon-beantwortet
+        text: "Im Forum hat jemand gefragt, wann der Test ist. Zwei Antworten darunter steht schon: „Freitag“. Du willst auch helfen. Was passt?"
+        options:
+          - text: "Du liest erst alle Antworten und schreibst nichts Doppeltes."
+            correct: true
+            info: "Die Antwort steht schon da."
+          - text: "Du schreibst sofort „Freitag“, damit du schnell bist."
+            correct: false
+            info: "Das steht schon da, es macht den Verlauf nur länger."
+          - text: "Du schreibst „Lies doch selbst!“"
+            correct: false
+            info: "Das ist schroff und hilft nicht."
+          - text: "Du schreibst alles groß, damit man es findet."
+            correct: false
+            info: "Das wirkt wie Schreien."
+        explanation: "Lies erst, dann antworte."
+      - type: single-choice
+        id: foto-weiter
+        text: "Jemand schickt dir ein peinliches Foto von einem Mitschüler mit „Schick das weiter!“. Was passt zur Netiquette?"
+        options:
+          - text: "Du leitest es nicht weiter und sagst, dass das den Mitschüler bloßstellt."
+            correct: true
+            info: "Stell niemanden bloß."
+          - text: "Du leitest es nur an drei enge Freunde weiter."
+            correct: false
+            info: "Auch von dort verbreitet es sich."
+          - text: "Du leitest es weiter und schreibst dazu „nicht lachen“."
+            correct: false
+            info: "Das Foto ist trotzdem unterwegs."
+          - text: "Du leitest es weiter, weil du es nicht selbst gemacht hast."
+            correct: false
+            info: "Weiterleiten verbreitet es genauso."
+        explanation: "Was andere bloßstellt, gibt man nicht weiter."
+      - type: single-choice
         id: grenzfall
         text: "Im Forum schreibt jemand nur: „Falsch. Rechne nochmal.“ Was stimmt?"
         options:
           - text: "Alles gut, denn es kommt kein Schimpfwort vor."
             correct: false
             info: "Höflichkeit ist mehr als keine Schimpfwörter."
-          - text: "Es greift die Sache an, aber ohne Gruß und Grund wirkt es schroff."
+          - text: "Es kritisiert die Sache, aber ohne Gruß und Grund wirkt es schroff."
             correct: true
             info: "Die Person wird nicht beleidigt, hilfreich ist es trotzdem kaum."
           - text: "Es ist eine Beleidigung der Person."

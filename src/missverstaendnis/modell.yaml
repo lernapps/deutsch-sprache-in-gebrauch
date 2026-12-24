@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Sender, Nachricht, Empfänger
-description: Ein einfaches Modell zeigt, wo ein Gespräch kippt.
+description: Ein einfaches Modell zeigt, wo ein Gespräch schiefgeht.
 competencies: [kommunikationsmodell]
 scope: |
   Wer etwas sagt, ist der Sender. Was gesagt wird, ist die Nachricht. Wer es hört oder liest, ist der Empfänger.
@@ -19,7 +19,7 @@ blocks:
         options:
           - text: Die Lehrerin hat zu leise gesprochen.
             correct: false
-            info: "Jonas hat das Wort gehört, aber anders gemeint verstanden."
+            info: "Jonas hat das Wort gehört, aber etwas anderes verstanden."
           - text: Jonas hat die Maus als Tier verstanden, die Lehrerin meinte das Gerät.
             correct: true
             info: "„Maus“ hat zwei Bedeutungen."
@@ -29,7 +29,7 @@ blocks:
           - text: Jonas wollte absichtlich falsch verstehen.
             correct: false
             info: "Ein Missverständnis passiert meist ohne Absicht."
-        explanation: "Das Wort hat zwei Bedeutungen. Ein solches Modell zeigt, wo das Gespräch kippt."
+        explanation: "Das Wort hat zwei Bedeutungen."
   - type: section
     id: regel
     title: Drei Stellen
@@ -44,12 +44,27 @@ blocks:
         term: Empfänger
         explanation: "Wer es hört oder liest."
       - type: table
-        caption: Wo kann es kippen?
+        caption: Wo kann es schiefgehen?
         header: ["Stelle", "Beispiel"]
         rows:
           - ["Sender", "lässt etwas Wichtiges weg"]
           - ["Nachricht", "hat ein Wort mit zwei Bedeutungen oder einen Ton, der anders klingt"]
           - ["Empfänger", "hört nicht zu oder weiß etwas nicht"]
+      - type: text
+        text: |
+          **Die Maus im Modell:** Die Lehrerin (Sender) meint das Gerät. Die Nachricht lautet „Bring morgen bitte die Maus
+          mit!“. Jonas (Empfänger) versteht das Tier.
+
+          **So klappt es:** „Bring morgen bitte die Computermaus mit!“ Jetzt meint und versteht man dasselbe.
+
+          **Probe:** Hätte es jeder andere auch falsch verstanden? Dann liegt es am Sender oder an der Nachricht. Nur
+          dieser Empfänger? Dann liegt es am Empfänger.
+      - type: note
+        title: "Merke: Such nicht den Schuldigen, such die Stelle"
+        blocks:
+          - type: text
+            text: |
+              „Der hat halt nicht aufgepasst“ ist oft zu schnell. Prüf zuerst mit der Probe.
   - type: section
     id: uebung
     title: Übung
@@ -95,18 +110,18 @@ blocks:
         explanation: "Ein Missverständnis hat selten nur eine Ursache bei einer Person."
       - type: single-choice
         id: nachfragen
-        text: "Der Vater sagt: „Hol bitte Brot.“ Welche Nachfrage verhindert am ehesten ein Missverständnis?"
+        text: "Der Vater sagt: „Hol bitte Brot.“ Er meint ein dunkles Brot für das Abendessen, du denkst an Brötchen für morgen. Welche Nachfrage klärt genau das?"
         options:
-          - text: Warum magst du Brot?
+          - text: "Soll ich gleich losgehen?"
             correct: false
-            info: "Das klärt nicht, was zu tun ist."
-          - text: Hast du Hunger?
-            correct: false
-            info: "Das klärt den Auftrag nicht."
-          - text: Bis wann brauchst du es?
+            info: "Das klärt die Zeit, nicht, was du holen sollst."
+          - text: "Welches Brot und wofür?"
             correct: true
-            info: "Die Zeit fehlte in der Nachricht."
-          - text: Ist Brot gesund?
+            info: "Sie holt, was in der Nachricht fehlte."
+          - text: "Wie viel Geld soll ich mitnehmen?"
             correct: false
-            info: "Das hat mit dem Auftrag nichts zu tun."
-        explanation: "Eine gute Nachfrage holt, was in der Nachricht fehlt."
+            info: "Das ändert nichts daran, welches Brot gemeint ist."
+          - text: "Zu welchem Bäcker soll ich gehen?"
+            correct: false
+            info: "Der Ort klärt nicht, was gemeint ist."
+        explanation: "Eine gute Nachfrage holt genau das, was fehlt."

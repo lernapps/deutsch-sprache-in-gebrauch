@@ -58,6 +58,23 @@ blocks:
           - { left: "„checken“", right: "verstehen" }
         explanation: "Jugendwörter haben oft mehrere Bedeutungen; im Satz wird eine klar."
         hint: "Stell dir das Wort in einem Satz vor."
+      - type: single-choice
+        id: feiern
+        text: "„Das neue Lied feier ich.“ Wie überträgst du das verständlich?"
+        options:
+          - text: "Zu dem neuen Lied mache ich eine Feier."
+            correct: false
+            info: "Das ist wörtlich übersetzt, gemeint ist etwas anderes."
+          - text: "Das neue Lied gefällt mir sehr."
+            correct: true
+            info: "„feiern“ heißt hier: sehr gut finden."
+          - text: "Das neue Lied läuft auf einem Fest."
+            correct: false
+            info: "Von einem Fest ist nicht die Rede."
+          - text: "Das neue Lied ist mir zu laut."
+            correct: false
+            info: "„feiern“ ist ein Lob."
+        explanation: "Beim Übersetzen zählt, was gemeint ist, nicht das einzelne Wort."
       - type: vue-component
         id: regler-uebersetzen
         component: Regler
@@ -78,23 +95,43 @@ blocks:
           rejected:
             - answer: { werte: [2] }
               seed: 1
+      - type: vue-component
+        id: regler-uebersetzen-nah
+        component: Regler
+        props:
+          modus: fassung
+          polpaar: jugend-standard
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-jugend }
+          texte: { data: regler-texte }
+          nah: true
+          situationen:
+            - { text: "Du redest mit Gleichaltrigen, die du erst kurz kennst.", stufe: 2 }
+            - { text: "Du erzählst es höflich einer Nachbarin.", stufe: 4 }
+        examples:
+          accepted:
+            - answer: { werte: [2] }
+              seed: 1
+          rejected:
+            - answer: { werte: [1] }
+              seed: 1
       - type: single-choice
         id: rueckweg
-        text: "Welche Fassung von „Das Konzert war sehr gut“ zeigt Gruppensprache?"
+        text: "Welche Fassung von „Das Konzert war sehr gut“ zeigt Jugendsprache?"
         options:
           - text: "Das Konzert war übelst nice."
             correct: true
-            info: "Verstärker und ein englisches Wort: typisch Gruppe."
+            info: "Verstärker und ein englisches Wort: typisch Jugendsprache."
           - text: "Die Veranstaltung verlief überaus angenehm."
             correct: false
             info: "Sehr förmlich, das klingt nach Bericht."
           - text: "Das Konzert war sehr gut."
             correct: false
-            info: "Verständlich, aber Standardsprache, ohne Gruppenzeichen."
+            info: "Verständlich, aber Standardsprache, ohne Zeichen der Jugendsprache."
           - text: "Ich habe dem Konzert beigewohnt."
             correct: false
             info: "Sehr förmlich und sagt nicht, wie es war."
-        explanation: "Die Gruppensprache verstärkt gern und nimmt Wörter, die die Gruppe kennt."
+        explanation: "Jugendsprache verstärkt gern und nimmt Wörter, die die Gruppe kennt."
   - type: section
     id: offen
     title: Beide Richtungen
@@ -102,7 +139,7 @@ blocks:
       - type: open-task
         id: hin-und-zurueck
         task: |
-          Schreib zwei Sätze aus deinem Alltag in deiner Gruppensprache. Übersetz sie in Standardsprache, die eine
+          Schreib zwei Sätze aus deinem Alltag in Jugendsprache, so wie du sie kennst. Übersetz sie in Standardsprache, die eine
           ältere Person versteht. Schreib dann: In welcher Situation würdest du welche Fassung benutzen, und warum?
         points:
           - text: Zu beiden Sätzen steht eine verständliche Übersetzung mit derselben Bedeutung.

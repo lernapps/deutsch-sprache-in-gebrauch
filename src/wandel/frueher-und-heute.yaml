@@ -62,28 +62,40 @@ blocks:
     blocks:
       - type: matching
         id: frueher-heute-paare
-        text: "Früher und heute: Welche alte Bedeutung gehört zu welchem Wort?"
+        text: "Welche alte Bedeutung gehört zu welchem Wort? Nutz die Spur in der Klammer."
         pairs:
-          - { left: "Mut", right: "Seele, Stimmung, Gefühl" }
-          - { left: "Minister", right: "Diener, Untergebener" }
-          - { left: "Zimmer", right: "Bauholz" }
-          - { left: "Knecht", right: "Junge, junger Mann, Held" }
-        explanation: "Die Wörter gibt es noch, aber sie meinen heute etwas anderes."
-        hint: "Überlege, was mit der heutigen Bedeutung zu tun haben könnte, etwa die Form oder die Aufgabe."
+          - { left: "Mut (Spur: „Mir ist traurig zumute“)", right: "Stimmung, Gefühl" }
+          - { left: "Minister (Spur: „Ministranten“ helfen in der Kirche)", right: "Diener" }
+          - { left: "Zimmer (Spur: der „Zimmermann“ baut Balken ein)", right: "Bauholz" }
+          - { left: "Knecht (Spur: englisch „knight“ heißt Ritter)", right: "junger Mann, Held" }
+        explanation: "Verwandte Wörter verraten oft die alte Bedeutung."
+        hint: "Was hat das Wort in der Klammer mit einer der Bedeutungen zu tun?"
       - type: ordering
         id: kopf-weg
-        text: "So wurde aus dem Trinkgefäß „Kopf“ dein Kopf. Bring die Bedeutungen in die Reihenfolge von früher nach heute."
+        text: "Das Wort „Kopf“ hat nacheinander drei Dinge bezeichnet. Bring sie in die Reihenfolge von früher nach heute."
         items:
           - Becher zum Trinken
           - Hirnschale, der obere Teil des Schädels
           - Haupt, der ganze Kopf
         explanation: "Die runde Form hat das Wort vom Becher zum Schädel und dann zum ganzen Haupt gebracht."
         hint: "Überlege: Was ähnelt zuerst einem Becher, der Schädel oben oder der ganze Kopf?"
-      - type: true-false
+      - type: single-choice
         id: alte-richtig
-        text: "Wer heute „Minister“ sagt, benutzt das Wort falsch, denn eigentlich heißt es „Diener“."
-        answer: false
-        explanation: "Die heutige Bedeutung ist genauso richtig. Die alte erklärt nur die Herkunft."
+        text: "Ben sagt: „Minister heißt eigentlich Diener. Wer damit ein Regierungsmitglied meint, liegt falsch.“ Was stimmt?"
+        options:
+          - text: "Ben hat recht, weil die älteste Bedeutung immer gilt."
+            correct: false
+            info: "Dann dürfte „elend“ nur „in der Fremde“ heißen."
+          - text: "Die heutige Bedeutung ist richtig, die alte erklärt nur, woher sie kommt."
+            correct: true
+            info: "Wörter meinen, was die Sprechenden heute damit meinen."
+          - text: "Beide Bedeutungen gelten heute gleich viel, man darf frei wählen."
+            correct: false
+            info: "Heute versteht kaum jemand „Diener“, wenn du „Minister“ sagst."
+          - text: "Die heutige Bedeutung ist nur ein Fehler, an den man sich gewöhnt hat."
+            correct: false
+            info: "Bedeutungswandel ist kein Fehler."
+        explanation: "Sprache ändert sich. Die alte Bedeutung ist nicht die richtigere."
       - type: single-choice
         id: alter-geselle
         text: "In einem sehr alten Text steht: „Er war mir auf der Reise ein treuer Geselle.“ Was ist hier mit „Geselle“ gemeint?"

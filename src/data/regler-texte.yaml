@@ -45,9 +45,9 @@
 - id: wer
   text: Wer hört oder liest das? {situation}
 - id: nah-2
-  text: "Zähl die Zeichen vom Reden: Zwei sind Stufe 2, eines ist Stufe 3."
+  text: "Zähl die lockeren Zeichen: Stufe 2 hat mehr davon als Stufe 3."
 - id: nah-4
-  text: "Schau auf Nomen und Fachwörter: Stufe 5 nennt Vorgänge mit Nomen oder Fachwörtern, Stufe 4 erzählt mit Verben."
+  text: "Stufe 4 ist höflich und schlicht. Stufe 5 hat feste Formeln und amtliche Wörter."
 - id: "frage-stufe"
   text: "{situation} Wie nah oder fern sollte die Sprache sein? Stufe 1 ist „{links}“, Stufe 5 ist „{rechts}“."
 - id: "stufe-daneben"

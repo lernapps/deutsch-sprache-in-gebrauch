@@ -43,18 +43,18 @@ blocks:
         explanation: "Das Wort meint heute weniger als früher. „Mut“: früher jede Stimmung, heute nur Tapferkeit."
       - type: single-choice
         id: welche-frage
-        text: "Du willst wissen, ob ein Wandel eine Verengung ist. Welche Frage stellst du?"
+        text: "„Hochzeit“ meinte früher jedes große Fest, heute nur noch die Heirat. Welche Frage führt dich zur Art?"
         options:
-          - text: Meint das Wort heute weniger Dinge als früher?
+          - text: "Meint das Wort heute mehr oder weniger Dinge als früher?"
             correct: true
-            info: "Verengung heißt: Das Wort meint heute weniger."
-          - text: Klingt das Wort heute höflicher als früher?
+            info: "Weniger: Das ist eine Verengung."
+          - text: "Klingt das Wort heute höflicher oder gröber als früher?"
             correct: false
-            info: "Das fragt nach Verbesserung oder Verschlechterung."
-          - text: Sieht das neue Ding dem alten ähnlich?
+            info: "Am Ansehen hat sich hier wenig geändert."
+          - text: "Sieht das neue Ding dem alten in der Form ähnlich?"
             correct: false
-            info: "Das fragt nach Übertragung."
-          - text: Kommt das Wort aus einer anderen Sprache?
+            info: "Eine Heirat ist ein Fest, kein Bild für ein Fest."
+          - text: "Stammt das Wort heute aus einer anderen Sprache?"
             correct: false
             info: "Das fragt nach der Herkunft, nicht nach dem Wandel."
         explanation: "Verengung: heute weniger Dinge als früher."
@@ -63,7 +63,7 @@ blocks:
         explanation: "Das Wort klingt heute angesehener. „Minister“: früher Diener, heute Regierungsmitglied."
       - type: definition
         term: Verschlechterung
-        explanation: "Das Wort klingt heute geringer. „Knecht“: früher auch Held, heute nur Diener."
+        explanation: "Das Wort klingt heute geringer. „Knecht“: früher ein junger Krieger, heute jemand, der anderen dienen muss."
       - type: definition
         term: Übertragung
         explanation: "Wegen einer Ähnlichkeit bekommt ein Wort etwas Neues zu meinen. „Kopf“: früher „Becher“, heute das Haupt, wegen der Form."
@@ -80,12 +80,13 @@ blocks:
     blocks:
       - type: matching
         id: art-zuordnen
-        text: Welche Art des Wandels ist es?
+        text: "Welche Art des Wandels ist es?"
         pairs:
-          - { left: "„Schlange“: früher nur das Tier, heute auch wartende Menschen hintereinander", right: Übertragung }
-          - { left: "„List“: früher Wissen und Klugheit, heute Täuschung", right: Verschlechterung }
-          - { left: "„Ritter“: früher Reiter, später ein angesehener Stand", right: Verbesserung }
-          - { left: "„Leiche“: früher jeder Körper, heute nur ein toter Körper", right: Verengung }
+          - { left: "„Schlange“: erst nur das Tier, heute auch Menschen hintereinander", right: "Übertragung" }
+          - { left: "„Sache“: erst ein Streit vor Gericht, heute jedes Ding", right: "Erweiterung" }
+          - { left: "„List“: erst Wissen, heute ein Trick zum Täuschen", right: "Verschlechterung" }
+          - { left: "„Ritter“: erst jeder Reiter, dann ein Mann von Adel", right: "Verbesserung" }
+          - { left: "„Leiche“: erst jeder Körper, heute nur ein toter", right: "Verengung" }
         explanation: "Die Fragen sind: mehr oder weniger, besser oder schlechter, oder ein Bild?"
       - type: vue-component
         id: steckbrief-wandel
@@ -123,5 +124,5 @@ blocks:
         solution: |
           Beispiel: „folgen“ hieß zuerst, hinter jemandem herzugehen. Heute kannst du im Netz jemandem „folgen“, also
           seine Beiträge sehen, ohne zu gehen. Das ist eine Übertragung, weil das Bild vom Hinterhergehen auf das Netz
-          passt. Auch „Erweiterung“ ist möglich, weil „folgen“ jetzt mehr Dinge meint. Wichtig ist, dass deine
-          Begründung zur Art passt.
+          passt. Auch „Erweiterung“ ist möglich, weil „folgen“ jetzt mehr Dinge meint. Beides gilt hier, weil man das Netz-Folgen als Bild (Übertragung)
+          oder als zusätzliche Bedeutung sehen kann. Wichtig ist, dass deine Begründung zur Art passt.

@@ -1,61 +1,101 @@
 # K-13 Regler: Jugendsprache (Stufe 1) bis sehr förmliches Standarddeutsch (Stufe 5). Beispiele: Wörter, die um 2020 viel benutzt wurden; sie ändern sich.
-- botschaft: film
-  stufe: 1
-  text: "Der Film war mega krass, voll cool!"
-  zuLinks: "„mega“, „krass“ und „voll“ als Verstärker"
-  zuRechts: "-"
-- botschaft: film
-  stufe: 3
-  text: "Der Film war richtig gut und spannend."
-  zuLinks: "„richtig“"
-  zuRechts: "ein ganzer, klarer Satz"
-- botschaft: film
-  stufe: 5
-  text: "Der Film hat mir außerordentlich gut gefallen."
-  zuLinks: "-"
-  zuRechts: "„außerordentlich“"
-- botschaft: pause
-  stufe: 1
-  text: "Kommst du chillen? Wir hängen ab."
-  zuLinks: "„chillen“ und „abhängen“"
-  zuRechts: "-"
-- botschaft: pause
-  stufe: 3
-  text: "Kommst du mit? Wir wollen uns ein bisschen ausruhen."
-  zuLinks: "-"
-  zuRechts: "klare Wörter"
-- botschaft: pause
-  stufe: 5
-  text: "Darf ich dich einladen, mit uns eine Erholungspause einzulegen?"
-  zuLinks: "-"
-  zuRechts: "„Erholungspause“"
 - botschaft: aufgabe
   stufe: 1
-  text: "Die Mathe-Aufgabe war so lost, ich hab nix gecheckt."
-  zuLinks: "„lost“, „nix“ und „gecheckt“"
+  text: Die Mathe-Aufgabe war so lost, ich hab nix gecheckt.
+  zuLinks: „lost“, „nix“ und „gecheckt“
   zuRechts: "-"
 - botschaft: aufgabe
+  stufe: 2
+  text: Die Mathe-Aufgabe war voll schwer, ich hab nix verstanden.
+  zuLinks: „voll“ und „nix“
+  zuRechts: „verstanden“
+- botschaft: aufgabe
   stufe: 3
-  text: "Die Mathe-Aufgabe war schwer, ich habe nichts verstanden."
+  text: Die Mathe-Aufgabe war schwer, ich habe nichts verstanden.
   zuLinks: "-"
-  zuRechts: "„habe“, „nichts“ und „verstanden“"
+  zuRechts: „habe“, „nichts“ und „verstanden“
+- botschaft: aufgabe
+  stufe: 4
+  text: Die Mathematikaufgabe war sehr schwierig, ich konnte sie nicht lösen.
+  zuLinks: "-"
+  zuRechts: „Mathematikaufgabe“ und „schwierig“
 - botschaft: aufgabe
   stufe: 5
-  text: "Die Aufgabenstellung in Mathematik war für mich nicht nachvollziehbar."
+  text: Die Aufgabenstellung in Mathematik war für mich nicht nachvollziehbar.
   zuLinks: "-"
-  zuRechts: "„Aufgabenstellung“ und „nachvollziehbar“"
+  zuRechts: „Aufgabenstellung“ und „nachvollziehbar“
+- botschaft: film
+  stufe: 1
+  text: Der Film war mega krass, voll cool!
+  zuLinks: „mega“, „krass“ und „voll“ als Verstärker
+  zuRechts: "-"
+- botschaft: film
+  stufe: 2
+  text: Der Film war echt cool.
+  zuLinks: „echt“ und „cool“
+  zuRechts: ein ganzer Satz
+- botschaft: film
+  stufe: 3
+  text: Der Film war richtig gut und spannend.
+  zuLinks: „richtig“
+  zuRechts: ein ganzer, klarer Satz
+- botschaft: film
+  stufe: 4
+  text: Der Film hat mir sehr gut gefallen.
+  zuLinks: "-"
+  zuRechts: „hat mir gefallen“
+- botschaft: film
+  stufe: 5
+  text: Der Film hat mir außerordentlich gut gefallen.
+  zuLinks: "-"
+  zuRechts: „außerordentlich“
 - botschaft: party
   stufe: 1
-  text: "Die Party gestern war übelst nice."
-  zuLinks: "„übelst“ und „nice“"
+  text: Die Party gestern war übelst nice.
+  zuLinks: „übelst“ und „nice“
   zuRechts: "-"
 - botschaft: party
+  stufe: 2
+  text: Das Fest gestern war echt nice.
+  zuLinks: „echt“ und „nice“
+  zuRechts: „Fest“
+- botschaft: party
   stufe: 3
-  text: "Das Fest gestern war sehr schön."
+  text: Das Fest gestern war sehr schön.
   zuLinks: "-"
-  zuRechts: "„sehr schön“"
+  zuRechts: „sehr schön“
+- botschaft: party
+  stufe: 4
+  text: Die Feier gestern hat mir ausgesprochen gut gefallen.
+  zuLinks: "-"
+  zuRechts: „ausgesprochen“
 - botschaft: party
   stufe: 5
-  text: "Die gestrige Veranstaltung verlief überaus angenehm."
+  text: Die gestrige Veranstaltung verlief überaus angenehm.
   zuLinks: "-"
-  zuRechts: "„Veranstaltung“ und „überaus“"
+  zuRechts: „Veranstaltung“ und „überaus“
+- botschaft: pause
+  stufe: 1
+  text: Kommst du chillen? Wir hängen ab.
+  zuLinks: „chillen“ und „abhängen“
+  zuRechts: "-"
+- botschaft: pause
+  stufe: 2
+  text: Kommst du mit, ein bisschen chillen?
+  zuLinks: „chillen“
+  zuRechts: „ein bisschen“
+- botschaft: pause
+  stufe: 3
+  text: Kommst du mit? Wir wollen uns ein bisschen ausruhen.
+  zuLinks: "-"
+  zuRechts: klare Wörter
+- botschaft: pause
+  stufe: 4
+  text: Hättest du Lust, mit uns eine Pause zu machen?
+  zuLinks: "-"
+  zuRechts: „Hättest du Lust“
+- botschaft: pause
+  stufe: 5
+  text: Darf ich dich einladen, mit uns eine Erholungspause einzulegen?
+  zuLinks: "-"
+  zuRechts: „Erholungspause“

@@ -49,6 +49,15 @@ blocks:
           - ["„du“, „hey“", "„Sie“, Anrede"]
           - ["Wörter fehlen", "ganze Sätze"]
           - ["„komm“, „nich“", "„komme“, „nicht“"]
+      - type: table
+        caption: "Fünf Stufen: „Wann ist das Treffen?“"
+        header: ["Stufe", "Beispiel"]
+        rows:
+          - ["1 ganz nah", "„wann gehts los? 🤔“"]
+          - ["2", "„Sag mal, wann geht's los?“"]
+          - ["3 dazwischen", "„Weißt du, wann das Treffen anfängt?“"]
+          - ["4", "„Könnten Sie mir bitte sagen, wann es stattfindet?“"]
+          - ["5 ganz fern", "„Ich bitte um Mitteilung des Zeitpunkts.“"]
       - type: note
         title: "Merke: Geschrieben heißt nicht fern"
         blocks:
@@ -106,18 +115,18 @@ blocks:
         explanation: "Beide Fragen zählen: Schrift und nah."
       - type: single-choice
         id: radio-wird-nachricht
-        text: "Du gibst die Meldung „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uhr“ als Sprachnachricht an deine Freundin weiter. Was ändert sich am wahrscheinlichsten?"
+        text: "Du gibst die Radiomeldung „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uhr“ als Sprachnachricht an deine Freundin weiter. Was passt?"
         options:
-          - text: "Sie bleibt laut, wird aber nah: „Du, das fängt um sechs an.“"
+          - text: "Laut und nah: „Du, das geht um sechs los.“"
             correct: true
             info: "Das Medium bleibt laut, die Haltung wird nah."
-          - text: "Sie wird Schrift und bleibt fern."
+          - text: "Laut und fern: „Nach Angaben der Stadt um achtzehn Uhr.“"
+            correct: false
+            info: "So redet man nicht mit einer Freundin."
+          - text: "Schrift und nah: „du, um 6 gehts los \U0001F60A“"
             correct: false
             info: "Eine Sprachnachricht hört man, sie ist laut."
-          - text: "Nichts, weil beides laut ist."
+          - text: "Schrift und fern: „Die Sitzung beginnt um 18 Uhr.“"
             correct: false
-            info: "Gleiches Medium heißt nicht gleiche Haltung."
-          - text: "Sie wird noch förmlicher, weil sie aufgenommen wird."
-            correct: false
-            info: "Mit einer Freundin redet man locker."
+            info: "Weder das Medium noch die Haltung passen."
         explanation: "Medium und Haltung ändern sich unabhängig voneinander."

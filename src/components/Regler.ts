@@ -51,6 +51,8 @@ export interface Situation {
   botschaften?: string;
   /** Modus `situation`: was an der Situation die Stufe bestimmt, als ein Satz. */
   merkmale?: string;
+  /** Modus `situation`: weitere vertretbare Stufen, durch Leerzeichen getrennt. */
+  auch?: string;
 }
 
 export interface Meldung {
@@ -90,6 +92,8 @@ export interface Task {
   situation?: string | undefined;
   /** Nur `situation`. */
   merkmale?: string | undefined;
+  /** Nur `situation`: alle Stufen, die zählen. */
+  erlaubt?: number[] | undefined;
   schalter?: string[] | undefined;
   /** Wie weit die Stufe danebenliegen darf. */
   toleranz: number;
@@ -236,16 +240,20 @@ function reihe(props: ReglerProps, next: () => number): Fassung[] {
 }
 
 /** `situation`: eine Situation, deren Stufe das Kind selbst einstellt. */
-function situation(props: ReglerProps, next: () => number): Pick<Task, "items" | "ziel" | "situation" | "merkmale"> {
+function situation(
+  props: ReglerProps,
+  next: () => number,
+): Pick<Task, "items" | "ziel" | "situation" | "merkmale" | "erlaubt"> {
   const s = eines(props.situationen ?? [], next);
   if (!s) throw new Error("Modus situation braucht situationen");
-  return { items: [], ziel: s.stufe, situation: s.text, merkmale: s.merkmale };
+  const erlaubt = [s.stufe, ...(s.auch ? s.auch.split(" ").map(Number) : [])];
+  return { items: [], ziel: s.stufe, situation: s.text, merkmale: s.merkmale, erlaubt };
 }
 
 export function generate(seed: number, props: ReglerProps): Task {
   const next = random(seed);
   const paar = paarVon(props);
-  const toleranz = props.modus === "fassung" && props.nah ? 0 : TOLERANZ;
+  const toleranz = (props.modus === "fassung" && props.nah) || props.modus === "situation" ? 0 : TOLERANZ;
   const grund = { modus: props.modus, paar, stufen: STUFEN, schalter: props.schalter, toleranz };
   if (props.modus === "fassung") return { ...grund, ...fassung(props, next) };
   if (props.modus === "reihe") return { ...grund, items: reihe(props, next) };
@@ -279,7 +287,7 @@ function verdreht(task: Task, werte: readonly number[]): [number, number] | unde
 export function check(task: Task, answer: Answer): boolean {
   if (schalterFalsch(task, answer) >= 0) return false;
   const { werte } = answer;
-  if (task.modus === "situation") return werte.length === 1 && Math.abs((werte[0] ?? 0) - (task.ziel ?? 0)) <= TOLERANZ;
+  if (task.modus === "situation") return werte.length === 1 && !!task.erlaubt?.includes(werte[0] ?? 0);
   if (task.modus === "fassung") {
     const gewaehlt = task.items[werte[0] ?? -1];
     return !!gewaehlt && Math.abs(gewaehlt.stufe - (task.ziel ?? 0)) <= task.toleranz;

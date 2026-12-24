@@ -19,12 +19,12 @@
   frage: "Welche Bank: im Park oder die mit dem Geld?"
 - id: treffpunkt
   sender: Sami
-  empfaenger: Lena
+  empfaenger: Lena, neu in der Gruppe,
   satz: Wir treffen uns am üblichen Ort.
   meint: den Spielplatz hinter der Schule
   versteht: den Bahnhof
   stellen: empfaenger sender
-  ursachen: vorwissen unvollstaendig
+  ursachen: vorwissen
   frage: Wo ist der übliche Ort?
 - id: abk
   sender: Die Trainerin
@@ -41,7 +41,7 @@
   satz: Na toll, danke! (verdreht die Augen)
   meint: dass er genervt ist
   versteht: dass er sich freut
-  stellen: nachricht
+  stellen: nachricht sender
   ursachen: ton
   frage: Meinst du das ernst oder genervt?
 - id: chat
@@ -50,7 +50,7 @@
   satz: ok.
   meint: dass alles passt
   versteht: dass Elif sauer ist
-  stellen: nachricht
+  stellen: nachricht sender
   ursachen: ton mehrdeutig
   frage: Ist alles in Ordnung?
 - id: wann
@@ -73,7 +73,7 @@
   frage: In welchem Raum?
 - id: kopfhoerer
   sender: Ali
-  empfaenger: Paul (mit Kopfhörern)
+  empfaenger: Paul
   satz: Die Probe ist um vier, nicht um drei.
   meint: Probe um vier Uhr
   versteht: Probe um drei Uhr
@@ -82,7 +82,7 @@
   frage: Kannst du die Uhrzeit wiederholen?
 - id: uebung
   sender: Die Lehrerin
-  empfaenger: Kim (packt schon ein)
+  empfaenger: Kim
   satz: Macht nur die Aufgabe drei.
   meint: nur Aufgabe 3
   versteht: Aufgaben 1 bis 3

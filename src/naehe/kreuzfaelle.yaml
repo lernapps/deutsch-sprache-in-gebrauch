@@ -60,15 +60,35 @@ blocks:
           fassungen: { data: regler-naehe }
           texte: { data: regler-texte }
           situationen:
-            - { text: "Du sagst es deinem besten Freund.", stufe: 1 }
-            - { text: "Du sagst es jemandem, den du kaum kennst.", stufe: 3 }
-            - { text: "Du schreibst oder sagst es ganz förmlich.", stufe: 5 }
+            - { text: "Dein bester Freund soll es erfahren.", stufe: 1 }
+            - { text: "Jemand aus deiner Klasse, mit dem du selten sprichst, soll es erfahren.", stufe: 3 }
+            - { text: "Fremde sollen es ganz förmlich erfahren.", stufe: 5 }
         examples:
           accepted:
             - answer: { werte: [1] }
               seed: 1
           rejected:
             - answer: { werte: [-1] }
+              seed: 1
+      - type: vue-component
+        id: regler-umschalten-nah
+        component: Regler
+        props:
+          modus: fassung
+          polpaar: naehe-distanz
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-naehe }
+          texte: { data: regler-texte }
+          nah: true
+          situationen:
+            - { text: "Jemand aus deiner Familie soll es erfahren.", stufe: 2 }
+            - { text: "Eine Lehrkraft soll es höflich erfahren.", stufe: 4 }
+        examples:
+          accepted:
+            - answer: { werte: [2] }
+              seed: 1
+          rejected:
+            - answer: { werte: [1] }
               seed: 1
       - type: single-choice
         id: geschraubt
@@ -89,21 +109,38 @@ blocks:
         explanation: "Passend heißt: fern genug und doch klar."
       - type: multiple-choice
         id: zieht-zu-distanz
-        text: "Welche Änderungen machen „hab Stress, komm nich“ förmlicher?"
+        text: "Welche Änderungen machen „hab Stress, komm nich“ förmlicher, ohne es zu verschrauben?"
         options:
           - text: "„Ich habe“ statt „hab“"
             correct: true
             info: "Die volle Form zieht zu Distanz."
-          - text: "„nicht“ statt „nich“"
+          - text: "„viel zu tun“ statt „Stress“"
             correct: true
-            info: "Die volle Form zieht zu Distanz."
-          - text: "Ein Emoji dazusetzen"
+            info: "Ein ruhigeres Wort klingt ferner."
+          - text: "„voll den Stress“ statt „Stress“"
             correct: false
-            info: "Ein Emoji zieht zur Nähe."
-          - text: "„Boah“ davorsetzen"
+            info: "„voll“ verstärkt wie beim Reden."
+          - text: "„meinerseits liegt eine Verhinderung vor“"
             correct: false
-            info: "„Boah“ ist ein Ausruf wie beim Reden."
-        explanation: "Volle Formen und ganze Sätze ziehen zur Distanz."
+            info: "Das ist länger, aber geschraubt."
+        explanation: "Volle Formen und ruhige Wörter ziehen zur Distanz. Länge allein nicht."
+      - type: single-choice
+        id: kreuzfall-finden
+        text: "Welches Beispiel ist ein Kreuzfall: laut und doch fern, oder Schrift und doch nah?"
+        options:
+          - text: "Die Ansage im Bahnhof: „Der Zug nach Köln verspätet sich.“"
+            correct: true
+            info: "Gesprochen, aber förmlich: ein Kreuzfall."
+          - text: "Beim Essen zur Schwester: „Gib mal her!“"
+            correct: false
+            info: "Laut und nah: Das passt ohne Überkreuzen zusammen."
+          - text: "Der Brief einer Behörde: „Wir bitten um Rückmeldung.“"
+            correct: false
+            info: "Schrift und fern: kein Überkreuzen."
+          - text: "Auf dem Sportplatz zum Freund: „Lauf, lauf!“"
+            correct: false
+            info: "Laut und nah."
+        explanation: "Kreuzfall: Medium und Haltung gehen über Kreuz."
   - type: section
     id: offen
     title: Schreib um
@@ -112,16 +149,17 @@ blocks:
         id: chat-zum-brief
         task: |
           Aus dem Chat: „hey, das fahrrad ist kaputt, komm später, sry 🙈“. Schreib daraus eine Nachricht an deine
-          Trainerin oder deinen Trainer. Schreib danach dieselbe Nachricht noch einmal wie an eine beste Freundin. Nenne
-          zwei Stellen, die du geändert hast, und warum.
+          Trainerin oder deinen Trainer. Nimm danach die Meldung „Die Sitzung beginnt nach Angaben der Stadt um achtzehn
+          Uhr“ und schreib auf, wie du sie einer Freundin als Sprachnachricht sagst. Nenne zwei Stellen, die du geändert
+          hast, und warum.
         points:
           - text: Die Nachricht an die Trainerin oder den Trainer hat eine Anrede und ganze Sätze.
             source: /naehe/medium-und-haltung/#regel
-          - text: Der Grund (Fahrrad kaputt) und das Späterkommen stehen in beiden Fassungen.
+          - text: In beiden Umschreibungen bleibt der Inhalt gleich.
             source: /naehe/kreuzfaelle/#regel
           - text: Du nennst zwei geänderte Stellen und begründest mit „weil“.
             kind: form
         solution: |
           An den Trainer: „Hallo Herr Kaya, mein Fahrrad ist kaputt, deshalb komme ich später. Entschuldigung.“
-          An die Freundin: „hey, rad kaputt, komm später 🙈“. Geändert habe ich die Anrede („Hallo Herr Kaya“), weil er
-          kein Freund ist, und die volle Form „komme“, weil eine Nachricht an ihn förmlicher sein soll.
+          Als Sprachnachricht: „Du, die Sitzung geht um sechs los, sagt die Stadt.“ Geändert habe ich die Anrede („Hallo
+          Herr Kaya“), weil er kein Freund ist, und „beginnt“ in „geht los“, weil ich mit der Freundin locker rede.
