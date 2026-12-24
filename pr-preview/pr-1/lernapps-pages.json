@@ -62,6 +62,25 @@
       "competencies": [
         "naehe-und-distanzsprache"
       ]
+    },
+    {
+      "path": "jugend/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/standard-und-bildungssprache"
+    },
+    {
+      "path": "jugend/merkmale/",
+      "title": "Woran du sie erkennst",
+      "competencies": [
+        "jugendsprache"
+      ]
+    },
+    {
+      "path": "jugend/uebersetzen/",
+      "title": "Übersetzen in beide Richtungen",
+      "competencies": [
+        "jugendsprache"
+      ]
     }
   ]
 }

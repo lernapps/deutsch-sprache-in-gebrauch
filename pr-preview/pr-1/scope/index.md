@@ -56,6 +56,23 @@ Nähesprache und Distanzsprache.
 Derselbe Inhalt lässt sich nah oder fern sagen. Beim Umschreiben ändert man Anrede, Wortwahl und Satzbau, nicht den
 Inhalt. Laut und Schrift, nah und fern, kommen in allen Kombinationen vor.
 
+## Jugendsprache
+
+### Das brauchst du hier
+
+Wiederholt wird, dass Standardsprache alle verstehen und Bildungssprache genauer und förmlicher ist.
+
+### Woran du sie erkennst
+
+Jugendsprache ist eine Sprechweise in Gruppen junger Menschen. Typisch sind Verstärker (mega, voll), Wörter aus
+dem Englischen (chillen), Abkürzungen und neue Bedeutungen (krass). Sie zeigt Zugehörigkeit, grenzt ab und macht
+Spaß am Spiel mit Sprache. Sie ist kein falsches Deutsch und ändert sich schnell.
+
+### Übersetzen in beide Richtungen
+
+Jugendsprache in Standardsprache zu übertragen heißt, die Bedeutung mit Wörtern zu sagen, die alle verstehen. Die
+Beispiele zeigen Wörter, die um 2020 viel benutzt wurden; sie ändern sich.
+
 ## Gehört nicht dazu
 
 - Rechtschreibung von Fremdwörtern
