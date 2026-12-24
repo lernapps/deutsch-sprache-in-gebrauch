@@ -16,6 +16,29 @@ Sprachen bedeuten nicht, dass sie geliehen sind. Lehnwörter kamen aus einer and
 Aussprache, Schreibung und Beugung angepasst (Mauer aus lateinisch murus, Fenster aus fenestra, Streik aus
 englisch strike). Fremdwörter zeigen ihre Herkunft noch (Restaurant, Computer, Information).
 
+### Fremdwörter erkennen
+
+Merkmale eines Fremdworts sind fremde Endungen (-tion, -ität, -eur), fremde Schreibung (eau, th, sh), eine
+Aussprache oder Betonung, die im Deutschen ungewohnt ist. Ein Merkmal ist ein Hinweis, kein Beweis. Ein Anglizismus
+ist ein Wort aus dem Englischen; er kann Lehnwort oder Fremdwort sein.
+
+## Wie Wörter sich ändern
+
+### Das brauchst du hier
+
+Wiederholt wird, dass ein Wort mehrere Bedeutungen haben kann und der Satz zeigt, welche gemeint ist.
+
+### Früher und heute
+
+Bei einem Bedeutungswandel bleibt das Wort gleich, aber es bedeutet heute etwas anderes als früher. „Elend“ hieß
+früher „in der Fremde“, heute „große Not“. Die neue Bedeutung ist nicht falsch: Sprache ändert sich.
+
+### Fünf Arten des Wandels
+
+Ein Wort kann heute mehr Dinge meinen als früher (Erweiterung) oder weniger (Verengung), besser oder schlechter
+klingen (Verbesserung, Verschlechterung) oder wegen einer Ähnlichkeit auf etwas anderes übertragen sein
+(Übertragung).
+
 ## Gehört nicht dazu
 
 - Rechtschreibung von Fremdwörtern

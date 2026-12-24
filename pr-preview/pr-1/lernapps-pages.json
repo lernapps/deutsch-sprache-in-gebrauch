@@ -17,6 +17,32 @@
       "competencies": [
         "erbwort-lehnwort-fremdwort"
       ]
+    },
+    {
+      "path": "herkunft/fremdwoerter-erkennen/",
+      "title": "Fremdwörter erkennen",
+      "competencies": [
+        "erbwort-lehnwort-fremdwort"
+      ]
+    },
+    {
+      "path": "wandel/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/mehrdeutige-woerter"
+    },
+    {
+      "path": "wandel/frueher-und-heute/",
+      "title": "Früher und heute",
+      "competencies": [
+        "bedeutungswandel"
+      ]
+    },
+    {
+      "path": "wandel/art-des-wandels/",
+      "title": "Fünf Arten des Wandels",
+      "competencies": [
+        "bedeutungswandel"
+      ]
     }
   ]
 }

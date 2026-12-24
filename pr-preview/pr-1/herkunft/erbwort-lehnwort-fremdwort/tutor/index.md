@@ -177,11 +177,11 @@ stammen von einem noch älteren Wort ab, keines hat das andere geholt.
 - Aufgabe: Warum ist „Keks“ ein Lehnwort und kein Fremdwort?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Es kommt aus dem Englischen. – Auch Fremdwörter kommen aus anderen Sprachen. Das allein unterscheidet nicht.
-  - ✗ Es ist sehr kurz. – Die Länge sagt nichts über die Herkunft.
-  - ✗ Man sagt es schon sehr lange. – Alter allein reicht nicht: Frag, ob man ihm die Fremde noch anmerkt.
-  - ✓ Es kam aus dem Englischen und wird heute wie ein deutsches Wort gesprochen und verändert. – Aus englisch „cakes“ wurde „Keks“ mit der Mehrzahl „Kekse“.
-- Lösung: Es kam aus dem Englischen und wird heute wie ein deutsches Wort gesprochen und verändert.
+  - ✗ Weil es aus dem Englischen kommt, und englische Wörter sind immer Lehnwörter. – Denk an „Team“: Es kommt auch aus dem Englischen und ist fremd geblieben.
+  - ✗ Weil es im Duden steht. – Im Duden stehen Erbwörter, Lehnwörter und Fremdwörter.
+  - ✗ Weil jedes Wort, das man mit K schreibt, ein Lehnwort ist. – „Kind“ schreibt man mit K, und es wurde nicht geliehen.
+  - ✓ Weil es aus dem Englischen kam und heute wie ein deutsches Wort gesprochen und verändert wird. – Aus englisch „cakes“ wurde „Keks“ mit der Mehrzahl „Kekse“.
+- Lösung: Weil es aus dem Englischen kam und heute wie ein deutsches Wort gesprochen und verändert wird.
 - Erklärung: Ein Lehnwort hat sich in Aussprache, Schreibung und Veränderung angepasst.
 - Link: [../?via=tutor#keks-warum](../?via=tutor#keks-warum)
 

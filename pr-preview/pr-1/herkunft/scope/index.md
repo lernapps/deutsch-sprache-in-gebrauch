@@ -11,6 +11,12 @@ Sprachen bedeuten nicht, dass sie geliehen sind. Lehnwörter kamen aus einer and
 Aussprache, Schreibung und Beugung angepasst (Mauer aus lateinisch murus, Fenster aus fenestra, Streik aus
 englisch strike). Fremdwörter zeigen ihre Herkunft noch (Restaurant, Computer, Information).
 
+## Fremdwörter erkennen
+
+Merkmale eines Fremdworts sind fremde Endungen (-tion, -ität, -eur), fremde Schreibung (eau, th, sh), eine
+Aussprache oder Betonung, die im Deutschen ungewohnt ist. Ein Merkmal ist ein Hinweis, kein Beweis. Ein Anglizismus
+ist ein Wort aus dem Englischen; er kann Lehnwort oder Fremdwort sein.
+
 ## Gehört nicht dazu
 
 - Rechtschreibung von Fremdwörtern
