@@ -75,30 +75,29 @@ blocks:
         text: "So wurde aus dem Trinkgefäß „Kopf“ dein Kopf. Bring die Bedeutungen in die Reihenfolge von früher nach heute."
         items:
           - Becher zum Trinken
-          - Gefäß in Form einer Schale
           - Hirnschale, der obere Teil des Schädels
           - Haupt, der ganze Kopf
         explanation: "Die runde Form hat das Wort vom Becher zum Schädel und dann zum ganzen Haupt gebracht."
         hint: "Überlege: Was ähnelt zuerst einem Becher, der Schädel oben oder der ganze Kopf?"
       - type: true-false
         id: alte-richtig
-        text: "Heute benutzt man „Herberge“ falsch, denn es heißt eigentlich „Heerlager“."
+        text: "Wer heute „Minister“ sagt, benutzt das Wort falsch, denn eigentlich heißt es „Diener“."
         answer: false
         explanation: "Die heutige Bedeutung ist genauso richtig. Die alte erklärt nur die Herkunft."
-      - type: multiple-choice
-        id: wandel-finden
-        text: "Welche Wörter haben eine neue Bedeutung bekommen?"
+      - type: single-choice
+        id: alter-geselle
+        text: "In einem sehr alten Text steht: „Er war mir auf der Reise ein treuer Geselle.“ Was ist hier mit „Geselle“ gemeint?"
         options:
-          - text: Geselle
-            correct: true
-            info: "Früher Mitbewohner, heute Handwerker nach der Lehre."
-          - text: Herberge
-            correct: true
-            info: "Früher Heerlager, heute einfaches Gasthaus."
-          - text: Vater
+          - text: ein Handwerker nach der Lehre
             correct: false
-            info: "„Vater“ meint heute wie früher den Vater."
-          - text: Hand
+            info: "Das ist die heutige Bedeutung. Der Text ist alt."
+          - text: ein Gefährte, der mit einem unterwegs ist
+            correct: true
+            info: "Früher war ein Geselle jemand, mit dem man Unterkunft und Weg teilte."
+          - text: ein Lehrling, der noch nichts kann
             correct: false
-            info: "„Hand“ meint heute wie früher die Hand."
-        explanation: "Manche Wörter ändern ihre Bedeutung, viele bleiben gleich."
+            info: "Vom Lernen steht nichts im Satz."
+          - text: ein Gasthaus am Weg
+            correct: false
+            info: "Ein Geselle ist eine Person."
+        explanation: "Alte Texte muss man mit der alten Bedeutung lesen."

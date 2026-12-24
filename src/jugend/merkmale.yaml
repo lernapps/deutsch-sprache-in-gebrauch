@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Woran du sie erkennst
-description: Verstärker, Kurzwörter, neue Bedeutungen und wozu das alles dient.
+description: Verstärker, Abkürzungen, neue Bedeutungen und wozu das alles dient.
 competencies: [jugendsprache]
 scope: |
   Jugendsprache ist eine Sprechweise in Gruppen junger Menschen. Typisch sind Verstärker (mega, voll), Wörter aus
@@ -13,17 +13,17 @@ blocks:
     blocks:
       - type: text
         text: |
-          „Die Party war mega!“ Viele junge Leute reden so. Rate, was „mega“ hier tut:
+          „Die Party war mega laut!“ Viele junge Leute reden so. Rate, was „mega“ hier tut:
       - type: single-choice
         id: mega-raten
-        text: Was bewirkt „mega“ in „Die Party war mega!“?
+        text: Was bewirkt „mega“ in „Die Party war mega laut!“?
         options:
           - text: Es nennt den Ort der Party.
             correct: false
             info: "„mega“ sagt nichts darüber, wo gefeiert wurde."
-          - text: Es verstärkt, wie gut die Party war.
+          - text: Es verstärkt, wie laut es war.
             correct: true
-            info: "„mega“ steht für „sehr, sehr gut“."
+            info: "„mega laut“ heißt „sehr, sehr laut“."
           - text: Es macht die Party kleiner.
             correct: false
             info: "Eher das Gegenteil: Es macht etwas größer."
@@ -37,14 +37,14 @@ blocks:
     blocks:
       - type: definition
         term: Jugendsprache
-        explanation: "Eine Sprechweise in Gruppen junger Menschen. Fachleute nennen so eine Sprechweise **Varietät**."
+        explanation: "Eine Sprechweise in Gruppen junger Menschen."
       - type: table
         caption: Vier Merkmale
         header: ["Merkmal", "Beispiel"]
         rows:
           - ["Verstärker", "„mega“, „voll“, „übelst“"]
           - ["Aus dem Englischen", "„chillen“, „nice“, „lost“"]
-          - ["Abkürzungen", "„lol“, „HA“ (Hausaufgabe)"]
+          - ["Abkürzungen", "„lol“ (ich lache), „hdl“ (hab dich lieb)"]
           - ["Neue Bedeutung", "„krass“: auch „großartig“"]
       - type: note
         title: "Merke: Kein falsches Deutsch"
@@ -63,7 +63,7 @@ blocks:
         pairs:
           - { left: "„Voll gut!“", right: "Verstärker" }
           - { left: "„Lass uns chillen.“", right: "Wort aus dem Englischen" }
-          - { left: "„Ich hab die HA vergessen.“", right: "Abkürzung" }
+          - { left: "„lol, das war knapp!“", right: "Abkürzung" }
           - { left: "„Krasses Tor!“", right: "neue Bedeutung eines Wortes" }
         explanation: "Ein Wort kann mehr als ein Merkmal haben. Hier zählt das deutlichste."
         hint: "Such das Wort, das auffällt, und frag: Was ist daran besonders?"
@@ -101,8 +101,20 @@ blocks:
             correct: false
             info: "Verständlich reden ist freundlich."
         explanation: "Sprecher wechseln zwischen Sprechweisen, je nach Gegenüber."
-      - type: true-false
-        id: falsches-deutsch
-        text: "Jugendsprache ist falsches Deutsch."
-        answer: false
-        explanation: "Sie ist eine Sprechweise mit eigenen Regeln und Zwecken. Ob sie passt, hängt von der Situation ab."
+      - type: single-choice
+        id: vorstellung
+        text: "Mia will sich um ein Praktikum bewerben und übt: „Also ich fand euren Laden schon immer mega.“ Welcher Rat passt?"
+        options:
+          - text: "„Lass den Satz so. Jugendsprache ist kein Fehler, also passt sie überall.“"
+            correct: false
+            info: "Kein Fehler heißt nicht: überall passend."
+          - text: "„Sag nie wieder „mega“, das ist falsches Deutsch.“"
+            correct: false
+            info: "Unter Freunden passt das Wort gut."
+          - text: "„Sag hier lieber: Ihr Betrieb gefällt mir schon lange. Mit Freunden kannst du „mega“ sagen.“"
+            correct: true
+            info: "Sie wechselt die Sprechweise mit der Situation."
+          - text: "„Sag es lauter, dann wirkt es höflicher.“"
+            correct: false
+            info: "Die Lautstärke ändert die Wortwahl nicht."
+        explanation: "Ob Jugendsprache passt, hängt von Gegenüber und Anlass ab."

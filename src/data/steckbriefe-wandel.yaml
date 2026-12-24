@@ -81,6 +81,7 @@
       falsch: ["ein Fahrzeug", "ein Feind im Kampf"]
       heute: "Begleiter und Freund"
       art: erweiterung
+      auch: ["uebertragung"]
       spur: "Im Wort steckt „Fahrt“."
 - id: toll
   kern:
@@ -122,6 +123,7 @@
       falsch: ["ein Lohn in Münzen", "ein Spiel für Kinder"]
       heute: "Tätigkeit, oft ein Beruf"
       art: verbesserung
+      auch: ["erweiterung"]
       spur: "Wer sehr schuftet, stöhnt noch heute: „Das war eine Arbeit!“"
 - id: billig
   kern:
@@ -133,7 +135,7 @@
     wandel:
       frueher: "angemessen und gerecht"
       falsch: ["sehr teuer", "leicht zu tragen"]
-      heute: "wenig wert"
+      heute: "preiswert, oft auch: von geringem Wert"
       art: verschlechterung
       spur: "Man sagt noch: „Das ist recht und billig.“"
 - id: schlecht
@@ -171,7 +173,7 @@
   steckbrief:
     satz: "Klick mit der Maus."
     wandel:
-      frueher: "nur das kleine Nagetier"
+      frueher: "ein kleines Nagetier"
       falsch: ["ein Schalter für Licht", "ein Muster auf Stoff"]
       heute: "auch: ein Gerät zum Steuern am Computer"
       art: uebertragung
@@ -185,7 +187,7 @@
   steckbrief:
     satz: "Die Birne in der Lampe ist kaputt."
     wandel:
-      frueher: "nur eine Frucht"
+      frueher: "eine Frucht vom Baum"
       falsch: ["ein Gefäß für Öl", "ein Teil der Tür"]
       heute: "auch: eine Glühlampe"
       art: uebertragung
@@ -199,7 +201,7 @@
   steckbrief:
     satz: "Sie spielt auf dem Flügel."
     wandel:
-      frueher: "nur ein Körperteil zum Fliegen"
+      frueher: "ein Körperteil zum Fliegen"
       falsch: ["ein Tisch zum Schreiben", "ein Vorhang"]
       heute: "auch: ein großes Klavier"
       art: uebertragung

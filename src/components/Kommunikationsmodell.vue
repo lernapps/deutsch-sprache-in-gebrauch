@@ -17,6 +17,7 @@ const props = defineProps<{
     frage: string;
   }[];
   texte: { id: string; text: string }[];
+  nurStelle?: boolean;
   seed: number;
   checked?: boolean;
 }>();
@@ -31,14 +32,15 @@ watch(
 );
 const melde = (i: number, w: string) => {
   wahl.value[i] = w;
-  emit("answer", wahl.value[0] && wahl.value[1] ? [...wahl.value] : undefined);
+  const fertig = wahl.value[0] && (props.nurStelle || wahl.value[1]);
+  emit("answer", fertig ? wahl.value.filter(Boolean) : undefined);
 };
 const t = (schluessel: string) => text(props.texte, schluessel);
 </script>
 
 <template>
   <div class="modell">
-    <p class="frage">{{ t("modell.auftrag") }}</p>
+    <p class="frage">{{ t(nurStelle ? "modell.auftrag.stelle" : "modell.auftrag") }}</p>
     <ol class="kette">
       <li class="feld">
         <strong>{{ t("modell.stelle.sender") }}</strong>
@@ -59,7 +61,7 @@ const t = (schluessel: string) => text(props.texte, schluessel);
       v-for="(f, i) in [
         { name: t('modell.wo'), optionen: task.stellen },
         { name: t('modell.warum'), optionen: task.ursachen },
-      ]"
+      ].slice(0, nurStelle ? 1 : 2)"
       :key="`${seed}-${i}`"
       class="wahl"
     >

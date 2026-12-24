@@ -1,12 +1,12 @@
 # Texte der Komponente Kommunikationsmodell.
 - id: modell.auftrag
-  text: "Wo kippt das Gespräch, und warum?"
+  text: "Wo geht das Gespräch schief, und warum?"
 - id: modell.meint
   text: "meint:"
 - id: modell.versteht
   text: "versteht:"
 - id: modell.wo
-  text: "Wo kippt es?"
+  text: "Wo geht es schief?"
 - id: modell.warum
   text: "Woran liegt es?"
 - id: modell.stelle.sender
@@ -31,3 +31,7 @@
   text: "Lies noch einmal den Satz „{satz}“. Frag: Hat der Sender zu wenig gesagt, lässt sich die Nachricht zweifach verstehen, oder hat der Empfänger nicht aufgepasst?"
 - id: modell.falsch.ursache
   text: "Die Stelle stimmt. Überleg: Welche Frage hätte geholfen? „{frage}“"
+- id: modell.auftrag.stelle
+  text: "Wo geht das Gespräch schief?"
+- id: modell.fehlt.stelle
+  text: "Wähl zuerst eine Stelle."

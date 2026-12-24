@@ -22,6 +22,8 @@ export interface Gespraech {
 export interface Props {
   gespraeche: Gespraech[];
   texte: { id: string; text: string }[];
+  /** Nur nach der Stelle fragen (bevor die Ursachen eingeführt sind). */
+  nurStelle?: boolean;
 }
 
 export interface Task {
@@ -44,7 +46,7 @@ export function generate(seed: number, props: Props): Task {
   return {
     gespraech,
     stellen: STELLEN.map((id) => name("stelle", id)),
-    ursachen: URSACHEN.map((id) => name("ursache", id)),
+    ursachen: props.nurStelle ? [] : URSACHEN.map((id) => name("ursache", id)),
   };
 }
 
@@ -52,35 +54,37 @@ const stelleRichtig = (task: Task, a: string | undefined) => liste(task.gespraec
 const ursacheRichtig = (task: Task, a: string | undefined) => liste(task.gespraech.ursachen).includes(a ?? "");
 
 export const check = (task: Task, answer: Answer | undefined): boolean =>
-  !!answer && stelleRichtig(task, answer[0]) && ursacheRichtig(task, answer[1]);
+  !!answer && stelleRichtig(task, answer[0]) && (!task.ursachen.length || ursacheRichtig(task, answer[1]));
 
-export const solution = (task: Task): Answer => [
-  liste(task.gespraech.stellen)[0] as string,
-  liste(task.gespraech.ursachen)[0] as string,
-];
+export const solution = (task: Task): Answer => {
+  const stelle = liste(task.gespraech.stellen)[0] as string;
+  return task.ursachen.length ? [stelle, liste(task.gespraech.ursachen)[0] as string] : [stelle];
+};
 
-export const wrong = (task: Task): Answer => [
-  STELLEN.find((s) => !stelleRichtig(task, s)) as string,
-  URSACHEN.find((u) => !ursacheRichtig(task, u)) as string,
-];
+export const wrong = (task: Task): Answer => {
+  const stelle = STELLEN.find((s) => !stelleRichtig(task, s)) as string;
+  return task.ursachen.length ? [stelle, URSACHEN.find((u) => !ursacheRichtig(task, u)) as string] : [stelle];
+};
 
 export function reason(task: Task, answer: Answer, props: Props): string | undefined {
-  if (!answer[0] || !answer[1]) return text(props.texte, "modell.fehlt");
+  if (!answer[0] || (task.ursachen.length && !answer[1]))
+    return text(props.texte, task.ursachen.length ? "modell.fehlt" : "modell.fehlt.stelle");
   if (check(task, answer)) return undefined;
   const g = task.gespraech;
   const id = stelleRichtig(task, answer[0]) ? "modell.falsch.ursache" : "modell.falsch.stelle";
   return text(props.texte, id, { satz: g.satz, frage: g.frage });
 }
 
-export const unanswered = (props: Props): string => text(props.texte, "modell.fehlt");
+export const unanswered = (props: Props): string =>
+  text(props.texte, props.nurStelle ? "modell.fehlt.stelle" : "modell.fehlt");
 
 export function describe(task: Task, props: Props, _lang: string): { task: string; solution: string } {
   const g = task.gespraech;
-  const [s, u] = solution(task) as [string, string];
+  const [s, u] = solution(task) as [string, string | undefined];
   const nenn = (l: Task["stellen"], id: string) => l.find((x) => x.id === id)?.name ?? id;
   return {
-    task: `${text(props.texte, "modell.auftrag")} ${g.sender}: „${g.satz}“ ${g.sender} ${text(props.texte, "modell.meint")} ${g.meint} ${g.empfaenger} ${text(props.texte, "modell.versteht")} ${g.versteht}`,
-    solution: `${nenn(task.stellen, s)}; ${nenn(task.ursachen, u)}. ${g.frage}`,
+    task: `${text(props.texte, task.ursachen.length ? "modell.auftrag" : "modell.auftrag.stelle")} ${g.sender}: „${g.satz}“ ${g.sender} ${text(props.texte, "modell.meint")} ${g.meint} ${g.empfaenger} ${text(props.texte, "modell.versteht")} ${g.versteht}`,
+    solution: `${nenn(task.stellen, s)}${u ? `; ${nenn(task.ursachen, u)}` : ""}. ${g.frage}`,
   };
 }
 

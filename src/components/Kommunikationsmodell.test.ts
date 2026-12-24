@@ -48,3 +48,16 @@ test("Lösung richtig, jede Wahl außerhalb der erlaubten falsch mit Meldung, al
   }
   expect(ursachen.size).toBe(URSACHEN.length);
 });
+
+test("nurStelle: nur die Stelle zählt", () => {
+  const p: Props = { ...props, nurStelle: true };
+  for (let seed = 1; seed <= 200; seed++) {
+    const task = generate(seed, p);
+    expect(task.ursachen).toEqual([]);
+    expect(check(task, solution(task))).toBe(true);
+    expect(check(task, wrong(task))).toBe(false);
+    fertig(reason(task, wrong(task), p));
+    fertig(reason(task, [], p));
+    fertig(describe(task, p, "de").solution);
+  }
+});

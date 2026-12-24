@@ -68,7 +68,7 @@ blocks:
               seed: 1
       - type: matching
         id: frage-zu-ursache
-        text: Welche Frage passt zu welcher Ursache?
+        text: Welche Nachfrage passt zu welcher Äußerung?
         pairs:
           - { left: "„Treffen wir uns am üblichen Ort.“", right: "Wo ist der übliche Ort?" }
           - { left: "„Na super.“ mit Augenrollen", right: "Meinst du das ernst?" }
@@ -82,7 +82,7 @@ blocks:
           - text: "„Bring morgen die Computermaus in den Informatikraum mit.“"
             correct: true
             info: "Ding, Zeit und Ort sind genannt."
-          - text: "„Wir treffen uns am Samstag um zehn vor dem Kino.“"
+          - text: "„Wir treffen uns am Samstag um 10 Uhr vor dem Kino.“"
             correct: true
             info: "Tag, Uhrzeit und Ort stehen da."
           - text: "„Bring das Ding mit.“"

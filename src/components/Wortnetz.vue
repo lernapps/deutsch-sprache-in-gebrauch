@@ -51,6 +51,7 @@ const props = defineProps<{
         falsch: string[];
         heute: string;
         art: "erweiterung" | "verengung" | "verbesserung" | "verschlechterung" | "uebertragung";
+        auch?: string[];
       };
     };
   }[];

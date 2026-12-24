@@ -300,19 +300,19 @@
     herkunft:
       art: erbwort
       sprache: keine
-      spur: „Auge“ ist germanisch und stammt von einem uralten Wort für „sehen“. Englisch „eye“ und gotisch „augo“
+      spur: „Auge“ ist germanisch. Englisch „eye“ und gotisch „augo“
         sind ähnlich.
       merkmal: „Auge“ wird vorn betont, Mehrzahl „die Augen“.
-- id: baum
+- id: fuss
   kern:
-    wort: Baum
+    wort: Fuß
     art: nomen
     artikel: der
   nachbarn: []
   steckbrief:
-    satz: Der Baum verliert Blätter.
+    satz: Mein Fuß tut weh.
     herkunft:
       art: erbwort
       sprache: keine
-      spur: „Baum“ ist germanisch. Niederländisch „boom“ sieht ähnlich aus, Englisch „beam“ heißt heute „Balken“.
-      merkmal: „Baum“ ist einsilbig, Mehrzahl „die Bäume“.
+      spur: „Fuß“ ist germanisch. Englisch „foot“ und lateinisch „pes“ gehen auf dieselbe uralte Wurzel zurück.
+      merkmal: „Fuß“ ist einsilbig, Mehrzahl „die Füße“.

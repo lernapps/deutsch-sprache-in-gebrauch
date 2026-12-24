@@ -12,10 +12,10 @@ blocks:
     blocks:
       - type: text
         text: |
-          Am Morgen sagst du zu einer Freundin „Hey!“. Zum Schulleiter sagst du etwas anderes. Rate:
+          Am Morgen sagst du zu einer Freundin „Hey!“. Zur Schulleiterin sagst du etwas anderes. Wie nah oder fern, kennst du aus „Nähe und Distanz“. Rate:
       - type: single-choice
         id: anrede-raten
-        text: Was passt, wenn du der Schulleiterin auf dem Flur begegnest?
+        text: Welches Sprachregister passt, wenn du der Schulleiterin auf dem Flur begegnest?
         options:
           - text: "„Na, alles fit?“"
             correct: false

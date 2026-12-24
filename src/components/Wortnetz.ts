@@ -58,6 +58,8 @@ export interface Steckbrief {
     falsch: string[];
     heute: string;
     art: "erweiterung" | "verengung" | "verbesserung" | "verschlechterung" | "uebertragung";
+    /** Weitere vertretbare Arten, die ebenfalls zählen. */
+    auch?: string[];
   };
 }
 export interface Netz {
@@ -120,6 +122,7 @@ export interface Task {
   beispiel?: string | undefined;
   merkmal?: string | undefined;
   heute?: string | undefined;
+  auch?: string[] | undefined;
 }
 export interface Feld {
   id: string;
@@ -403,6 +406,10 @@ const SPRACHEN = ["keine", "latein", "franzoesisch", "englisch"];
 const WANDEL = ["erweiterung", "verengung", "verbesserung", "verschlechterung", "uebertragung"];
 
 /** Ein Wort, zwei Felder: `herkunft` (Gruppe und Sprache) oder `wandel` (frühere Bedeutung und Art). */
+/** Ob der Wert im Feld zählt; beim Wandel auch eine weitere vertretbare Art. */
+const passt = (task: Task, i: number, wert: string | undefined) =>
+  wert === task.richtig?.[i] || (task.felder?.[i]?.id === "art" && !!task.auch?.includes(wert ?? ""));
+
 const steckbrief: Modus = {
   generate(z, p) {
     const feld = p.feld ?? "herkunft";
@@ -443,6 +450,7 @@ const steckbrief: Modus = {
       ...grund,
       spur: w.spur,
       heute: w.heute,
+      auch: w.auch,
       felder: [
         {
           id: "frueher",
@@ -455,7 +463,7 @@ const steckbrief: Modus = {
     });
   },
   check: (task, answer) =>
-    answer.length === (task.richtig?.length ?? 0) && (task.richtig ?? []).every((r, i) => answer[i] === r),
+    answer.length === (task.richtig?.length ?? 0) && (task.richtig ?? []).every((_, i) => passt(task, i, answer[i])),
   solution: (task) => [...(task.richtig ?? [])],
   wrong(task) {
     const falsch = steckbrief.solution(task);
@@ -466,7 +474,7 @@ const steckbrief: Modus = {
   reason(task, answer, p) {
     const felder = task.felder ?? [];
     if (felder.some((_, i) => !answer[i])) return text(p.texte, "netz.steckbrief.fehlt");
-    const i = felder.findIndex((_, k) => answer[k] !== task.richtig?.[k]);
+    const i = felder.findIndex((_, k) => !passt(task, k, answer[k]));
     const f = felder[i];
     if (!f) return undefined;
     const werte = { wort: task.kern.wort, merkmal: task.merkmal ?? "" };

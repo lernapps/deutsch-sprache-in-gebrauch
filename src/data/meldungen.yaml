@@ -4,7 +4,7 @@
 - id: netz.steckbrief.auftrag.wandel
   text: Fülle die Zeitleiste für „{wort}“ aus.
 - id: netz.steckbrief.spur
-  text: "Spur:"
+  text: "Spur aus dem Wörterbuch:"
 - id: netz.steckbrief.frueher
   text: "früher:"
 - id: netz.steckbrief.heute

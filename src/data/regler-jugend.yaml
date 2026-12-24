@@ -21,12 +21,12 @@
   zuRechts: "-"
 - botschaft: pause
   stufe: 3
-  text: "Kommst du mit, um dich auszuruhen? Wir treffen uns."
+  text: "Kommst du mit? Wir wollen uns ein bisschen ausruhen."
   zuLinks: "-"
   zuRechts: "klare Wörter"
 - botschaft: pause
   stufe: 5
-  text: "Möchtest du dich mit uns zu einer Erholungspause treffen?"
+  text: "Darf ich dich einladen, mit uns eine Erholungspause einzulegen?"
   zuLinks: "-"
   zuRechts: "„Erholungspause“"
 - botschaft: aufgabe

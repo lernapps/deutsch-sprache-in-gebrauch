@@ -4,7 +4,7 @@ strand: deutsch/sprache
 title: Sprache in Gebrauch
 intro: |
   Woher kommen deine Wörter, und wie ändern sie sich? Wann sagst du „Hey, alles klar?“ und wann „Guten Morgen“?
-  Du füllst **Steckbriefe** zu Wörtern aus, schiebst Sätze auf einem **Regler** zwischen Nähe und Distanz und
+  Du füllst **Steckbriefe** zu Wörtern aus, stellst auf einem **Regler** von 1 bis 5 ein, wie nah oder fern Sätze sind, und
   schaust, wie **Missverständnisse** entstehen.
 languages: [de]
 chapters: [herkunft, wandel, naehe, jugend, register, missverstaendnis]

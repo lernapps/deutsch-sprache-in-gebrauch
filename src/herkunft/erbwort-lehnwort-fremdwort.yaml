@@ -26,10 +26,10 @@ blocks:
             info: "„Küche“ kommt von lateinisch „coquina“."
           - text: Herz
             correct: false
-            info: "„Herz“ sieht lateinisch „cor“ nicht sehr ähnlich und wurde nicht von dort geholt: Die beiden sind nur sehr ferne Verwandte."
+            info: "„Herz“ ist mit dem lateinischen „cor“ nur verwandt, nicht von dort geliehen."
           - text: Mutter
             correct: false
-            info: "„Mutter“ ähnelt lateinisch „mater“, ist aber nur verwandt, nicht geliehen."
+            info: "„Mutter“ ähnelt dem lateinischen „mater“, ist aber nur verwandt, nicht geliehen."
           - text: Sonne
             correct: false
             info: "„Sonne“ ist germanisch und hat keine lateinische Vorlage."
@@ -40,7 +40,7 @@ blocks:
     blocks:
       - type: definition
         term: Erbwort
-        explanation: "Ein Erbwort ist geerbt: Keine andere Sprache hat es geliefert. Es stammt von den germanischen Vorfahren des Deutschen und ist sehr alt, zum Beispiel „Vater“, „Hand“, „Haus“."
+        explanation: "Ein Erbwort ist geerbt: Keine andere Sprache hat es geliefert. Es stammt von den Germanen, den Vorfahren der Deutschen, und ist sehr alt, zum Beispiel „Vater“, „Hand“, „Haus“."
       - type: definition
         term: Lehnwort
         explanation: "Ein Lehnwort ist geliehen: Es kam aus einer anderen Sprache und hat sich angepasst, sodass man ihm nichts Fremdes mehr anmerkt."
@@ -52,7 +52,7 @@ blocks:
         header: ["Wort", "Was du heute merkst"]
         rows:
           - ["Haus (geerbt)", "nichts Fremdes"]
-          - ["Mauer (lat. „murus“)", "nichts, es hat sich angepasst"]
+          - ["Mauer (lateinisch „murus“)", "nichts, es hat sich angepasst"]
           - ["Restaurant (französisch)", "die Aussprache ist fremd geblieben"]
       - type: note
         title: "Probe: Ist es noch fremd?"
@@ -63,7 +63,7 @@ blocks:
 
               - **Sprich es:** Liegt die Betonung vorn wie bei deutschen Wörtern? Klingt jeder Laut deutsch?
               - **Schreib es:** Passt die Schreibung zu den deutschen Regeln?
-              - **Verändere es:** Bildet es die Mehrzahl wie ein deutsches Wort („Mauern“)?
+              - **Verändere es:** Bildet es die Mehrzahl wie ein deutsches Wort („Mauern“)? (Das ist nur ein Hinweis.)
               - **Schau auf das Ende:** „-tion“ und „-ität“ bleiben fremd.
 
               Alles deutsch: Lehnwort. Etwas bleibt fremd: Fremdwort.
@@ -80,7 +80,7 @@ blocks:
     blocks:
       - type: multiple-choice
         id: lehnwoerter-finden
-        text: Welche dieser Wörter sind Lehnwörter?
+        text: "Welche dieser Wörter sind Lehnwörter? Aus dem Wörterbuch: „Tisch“ kommt von lateinisch „discus“, „Information“ von lateinisch „informare“, „Straße“ von lateinisch „strata“. „Stern“ ist germanisch."
         options:
           - text: Tisch
             correct: true

@@ -80,7 +80,7 @@ test("steckbrief wandel: Lösung richtig, jede andere Wahl falsch mit Meldung, a
     stellen.add(task.felder?.[0]?.optionen.findIndex((o) => o.id === frueher) ?? -1);
     for (const o of task.felder?.[0]?.optionen ?? [])
       for (const a of ARTEN) {
-        const richtig = o.id === frueher && a === art;
+        const richtig = o.id === frueher && (a === art || !!task.auch?.includes(a));
         expect(check(task, [o.id, a])).toBe(richtig);
         if (!richtig) fertig(reason(task, [o.id, a], wandel));
       }

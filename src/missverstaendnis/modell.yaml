@@ -56,30 +56,43 @@ blocks:
     blocks:
       - type: matching
         id: rollen
-        text: "„Lea schreibt an Ben: ‚Der Film beginnt um sieben.‘“ Ordne zu."
+        text: "Jonas fragt zurück: „Meinen Sie die Computermaus?“ Wer ist jetzt was?"
         pairs:
-          - { left: "Lea", right: "Sender" }
-          - { left: "„Der Film beginnt um sieben.“", right: "Nachricht" }
-          - { left: "Ben", right: "Empfänger" }
-        explanation: "Wer spricht, ist Sender, das Gesagte die Nachricht, wer liest, Empfänger."
+          - { left: "Jonas", right: "Sender" }
+          - { left: "„Meinen Sie die Computermaus?“", right: "Nachricht" }
+          - { left: "die Lehrerin", right: "Empfänger" }
+        explanation: "Wer gerade spricht, ist Sender. Im Gespräch wechseln die Rollen."
       - type: vue-component
         id: modell-stellen
         component: Kommunikationsmodell
         props:
           gespraeche: { data: gespraeche }
           texte: { data: modell-texte }
+          nurStelle: true
         examples:
           accepted:
-            - answer: ["nachricht", "ton"]
+            - answer: ["nachricht"]
               seed: 1
           rejected:
-            - answer: ["sender", "zuhoeren"]
+            - answer: ["empfaenger"]
               seed: 1
-      - type: true-false
+      - type: single-choice
         id: schuld
-        text: "Bei einem Missverständnis ist immer der Empfänger schuld."
-        answer: false
-        explanation: "Auch der Sender kann etwas weglassen, und manche Wörter sind mehrdeutig."
+        text: "Mia sagt: „Beim Missverständnis mit der Maus ist allein Jonas schuld.“ Was spricht dagegen?"
+        options:
+          - text: "Jonas hätte gar nicht zuhören dürfen."
+            correct: false
+            info: "Zuhören ist richtig."
+          - text: "Das Wort „Maus“ hat zwei Bedeutungen, und die Lehrerin hat nicht gesagt, welche."
+            correct: true
+            info: "Auch Sender und Nachricht können der Grund sein."
+          - text: "Die Lehrerin ist immer schuld, weil sie spricht."
+            correct: false
+            info: "Auch das wäre zu einfach."
+          - text: "Eine Maus kann nicht in die Schule."
+            correct: false
+            info: "Das erklärt das Missverständnis nicht."
+        explanation: "Ein Missverständnis hat selten nur eine Ursache bei einer Person."
       - type: single-choice
         id: nachfragen
         text: "Der Vater sagt: „Hol bitte Brot.“ Welche Nachfrage verhindert am ehesten ein Missverständnis?"

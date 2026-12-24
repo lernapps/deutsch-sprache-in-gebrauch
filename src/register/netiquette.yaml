@@ -44,9 +44,9 @@ blocks:
           - ["Grüße und bitte höflich", "Dein Gegenüber ist ein Mensch."]
           - ["Schreib nicht alles groß", "Das wirkt wie Schreien."]
           - ["Kritisiere die Sache", "Beleidigen verletzt."]
-          - ["Lies vor dem Senden", "Gelöschtes kann gespeichert sein."]
+          - ["Lies vor dem Senden", "Gesendetes lässt sich oft nicht zurückholen."]
       - type: note
-        title: "Merke: Auch im Netz gilt es"
+        title: "Merke: Höflich auch im Netz"
         blocks:
           - type: text
             text: |
@@ -59,7 +59,7 @@ blocks:
         id: regel-beitrag
         text: Welche Regel wird im Beitrag verletzt?
         pairs:
-          - { left: "„ICH BRAUCHE DAS SOFORT!!!“", right: "nicht alles groß schreiben" }
+          - { left: "„HALLO, KANN MIR BITTE JEMAND HELFEN???“", right: "nicht alles groß schreiben" }
           - { left: "„Wer das nicht kapiert, ist echt zu dumm.“", right: "die Sache kritisieren, nicht die Person" }
           - { left: "„Schick mir die Lösung.“", right: "grüßen und bitten" }
         explanation: "Ein Beitrag kann mehrere Regeln verletzen; hier zählt die deutlichste."
@@ -81,17 +81,29 @@ blocks:
             correct: false
             info: "Alles groß und drängend."
         explanation: "Freundlich und klar geht auch mit Kritik."
-      - type: true-false
-        id: netz-anders
-        text: "Im Netz gelten die Regeln der Höflichkeit nicht."
-        answer: false
-        explanation: "Auch hinter einer Nachricht steht ein Mensch."
+      - type: single-choice
+        id: grenzfall
+        text: "Im Forum schreibt jemand nur: „Falsch. Rechne nochmal.“ Was stimmt?"
+        options:
+          - text: "Alles gut, denn es kommt kein Schimpfwort vor."
+            correct: false
+            info: "Höflichkeit ist mehr als keine Schimpfwörter."
+          - text: "Es greift die Sache an, aber ohne Gruß und Grund wirkt es schroff."
+            correct: true
+            info: "Die Person wird nicht beleidigt, hilfreich ist es trotzdem kaum."
+          - text: "Es ist eine Beleidigung der Person."
+            correct: false
+            info: "Über die Person steht dort nichts."
+          - text: "Es ist zu förmlich für ein Forum."
+            correct: false
+            info: "Förmlich wäre das Gegenteil: Anrede und ganze Sätze."
+        explanation: "Besser: „Hallo, ich komme auf ein anderes Ergebnis, weil …“"
       - type: ordering
         id: beitrag-bauen
         text: "Bau aus den Teilen einen freundlichen Forenbeitrag."
         items:
           - "„Hallo zusammen,“"
-          - "„ich habe eine Frage zur dritten Aufgabe.“"
+          - "„Ich habe eine Frage zur dritten Aufgabe.“"
           - "„Ich verstehe den zweiten Schritt nicht. Kann mir jemand helfen?“"
           - "„Danke und viele Grüße!“"
         explanation: "Gruß, Anliegen, Problem, Dank."

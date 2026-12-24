@@ -29,7 +29,7 @@ blocks:
           - text: laut und fern
             correct: true
             info: "Sie wird gesprochen, klingt aber wie ein Bericht."
-        explanation: "Laut kann fern sein. So ein Fall heißt Kreuzfall."
+        explanation: "Laut kann fern sein. Passen Medium und Haltung so über Kreuz, heißt das Kreuzfall."
   - type: section
     id: regel
     title: Umschreiben
@@ -51,21 +51,24 @@ blocks:
     title: Übung
     blocks:
       - type: vue-component
-        id: regler-einordnen
+        id: regler-umschalten
         component: Regler
         props:
-          modus: einordnen
+          modus: fassung
           polpaar: naehe-distanz
           polpaare: { data: regler-polpaare }
           fassungen: { data: regler-naehe }
           texte: { data: regler-texte }
-          anzahl: 4
+          situationen:
+            - { text: "Du sagst es deinem besten Freund.", stufe: 1 }
+            - { text: "Du sagst es jemandem, den du kaum kennst.", stufe: 3 }
+            - { text: "Du schreibst oder sagst es ganz förmlich.", stufe: 5 }
         examples:
           accepted:
-            - answer: { werte: [5, 1, 4, 2] }
+            - answer: { werte: [1] }
               seed: 1
           rejected:
-            - answer: { werte: [3, 3, 3, 3] }
+            - answer: { werte: [-1] }
               seed: 1
       - type: single-choice
         id: geschraubt
@@ -73,7 +76,7 @@ blocks:
         options:
           - text: "„Hiermit erlaube ich mir, Ihnen höflichst die ergebene Mitteilung zu unterbreiten, dass meinerseits eine Verhinderung vorliegt.“"
             correct: false
-            info: "Viel zu geschraubt: Höflich heißt nicht möglichst lang."
+            info: "Viel zu geschraubt, also gekünstelt und umständlich."
           - text: "„hey, bin raus 😅“"
             correct: false
             info: "Zu nah für eine Lehrerin."
@@ -121,4 +124,4 @@ blocks:
         solution: |
           An den Trainer: „Hallo Herr Kaya, mein Fahrrad ist kaputt, deshalb komme ich später. Entschuldigung.“
           An die Freundin: „hey, rad kaputt, komm später 🙈“. Geändert habe ich die Anrede („Hallo Herr Kaya“), weil er
-          kein Freund ist, und die volle Form „ich komme“, weil eine Nachricht an ihn förmlicher sein soll.
+          kein Freund ist, und die volle Form „komme“, weil eine Nachricht an ihn förmlicher sein soll.

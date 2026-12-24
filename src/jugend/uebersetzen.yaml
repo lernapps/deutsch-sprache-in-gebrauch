@@ -68,9 +68,9 @@ blocks:
           fassungen: { data: regler-jugend }
           texte: { data: regler-texte }
           situationen:
-            - { text: "Du erzählst es deinem besten Freund.", stufe: 1 }
-            - { text: "Du erzählst es deiner Lehrerin im Gespräch.", stufe: 3 }
-            - { text: "Du schreibst einen Bericht für die Schulleitung.", stufe: 5 }
+            - { text: "Du sprichst mit deinem besten Freund.", stufe: 1 }
+            - { text: "Du sprichst im Unterricht mit deiner Lehrerin, ganz normal und verständlich.", stufe: 3 }
+            - { text: "Du sprichst bei einer Feier sehr förmlich vor fremden Erwachsenen.", stufe: 5 }
         examples:
           accepted:
             - answer: { werte: [1] }
@@ -80,20 +80,20 @@ blocks:
               seed: 1
       - type: single-choice
         id: rueckweg
-        text: "In eurer Gruppe: Wie sagst du „Das Konzert war sehr gut“?"
+        text: "Welche Fassung von „Das Konzert war sehr gut“ zeigt Gruppensprache?"
         options:
+          - text: "Das Konzert war übelst nice."
+            correct: true
+            info: "Verstärker und ein englisches Wort: typisch Gruppe."
           - text: "Die Veranstaltung verlief überaus angenehm."
             correct: false
             info: "Sehr förmlich, das klingt nach Bericht."
-          - text: "Das Konzert war gut."
+          - text: "Das Konzert war sehr gut."
             correct: false
             info: "Verständlich, aber Standardsprache, ohne Gruppenzeichen."
           - text: "Ich habe dem Konzert beigewohnt."
             correct: false
             info: "Sehr förmlich und sagt nicht, wie es war."
-          - text: "Das Konzert war übelst nice."
-            correct: true
-            info: "Verstärker und ein englisches Wort: typisch Gruppe."
         explanation: "Die Gruppensprache verstärkt gern und nimmt Wörter, die die Gruppe kennt."
   - type: section
     id: offen

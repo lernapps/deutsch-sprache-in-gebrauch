@@ -104,8 +104,20 @@ blocks:
             correct: false
             info: "Nah, aber laut, nicht geschrieben."
         explanation: "Beide Fragen zählen: Schrift und nah."
-      - type: true-false
-        id: rede-nah
-        text: "Alles, was man laut sagt, ist nah."
-        answer: false
-        explanation: "Eine Nachricht im Radio oder eine Rede ist laut, aber fern."
+      - type: single-choice
+        id: radio-wird-nachricht
+        text: "Du gibst die Meldung „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uhr“ als Sprachnachricht an deine Freundin weiter. Was ändert sich am wahrscheinlichsten?"
+        options:
+          - text: "Sie bleibt laut, wird aber nah: „Du, das fängt um sechs an.“"
+            correct: true
+            info: "Das Medium bleibt laut, die Haltung wird nah."
+          - text: "Sie wird Schrift und bleibt fern."
+            correct: false
+            info: "Eine Sprachnachricht hört man, sie ist laut."
+          - text: "Nichts, weil beides laut ist."
+            correct: false
+            info: "Gleiches Medium heißt nicht gleiche Haltung."
+          - text: "Sie wird noch förmlicher, weil sie aufgenommen wird."
+            correct: false
+            info: "Mit einer Freundin redet man locker."
+        explanation: "Medium und Haltung ändern sich unabhängig voneinander."

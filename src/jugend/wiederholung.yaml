@@ -9,8 +9,8 @@ blocks:
   - type: text
     text: |
       **Standardsprache und Bildungssprache:** Ich kann Standardsprache und Bildungssprache unterscheiden und die
-      passende wählen. Standardsprache verstehen alle: „Es regnet.“ Bildungssprache ist genauer: „Es herrscht
-      Niederschlag.“
+      passende wählen. Standardsprache verstehen alle: „Es regnet.“ Bildungssprache ist genauer: „Es fallen
+      Niederschläge.“
   - type: self-test
     question: Welcher Satz ist in Standardsprache?
     options:

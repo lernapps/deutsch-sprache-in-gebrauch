@@ -19,7 +19,7 @@
 - id: "ohne-merkmal"
   text: "Schau auf „{text}“: Darin fehlt ein deutliches Merkmal für „{gegenpol}“ und auch für „{pol}“."
 - id: "gesucht-anders"
-  text: "Gesucht ist eine andere Stufe."
+  text: "Gesucht ist eine andere Fassung."
 - id: "reihe"
   text: "„{davor}“ steht vor „{danach}“. Frag dich: Welches der beiden ist näher an „{links}“?"
 - id: "vergleich"

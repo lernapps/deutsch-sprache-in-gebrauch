@@ -13,7 +13,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Früher und heute kannst du vergleichen. Was sich verändert, sagt dir die Art des Wandels. Rate zuerst:
+          Vergleichst du früher und heute, siehst du, was sich geändert hat. Dafür gibt es fünf Arten. Rate zuerst:
       - type: single-choice
         id: minister-raten
         text: "„Minister“ hieß früher „Diener“, heute ist es jemand in der Regierung. Wie klingt das Wort heute?"
@@ -33,14 +33,14 @@ blocks:
         explanation: "Wenn ein Wort angesehener klingt als früher, nennt man das Verbesserung."
   - type: section
     id: regel
-    title: Fünf Fragen
+    title: Fünf Arten
     blocks:
       - type: definition
         term: Erweiterung
         explanation: "Das Wort meint heute mehr als früher. „fertig“: früher „bereit zur Fahrt“, heute bei allem, was bereit oder zu Ende ist."
       - type: definition
         term: Verengung
-        explanation: "Das Wort meint heute weniger als früher. „Mut“: früher jede Stimmung, heute nur Kühnheit."
+        explanation: "Das Wort meint heute weniger als früher. „Mut“: früher jede Stimmung, heute nur Tapferkeit."
       - type: single-choice
         id: welche-frage
         text: "Du willst wissen, ob ein Wandel eine Verengung ist. Welche Frage stellst du?"
@@ -63,7 +63,7 @@ blocks:
         explanation: "Das Wort klingt heute angesehener. „Minister“: früher Diener, heute Regierungsmitglied."
       - type: definition
         term: Verschlechterung
-        explanation: "Das Wort klingt heute geringer. „Knecht“: früher auch Held, heute Diener oder Unfreier."
+        explanation: "Das Wort klingt heute geringer. „Knecht“: früher auch Held, heute nur Diener."
       - type: definition
         term: Übertragung
         explanation: "Wegen einer Ähnlichkeit bekommt ein Wort etwas Neues zu meinen. „Kopf“: früher „Becher“, heute das Haupt, wegen der Form."
