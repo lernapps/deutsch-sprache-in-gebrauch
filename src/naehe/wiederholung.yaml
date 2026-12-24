@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Gesprochene und geschriebene Sprache sehen verschieden aus.
+recap: [deutsch/muendlich-und-schriftlich]
+scope: Wiederholt wird, woran man gesprochene und geschriebene Sprache erkennt.
+recapTitles:
+  deutsch/muendlich-und-schriftlich: Gesprochen und geschrieben
+blocks:
+  - type: text
+    text: |
+      **Gesprochen und geschrieben:** Ich kann Unterschiede zwischen gesprochener und geschriebener Sprache erkennen.
+      Beispiel: Beim Reden sagt man „Ähm, also, ich komm gleich“, beim Schreiben eher „Ich komme gleich.“
+  - type: self-test
+    question: Welcher Satz klingt am meisten nach Reden?
+    options:
+      - text: „Na ja, weißt du, das war echt blöd.“
+        correct: true
+        info: „Na ja“ und „weißt du“ hört man vor allem beim Reden.
+      - text: „Das Ergebnis war enttäuschend.“
+        correct: false
+        info: Ein klarer, kurzer Satz, wie man ihn schreibt.
+      - text: „Der Vorfall wurde gemeldet.“
+        correct: false
+        info: Das klingt wie ein Bericht.
+      - text: "„Die Sitzung wird eröffnet.“"
+        correct: false
+        info: "Das sagt man förmlich bei einem Treffen."

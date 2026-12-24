@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Gesprochen und geschrieben, Standard- und Bildungssprache.
+recap: [deutsch/standard-und-bildungssprache, deutsch/muendlich-und-schriftlich]
+scope: Wiederholt wird der Unterschied zwischen Standardsprache und Bildungssprache und zwischen Gesprochenem und Geschriebenem.
+recapTitles:
+  deutsch/standard-und-bildungssprache: Standard- und Bildungssprache
+  deutsch/muendlich-und-schriftlich: Gesprochen und geschrieben
+blocks:
+  - type: text
+    text: |
+      **Standard- und Bildungssprache:** Ich kann beides unterscheiden. „Die Pflanze braucht Licht“ ist
+      Standardsprache, „Pflanzen betreiben Photosynthese“ ist Bildungssprache.
+  - type: text
+    text: |
+      **Gesprochene und geschriebene Sprache:** Ich kann Merkmale gesprochener und geschriebener Sprache unterscheiden. „Na ja, also …“ hört man beim Reden, ganze
+      Sätze liest man eher.
+  - type: self-test
+    question: Welcher Satz passt in ein Sachbuch?
+    options:
+      - text: „Bienen sammeln Nektar und bestäuben dabei Blüten.“
+        correct: true
+        info: Klar, genau und für alle lesbar.
+      - text: „Bienen, die sind voll fleißig, ey.“
+        correct: false
+        info: Das klingt nach Reden in der Gruppe.
+      - text: „Na, die Biene halt, du weißt schon.“
+        correct: false
+        info: Das sagt man im Gespräch, nicht im Sachbuch.
+      - text: "„Boah, Bienen, mega!“"
+        correct: false
+        info: "Das ist ein Ausruf in der Gruppe."

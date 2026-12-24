@@ -1,0 +1,12 @@
+# K-13, Polpaare dieser App.
+- id: "naehe-distanz"
+  links: "Nähe"
+  rechts: "Distanz"
+  linksSatz: "So redest oder schreibst du mit Vertrauten."
+  rechtsSatz: "So ist es förmlich, für Fremde oder Ämter."
+- id: "jugend-standard"
+  links: "Jugendsprache"
+  rechts: "sehr förmlich"
+  mitte: "Standardsprache"
+  linksSatz: "So redet man in der Gruppe."
+  rechtsSatz: "So steht es in einem Amtsschreiben."

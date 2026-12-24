@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Standardsprache und Bildungssprache.
+recap: [deutsch/standard-und-bildungssprache]
+scope: Wiederholt wird, dass Standardsprache alle verstehen und Bildungssprache genauer und förmlicher ist.
+recapTitles:
+  deutsch/standard-und-bildungssprache: Standard- und Bildungssprache
+blocks:
+  - type: text
+    text: |
+      **Standardsprache und Bildungssprache:** Ich kann Standardsprache und Bildungssprache unterscheiden und die
+      passende wählen. Standardsprache verstehen alle: „Es regnet.“ Bildungssprache ist genauer: „Es fallen
+      Niederschläge.“
+  - type: self-test
+    question: Welcher Satz ist in Standardsprache?
+    options:
+      - text: „Ich habe die Hausaufgabe nicht verstanden.“
+        correct: true
+        info: Klare Wörter, die alle verstehen.
+      - text: „Ich check die HA null.“
+        correct: false
+        info: Das ist eine lockere Gruppensprache.
+      - text: „Die Aufgabenstellung entzog sich meinem Verständnis.“
+        correct: false
+        info: Das ist sehr förmliche Bildungssprache.
+      - text: "„Niederschlag ist zu verzeichnen.“"
+        correct: false
+        info: "Das ist sehr förmliche Bildungssprache."

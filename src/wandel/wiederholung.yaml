@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Ein Wort kann mehrere Bedeutungen haben.
+recap: [deutsch/mehrdeutige-woerter]
+scope: Wiederholt wird, dass ein Wort mehrere Bedeutungen haben kann und der Satz zeigt, welche gemeint ist.
+recapTitles:
+  deutsch/mehrdeutige-woerter: Mehrdeutige Wörter
+blocks:
+  - type: text
+    text: |
+      **Mehrdeutige Wörter:** Ich kann erklären, dass ein Wort mehrere Bedeutungen haben kann, und am Satz erkennen,
+      welche gemeint ist. Beispiel: Auf der „Bank“ im Park sitzt man, bei der „Bank“ holt man Geld.
+  - type: self-test
+    question: "„Das Schloss klemmt.“ Was ist gemeint?"
+    options:
+      - text: der Verschluss an einer Tür
+        correct: true
+        info: Ein Verschluss kann klemmen.
+      - text: ein großes Gebäude für Könige
+        correct: false
+        info: Ein Gebäude klemmt nicht.
+      - text: ein Schlüsselbund
+        correct: false
+        info: Das heißt nicht „Schloss“.
+      - text: "das Ende eines Briefes"
+        correct: false
+        info: "Das heißt „Schluss“, nicht „Schloss“."

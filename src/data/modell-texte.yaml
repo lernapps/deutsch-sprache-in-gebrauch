@@ -1,0 +1,37 @@
+# Texte der Komponente Kommunikationsmodell.
+- id: modell.auftrag
+  text: "Wo geht das Gespräch schief, und warum?"
+- id: modell.meint
+  text: "meint:"
+- id: modell.versteht
+  text: "versteht:"
+- id: modell.wo
+  text: "Wo geht es schief?"
+- id: modell.warum
+  text: "Woran liegt es?"
+- id: modell.stelle.sender
+  text: "Sender"
+- id: modell.stelle.nachricht
+  text: "Nachricht"
+- id: modell.stelle.empfaenger
+  text: "Empfänger"
+- id: modell.ursache.mehrdeutig
+  text: "ein mehrdeutiges Wort"
+- id: modell.ursache.vorwissen
+  text: "fehlendes Vorwissen"
+- id: modell.ursache.ton
+  text: "Ton oder Körpersprache"
+- id: modell.ursache.unvollstaendig
+  text: "die Nachricht ist unvollständig"
+- id: modell.ursache.zuhoeren
+  text: "nicht richtig zugehört"
+- id: modell.fehlt
+  text: "Wähl zuerst eine Stelle und eine Ursache."
+- id: modell.falsch.stelle
+  text: "Lies noch einmal den Satz „{satz}“. Frag: Hat der Sender zu wenig gesagt, lässt sich die Nachricht zweifach verstehen, oder hat der Empfänger nicht aufgepasst?"
+- id: modell.falsch.ursache
+  text: "Die Stelle stimmt. Überleg: Welche Frage hätte geholfen? „{frage}“"
+- id: modell.auftrag.stelle
+  text: "Wo geht das Gespräch schief?"
+- id: modell.fehlt.stelle
+  text: "Wähl zuerst eine Stelle."

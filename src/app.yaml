@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: deutsch/sprache
+title: Sprache in Gebrauch
+intro: |
+  Woher kommen deine Wörter, und wie ändern sie sich? Wann sagst du „Hey, alles klar?“ und wann „Guten Morgen“?
+  Du füllst **Steckbriefe** zu Wörtern aus, stellst auf einem **Regler** von 1 bis 5 ein, wie nah oder fern Sätze sind, und
+  schaust, wie **Missverständnisse** entstehen.
+languages: [de]
+chapters: [herkunft, wandel, naehe, jugend, register, missverstaendnis]
+scope:
+  text: |
+    Die App übt Herkunft und Bedeutungswandel von Wörtern, Nähe- und Distanzsprache, Jugendsprache, die Wahl des
+    passenden Sprachregisters, Netiquette und ein einfaches Kommunikationsmodell mit Sender, Nachricht, Empfänger.
+  out:
+    - Rechtschreibung von Fremdwörtern
+    - Dialekt und Sprachwandel als Ganzes
+    - Sach- und Beziehungsebene
+    - Datenschutz und Sicherheit im Netz
+    - Aufbau von Briefen und E-Mails
+tutor:
+  rules: |
+    Hilf dem Kind, die Probe selbst zu machen (Spur lesen, Wort laut sprechen), statt die Antwort zu nennen.

@@ -1,0 +1,132 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Laut oder Schrift, nah oder fern
+description: Medium und Haltung sind zwei verschiedene Dinge.
+competencies: [naehe-und-distanzsprache]
+scope: |
+  Zwei Fragen muss man trennen: Ist es laut oder in Schrift (Medium)? Klingt es nah oder fern (Haltung)? Nah heißt:
+  wie zu Vertrauten, locker, kurz. Fern heißt: förmlich, wie zu Fremden oder Ämtern. Fachwörter dafür sind
+  Nähesprache und Distanzsprache.
+blocks:
+  - type: section
+    id: einstieg
+    title: Geschrieben, aber wie?
+    blocks:
+      - type: text
+        text: |
+          Du tippst im Chat: „bin gleich da 🙈“. Du schreibst, und doch klingt es wie Reden. Rate, woran das liegt:
+      - type: single-choice
+        id: chat-raten
+        text: Warum klingt die Chatnachricht wie Reden?
+        options:
+          - text: Weil man im Chat gar keine richtigen Buchstaben benutzt.
+            correct: false
+            info: "Die Nachricht besteht aus Buchstaben, sie ist geschrieben."
+          - text: Weil alle Chats laut vorgelesen werden.
+            correct: false
+            info: "Gelesen wird sie meist still."
+          - text: Weil man so schreibt, wie man mit Vertrauten redet.
+            correct: true
+            info: "Locker, kurz, mit Scherz: so redet man, wenn man sich nahe ist."
+          - text: Weil Schrift immer lockerer ist als Reden.
+            correct: false
+            info: "Ein Brief an ein Amt ist Schrift und sehr förmlich."
+        explanation: "Das Medium ist Schrift, die Haltung ist nah. Das sind zwei verschiedene Fragen."
+  - type: section
+    id: regel
+    title: Zwei Fragen
+    blocks:
+      - type: definition
+        term: Medium
+        explanation: "Die Frage: Kommt es **laut** (gesprochen, gehört) oder in **Schrift** (getippt, gedruckt)?"
+      - type: definition
+        term: Nähe und Distanz
+        explanation: "Die Frage: Wie nah bin ich jemandem? Bei **Nähe** redet man locker, bei **Distanz** förmlich. Fachleute sagen Nähesprache und Distanzsprache."
+      - type: table
+        caption: Zeichen der Haltung
+        header: ["Nähe", "Distanz"]
+        rows:
+          - ["Scherz, Emoji", "keine Scherze"]
+          - ["„du“, „hey“", "„Sie“, Anrede"]
+          - ["Wörter fehlen", "ganze Sätze"]
+          - ["„komm“, „nich“", "„komme“, „nicht“"]
+      - type: table
+        caption: "Fünf Stufen: „Wann ist das Treffen?“"
+        header: ["Stufe", "Beispiel"]
+        rows:
+          - ["1 ganz nah", "„wann gehts los? 🤔“"]
+          - ["2", "„Sag mal, wann geht's los?“"]
+          - ["3 dazwischen", "„Weißt du, wann das Treffen anfängt?“"]
+          - ["4", "„Könnten Sie mir bitte sagen, wann es stattfindet?“"]
+          - ["5 ganz fern", "„Ich bitte um Mitteilung des Zeitpunkts.“"]
+      - type: note
+        title: "Merke: Geschrieben heißt nicht fern"
+        blocks:
+          - type: text
+            text: |
+              Ein Chat ist Schrift, oft sehr nah. Eine Rede ist laut, oft sehr fern. Frag immer beides einzeln.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: vier-felder
+        text: "Ordne zu: Medium und Haltung."
+        pairs:
+          - { left: "Ein Witz beim Pausenbrot mit Freunden", right: "laut, nah" }
+          - { left: "Eine Rede bei der Preisverleihung", right: "laut, fern" }
+          - { left: "Eine getippte Nachricht an die beste Freundin", right: "Schrift, nah" }
+          - { left: "Ein Antrag an das Rathaus", right: "Schrift, fern" }
+        explanation: "Medium und Haltung wechseln unabhängig voneinander."
+        hint: "Beantworte für jede Zeile zwei Fragen: Hört oder liest man es? Wie gut kennt man sich?"
+      - type: vue-component
+        id: regler-naehe-schalter
+        component: Regler
+        props:
+          modus: einordnen
+          polpaar: naehe-distanz
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-naehe }
+          texte: { data: regler-texte }
+          schalter: ["Laut", "Schrift"]
+          anzahl: 3
+        examples:
+          accepted:
+            - answer: { werte: [2, 5, 1], schalter: ["Laut", "Schrift", "Laut"] }
+              seed: 1
+          rejected:
+            - answer: { werte: [3, 3, 3], schalter: ["Laut", "Laut", "Laut"] }
+              seed: 1
+      - type: multiple-choice
+        id: nah-obwohl-schrift
+        text: Welche Sätze sind geschrieben und trotzdem nah?
+        options:
+          - text: "Im Chat an den Bruder: „wo bist du?? hab hunger 🍕“"
+            correct: true
+            info: "Getippt, kleine Buchstaben, Scherz-Zeichen: nah."
+          - text: "Auf einem Zettel an die Schwester: „Bin beim Sport, iss was!“"
+            correct: true
+            info: "Schrift, aber wie gesprochen."
+          - text: "Im Brief an eine Firma: „Sehr geehrte Damen und Herren, ich bitte um Auskunft.“"
+            correct: false
+            info: "Schrift und fern: Anrede, ganze Sätze."
+          - text: "Laut zum Freund: „Komm, los!“"
+            correct: false
+            info: "Nah, aber laut, nicht geschrieben."
+        explanation: "Beide Fragen zählen: Schrift und nah."
+      - type: single-choice
+        id: radio-wird-nachricht
+        text: "Du gibst die Radiomeldung „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uhr“ als Sprachnachricht an deine Freundin weiter. Was passt?"
+        options:
+          - text: "„Du, das geht um sechs los.“"
+            correct: true
+            info: "Das Medium bleibt laut, die Haltung wird nah."
+          - text: "„Nach Angaben der Stadt beginnt die Sitzung um achtzehn Uhr.“"
+            correct: false
+            info: "Das ist der Radioton, gesprochen, aber fern."
+          - text: "„Kurze Meldung: Beginn achtzehn Uhr laut Stadt.“"
+            correct: false
+            info: "So meldet es das Radio, nicht du deiner Freundin."
+          - text: "„Sehr geehrte Freundin, die Sitzung beginnt um achtzehn Uhr.“"
+            correct: false
+            info: "Eine Anrede wie im Brief passt nicht zur Freundin."
+        explanation: "Medium und Haltung ändern sich unabhängig voneinander."

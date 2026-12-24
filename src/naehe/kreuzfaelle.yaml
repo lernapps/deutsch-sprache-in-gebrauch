@@ -1,0 +1,169 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Umschalten üben
+description: Gleicher Inhalt, andere Fassung.
+competencies: [naehe-und-distanzsprache]
+scope: |
+  Derselbe Inhalt lässt sich nah oder fern sagen. Beim Umschreiben ändert man Anrede, Wortwahl und Satzbau, nicht den
+  Inhalt. Laut und Schrift, nah und fern, kommen in allen Kombinationen vor.
+blocks:
+  - type: section
+    id: einstieg
+    title: Die Nachrichten im Radio
+    blocks:
+      - type: text
+        text: |
+          Im Radio hörst du: „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uhr.“ Rate, wie nah das ist.
+      - type: single-choice
+        id: radio-raten
+        text: "Wie ist die Radionachricht?"
+        options:
+          - text: laut und nah
+            correct: false
+            info: "Sie redet nicht wie mit Freunden."
+          - text: Schrift und fern
+            correct: false
+            info: "Du hörst sie, sie ist laut."
+          - text: Schrift und nah
+            correct: false
+            info: "Weder das eine noch das andere."
+          - text: laut und fern
+            correct: true
+            info: "Sie wird gesprochen, klingt aber wie ein Bericht."
+        explanation: "Laut kann fern sein. Gehen Medium und Haltung so über Kreuz, heißt das Kreuzfall."
+  - type: section
+    id: regel
+    title: Umschreiben
+    blocks:
+      - type: text
+        text: |
+          **Nah:** „sorry, kann nicht, hab noch mathe 😩“
+
+          **Fern:** „Leider kann ich nicht kommen, weil ich noch Mathematik lernen muss.“
+      - type: note
+        title: "Merke: Der Inhalt bleibt, die Form ändert sich"
+        blocks:
+          - type: text
+            text: |
+              Ändere Anrede, Wortwahl und Satzbau. Lass den Grund und die Tatsache stehen. „Fern“ heißt nicht
+              „möglichst lang und geschraubt“, also gekünstelt und umständlich.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: regler-umschalten
+        component: Regler
+        props:
+          modus: fassung
+          polpaar: naehe-distanz
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-naehe }
+          texte: { data: regler-texte }
+          situationen:
+            - { text: "Dein bester Freund soll es erfahren.", stufe: 1, botschaften: "verspaetung absage" }
+            - {
+                text: "Jemand aus deiner Klasse, mit dem du selten sprichst, soll es erfahren.",
+                stufe: 3,
+                botschaften: "verspaetung absage",
+              }
+            - { text: "Fremde sollen es ganz förmlich erfahren.", stufe: 5, botschaften: "verspaetung absage" }
+        examples:
+          accepted:
+            - answer: { werte: [1] }
+              seed: 1
+          rejected:
+            - answer: { werte: [-1] }
+              seed: 1
+      - type: vue-component
+        id: regler-umschalten-nah
+        component: Regler
+        props:
+          modus: fassung
+          polpaar: naehe-distanz
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-naehe }
+          texte: { data: regler-texte }
+          nah: true
+          situationen:
+            - { text: "Jemand aus deiner Familie soll es erfahren.", stufe: 2, botschaften: "verspaetung absage" }
+            - { text: "Eine Lehrkraft soll es höflich erfahren.", stufe: 4, botschaften: "verspaetung absage" }
+        examples:
+          accepted:
+            - answer: { werte: [2] }
+              seed: 1
+          rejected:
+            - answer: { werte: [1] }
+              seed: 1
+      - type: single-choice
+        id: geschraubt
+        text: "Du willst höflich an eine Lehrerin schreiben. Welche Fassung passt?"
+        options:
+          - text: "„Hiermit erlaube ich mir, Ihnen höflichst die ergebene Mitteilung zu unterbreiten, dass meinerseits eine Verhinderung vorliegt.“"
+            correct: false
+            info: "Viel zu geschraubt, also gekünstelt und umständlich."
+          - text: "„hey, bin raus 😅“"
+            correct: false
+            info: "Zu nah für eine Lehrerin."
+          - text: "„Liebe Frau Berg, ich kann heute leider nicht kommen, weil ich krank bin.“"
+            correct: true
+            info: "Anrede, ganzer Satz, Grund, ohne Schnörkel."
+          - text: "„Komm nicht. Krank.“"
+            correct: false
+            info: "Wörter fehlen und die Anrede auch."
+        explanation: "Passend heißt: fern genug und doch klar."
+      - type: multiple-choice
+        id: zieht-zu-distanz
+        text: "Welche Änderungen machen „hab Stress, komm nich“ förmlicher, ohne geschraubt zu klingen?"
+        options:
+          - text: "„Ich habe“ statt „hab“"
+            correct: true
+            info: "Die volle Form zieht zu Distanz."
+          - text: "„viel zu tun“ statt „Stress“"
+            correct: true
+            info: "Ein ruhigeres Wort klingt ferner."
+          - text: "„voll den Stress“ statt „Stress“"
+            correct: false
+            info: "„voll“ verstärkt wie beim Reden."
+          - text: "„meinerseits liegt eine Verhinderung vor“"
+            correct: false
+            info: "Das ist länger, aber geschraubt."
+        explanation: "Volle Formen und ruhige Wörter ziehen zur Distanz. Länge allein nicht."
+      - type: single-choice
+        id: kreuzfall-finden
+        text: "Welches Beispiel ist ein Kreuzfall: laut und doch fern, oder Schrift und doch nah?"
+        options:
+          - text: "Die Ansage im Bahnhof: „Der Zug nach Köln verspätet sich.“"
+            correct: true
+            info: "Gesprochen, aber förmlich: ein Kreuzfall."
+          - text: "Beim Abendessen sagst du zur Schwester: „Gib mal bitte her!“"
+            correct: false
+            info: "Laut und nah: Das passt ohne Überkreuzen zusammen."
+          - text: "Der Brief einer Behörde: „Wir bitten um Rückmeldung.“"
+            correct: false
+            info: "Schrift und fern: kein Überkreuzen."
+          - text: "Auf dem Sportplatz zum Freund: „Lauf, lauf!“"
+            correct: false
+            info: "Laut und nah."
+        explanation: "Kreuzfall: Medium und Haltung gehen über Kreuz."
+  - type: section
+    id: offen
+    title: Schreib um
+    blocks:
+      - type: open-task
+        id: chat-zum-brief
+        task: |
+          Aus dem Chat: „hey, das fahrrad ist kaputt, komm später, sry 🙈“. Schreib daraus eine Nachricht an deine
+          Trainerin oder deinen Trainer. Nimm danach die Meldung „Die Sitzung beginnt nach Angaben der Stadt um achtzehn
+          Uhr“ und schreib auf, wie du sie einer Freundin als Sprachnachricht sagst. Nenne zwei Stellen, die du geändert
+          hast, und warum.
+        points:
+          - text: Die Nachricht an die Trainerin oder den Trainer hat eine Anrede und ganze Sätze.
+            source: /naehe/medium-und-haltung/#regel
+          - text: In beiden Umschreibungen bleibt der Inhalt gleich.
+            source: /naehe/kreuzfaelle/#regel
+          - text: Du nennst zwei geänderte Stellen und begründest mit „weil“.
+            kind: form
+        solution: |
+          An den Trainer: „Hallo Herr Kaya, mein Fahrrad ist kaputt, deshalb komme ich später. Entschuldigung.“
+          Als Sprachnachricht: „Du, die Sitzung geht um sechs los, sagt die Stadt.“ Geändert habe ich die Anrede („Hallo
+          Herr Kaya“), weil er kein Freund ist, und „beginnt“ in „geht los“, weil ich mit der Freundin locker rede.

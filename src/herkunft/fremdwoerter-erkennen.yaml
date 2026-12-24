@@ -1,0 +1,145 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fremdwörter erkennen
+description: Endung, Schreibung, Aussprache und Betonung zeigen, ob ein Wort noch fremd ist.
+competencies: [erbwort-lehnwort-fremdwort]
+scope: |
+  Merkmale eines Fremdworts sind fremde Endungen (-tion, -ität, -eur), fremde Schreibung (eau, th, sh), eine
+  Aussprache oder Betonung, die im Deutschen ungewohnt ist. Ein Merkmal ist ein Hinweis, kein Beweis. Ein Anglizismus
+  ist ein Wort aus dem Englischen; er kann Lehnwort oder Fremdwort sein.
+blocks:
+  - type: section
+    id: einstieg
+    title: Das Ende verrät etwas
+    blocks:
+      - type: text
+        text: |
+          Schau und hör genau hin:
+      - type: single-choice
+        id: endung-raten
+        text: Welches Wort zeigt an seiner Endung, dass es aus einer fremden Sprache kommt?
+        options:
+          - text: Freiheit
+            correct: false
+            info: "„-heit“ ist eine deutsche Endung: frei + heit."
+          - text: Wohnung
+            correct: false
+            info: "„-ung“ ist eine deutsche Endung: wohnen + ung."
+          - text: Station
+            correct: true
+            info: "Die Endung „-tion“ kommt aus dem Lateinischen."
+          - text: Lehrling
+            correct: false
+            info: "„-ling“ ist eine deutsche Endung: lehren + ling."
+        explanation: "„-tion“ ist eine fremde Endung. Das ist ein Merkmal, an dem du Fremdwörter erkennst."
+  - type: section
+    id: regel
+    title: Woran du es merkst
+    blocks:
+      - type: definition
+        term: Anglizismus
+        explanation: "Ein Anglizismus ist ein Wort aus dem Englischen. Er kann ein Lehnwort sein („Streik“) oder ein Fremdwort („Team“)."
+      - type: table
+        caption: Vier Stellen zum Prüfen
+        header: ["Prüfe", "Fremd klingt oder aussieht"]
+        rows:
+          - ["Endung", "„-tion“, „-ität“, „-eur“"]
+          - ["Schreibung", "„eau“, „th“, „sh“"]
+          - ["Aussprache", "Buchstabe klingt anders als gewohnt („ea“ wie „i“)"]
+          - ["Betonung", "auf der letzten Silbe (Büro, Nation)"]
+      - type: note
+        title: "Merke: Ein Merkmal ist ein Hinweis, kein Beweis"
+        blocks:
+          - type: text
+            text: |
+              Sieh dir „Büro“ an: Das „ü“ sieht deutsch aus. Trotzdem ist „Büro“ ein Fremdwort, denn die Betonung liegt
+              am Ende, wie im Französischen („bureau“). Auch die Mehrzahl täuscht: „die Computer“ sieht deutsch aus.
+              Prüfe deshalb alle vier Stellen, nicht nur eine.
+
+              Es gibt auch den anderen Fall: „buchstabieren“ hat eine fremde Endung an einem deutschen Stamm.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: merkmal-zuordnen
+        text: "Welche Prüfstelle verrät am deutlichsten, dass das Wort fremd ist?"
+        pairs:
+          - { left: "Qualität", right: "Endung" }
+          - { left: "Thema", right: "Schreibung" }
+          - { left: "Computer", right: "Aussprache" }
+          - { left: "Hotel", right: "Betonung" }
+        explanation: "Endung „-ität“, Schreibung „th“, „u“ wie „ju“ und „Hotel“ betont man am Ende."
+        hint: "Sprich jedes Wort laut und geh die vier Stellen aus der Tabelle durch."
+      - type: multiple-choice
+        id: noch-fremd
+        text: Alle vier Wörter kamen aus anderen Sprachen. Welche sind heute noch Fremdwörter?
+        options:
+          - text: Shampoo
+            correct: true
+            info: "„Sh“ und „oo“ sind englische Schreibung."
+          - text: Zucker
+            correct: false
+            info: "Sprich und schreib es: nichts Fremdes. Es kam über das Italienische und ist angepasst."
+          - text: Cousin
+            correct: true
+            info: "Die französische Aussprache ist geblieben."
+          - text: Schule
+            correct: false
+            info: "Aus lateinisch „schola“ wurde ein Wort, das ganz deutsch klingt."
+        explanation: "Fremd bleibt ein Wort, wenn Schreibung oder Aussprache noch an die andere Sprache erinnern."
+      - type: single-choice
+        id: handy-spur
+        text: "Die Spur sagt: „Das Wort Handy ist nur im Deutschen üblich. Auf Englisch heißt das Telefon ‚mobile phone‘.“ Was heißt das für das Merkmal „sieht englisch aus“?"
+        options:
+          - text: "Es ist ein sicherer Beweis: Jedes Wort, das englisch aussieht, wird auch in England genau so benutzt."
+            correct: false
+            info: "Lies die Spur noch einmal: Wie nennen Engländer das Telefon?"
+          - text: "Es täuscht ein bisschen: Englisch aussehen heißt nicht, dass Engländer das Wort so benutzen."
+            correct: true
+            info: "Das Wort sieht englisch aus, wurde aber in Deutschland so verwendet."
+          - text: "Es ist egal: „Handy“ ist ein Erbwort."
+            correct: false
+            info: "Ein Erbwort stammt von den Vorfahren des Deutschen. „Handy“ ist erst wenige Jahrzehnte alt."
+          - text: "Es ist falsch: „Handy“ sieht ganz deutsch aus."
+            correct: false
+            info: "Sprich es: Man sagt „Händi“, das „a“ klingt englisch."
+        explanation: "Die Spur entscheidet mit."
+      - type: multiple-choice
+        id: anglizismen-satz
+        text: "Lies den Satz: „Vor dem Start des Trainings läuft ein Film, danach steigt die Party.“ Welche Anglizismen sind noch Fremdwörter?"
+        options:
+          - text: Start
+            correct: false
+            info: "Man spricht es wie „Sch-tart“, ganz deutsch."
+          - text: Training
+            correct: true
+            info: "Man spricht „Träning“, die Schreibung mit „ai“ passt nicht dazu."
+          - text: Film
+            correct: false
+            info: "Auch aus dem Englischen, aber heute deutsch geschrieben und gesprochen."
+          - text: Party
+            correct: true
+            info: "Das „y“ und die englische Aussprache sind geblieben."
+        explanation: "Ein Anglizismus kann Lehnwort oder Fremdwort sein. Es kommt darauf an, ob er angepasst ist."
+  - type: section
+    id: offen
+    title: Deine Wörter
+    blocks:
+      - type: open-task
+        id: anglizismen-finden
+        task: |
+          Such zwei Wörter aus dem Englischen, die du selbst benutzt. Schreib zu jedem: Ist es ein Lehnwort oder ein
+          Fremdwort, und an welcher Stelle merkst du das? Schreib dann, ob du es in einem Brief an die Schulleitung
+          durch ein deutsches Wort ersetzen würdest und warum.
+        points:
+          - text: Zu jedem Wort steht „Lehnwort“ oder „Fremdwort“.
+            source: /herkunft/fremdwoerter-erkennen/#regel
+          - text: Zu jedem Wort steht ein Merkmal (Endung, Schreibung, Aussprache oder Betonung).
+            source: /herkunft/fremdwoerter-erkennen/#regel
+          - text: Du begründest mit „weil“, wann du das Wort ersetzt und wann nicht.
+            kind: form
+        solution: |
+          Beispiel: „Chat“ ist ein Fremdwort, weil „ch“ wie „tsch“ klingt. „Film“ ist heute ein Lehnwort, weil Aussprache,
+          Schreibung und Mehrzahl („die Filme“) deutsch sind. In einem Brief an die Schulleitung würde ich statt „Chat“
+          „Gespräch im Netz“ schreiben, weil der Brief förmlich sein soll. „Film“ behalte ich, weil es kein
+          passenderes Wort gibt.

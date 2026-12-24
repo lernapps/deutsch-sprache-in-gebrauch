@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wie Wörter sich ändern
+summary: Früher und heute, fünf Arten des Bedeutungswandels.
+pages: [wiederholung, frueher-und-heute, art-des-wandels]
+selfAssessment:
+  pages:
+    - exercises:
+        - /wandel/frueher-und-heute/#frueher-heute-paare
+        - /wandel/frueher-und-heute/#kopf-weg
+    - exercises:
+        - /wandel/art-des-wandels/#steckbrief-wandel
+        - /wandel/art-des-wandels/#art-zuordnen

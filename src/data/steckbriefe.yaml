@@ -1,0 +1,331 @@
+# K-14 Steckbriefe (Herkunft). Jedes Wort am DWDS, Etymologisches Wörterbuch nach Pfeifer, geprüft (2026-12-24).
+- id: wasser
+  kern:
+    wort: Wasser
+    art: nomen
+    artikel: das
+  nachbarn: []
+  steckbrief:
+    satz: Das Wasser kocht.
+    herkunft:
+      art: erbwort
+      sprache: keine
+      spur:
+        Sprachforscher führen „Wasser“ auf ein sehr altes germanisches Wort zurück. Englisch „water“ und niederländisch
+        „water“ sehen ähnlich aus.
+      merkmal: „Wasser“ ist zweisilbig, vorn betont, Mehrzahl „die Wasser“.
+- id: hund
+  kern:
+    wort: Hund
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Der Hund bellt.
+    herkunft:
+      art: erbwort
+      sprache: keine
+      spur: „Hund“ geht auf ein sehr altes germanisches Wort zurück. Die Engländer sagen „hound“ (Jagdhund), die
+        Römer sagten „canis“.
+      merkmal: „Hund“ ist einsilbig, Mehrzahl „die Hunde“.
+- id: feuer
+  kern:
+    wort: Feuer
+    art: nomen
+    artikel: das
+  nachbarn: []
+  steckbrief:
+    satz: Das Feuer wärmt.
+    herkunft:
+      art: erbwort
+      sprache: keine
+      spur: „Feuer“ ist germanisch. Englisch „fire“ und griechisch „pyr“ gehen auf dieselbe uralte Wurzel zurück.
+      merkmal: „Feuer“ wird vorn betont, Mehrzahl „die Feuer“.
+- id: fenster
+  kern:
+    wort: Fenster
+    art: nomen
+    artikel: das
+  nachbarn: []
+  steckbrief:
+    satz: Mach bitte das Fenster zu.
+    herkunft:
+      art: lehnwort
+      sprache: latein
+      spur: "Die Germanen holten es aus dem Lateinischen: „fenestra“ hieß die Öffnung in der Wand."
+      merkmal: "„Fenster“: Betonung vorn, Ende „-er“, Mehrzahl „die Fenster“."
+- id: keller
+  kern:
+    wort: Keller
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Die Äpfel liegen im Keller.
+    herkunft:
+      art: lehnwort
+      sprache: latein
+      spur: Das lateinische Wort „cellarium“ (Vorratskammer) kam mit dem römischen Steinbau.
+      merkmal: "„Keller“: Betonung vorn, Mehrzahl „die Keller“."
+- id: ziegel
+  kern:
+    wort: Ziegel
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Ein Ziegel fiel vom Dach.
+    herkunft:
+      art: lehnwort
+      sprache: latein
+      spur: Kommt von lateinisch „tegula“, dem Dachziegel.
+      merkmal: "„Ziegel“: Betonung vorn, Ende „-el“ wie bei „Löffel“."
+- id: wein
+  kern:
+    wort: Wein
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Der Wein reift im Fass.
+    herkunft:
+      art: lehnwort
+      sprache: latein
+      spur: "Die Germanen übernahmen es früh: lateinisch „vinum“."
+      merkmal: "„Wein“: einsilbig, „ei“, Mehrzahl „die Weine“."
+- id: strasse
+  kern:
+    wort: Straße
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: Die Straße ist nass.
+    herkunft:
+      art: lehnwort
+      sprache: latein
+      spur: Kommt von spätlateinisch „strata“, der gepflasterten Straße.
+      merkmal: "„Straße“: Betonung vorn, mit „ß“, Mehrzahl „die Straßen“."
+- id: kirsche
+  kern:
+    wort: Kirsche
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: Die Kirsche ist reif.
+    herkunft:
+      art: lehnwort
+      sprache: latein
+      spur: Kam mit dem Obstanbau der Römer aus dem Lateinischen.
+      merkmal: "„Kirsche“: Betonung vorn, Mehrzahl „die Kirschen“."
+- id: tisch
+  kern:
+    wort: Tisch
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Das Heft liegt auf dem Tisch.
+    herkunft:
+      art: lehnwort
+      sprache: latein
+      spur: Es geht auf lateinisch „discus“ (runde Platte) zurück, ein Wort, das man ins Deutsche holte.
+      merkmal: "„Tisch“: einsilbig, „sch“, Mehrzahl „die Tische“."
+- id: keks
+  kern:
+    wort: Keks
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Ich nehme noch einen Keks.
+    herkunft:
+      art: lehnwort
+      sprache: englisch
+      spur: Kommt von englisch „cakes“ (Kuchen), im 19. Jahrhundert.
+      merkmal: "„Keks“: einsilbig, gesprochen wie geschrieben, Mehrzahl „die Kekse“."
+- id: streik
+  kern:
+    wort: Streik
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Die Busfahrer sind im Streik.
+    herkunft:
+      art: lehnwort
+      sprache: englisch
+      spur: Kommt von englisch „strike“, im 19. Jahrhundert.
+      merkmal: "„Streik“: Schreibung „ei“, und „streiken“ wird wie „weinen“ verändert."
+- id: garage
+  kern:
+    wort: Garage
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: Das Fahrrad steht in der Garage.
+    herkunft:
+      art: fremdwort
+      sprache: franzoesisch
+      spur: Kommt von französisch „garage“, Anfang des 20. Jahrhunderts.
+      merkmal: "„Garage“: Betonung in der Mitte, das zweite „g“ klingt wie „sch“."
+- id: toilette
+  kern:
+    wort: Toilette
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: Wo ist die Toilette?
+    herkunft:
+      art: fremdwort
+      sprache: franzoesisch
+      spur: Kommt von französisch „toilette“, ursprünglich ein kleines Tuch.
+      merkmal: "„Toilette“: „oi“ klingt wie „oa“, Betonung in der Mitte."
+- id: computer
+  kern:
+    wort: Computer
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Der Computer ist aus.
+    herkunft:
+      art: fremdwort
+      sprache: englisch
+      spur: Wurde in der Mitte des 20. Jahrhunderts aus dem amerikanischen Englisch übernommen.
+      merkmal: "„Computer“: man spricht „kom-pju-ter“."
+- id: team
+  kern:
+    wort: Team
+    art: nomen
+    artikel: das
+  nachbarn: []
+  steckbrief:
+    satz: Unser Team gewinnt.
+    herkunft:
+      art: fremdwort
+      sprache: englisch
+      spur: Kommt von englisch „team“, um 1900.
+      merkmal: "„Team“: „ea“ klingt wie „ie“, Mehrzahl „die Teams“."
+- id: interview
+  kern:
+    wort: Interview
+    art: nomen
+    artikel: das
+  nachbarn: []
+  steckbrief:
+    satz: Sie gibt ein Interview.
+    herkunft:
+      art: fremdwort
+      sprache: englisch
+      spur: Kommt von englisch „interview“, um 1870.
+      merkmal: "„Interview“: „view“ klingt wie „wju“."
+- id: jeans
+  kern:
+    wort: Jeans
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: Die Jeans hat ein Loch.
+    herkunft:
+      art: fremdwort
+      sprache: englisch
+      spur: Kam im 20. Jahrhundert aus dem amerikanischen Englisch.
+      merkmal: "„Jeans“: „J“ klingt wie „dsch“, „ea“ wie „i“."
+- id: information
+  kern:
+    wort: Information
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: Hast du die Information?
+    herkunft:
+      art: fremdwort
+      sprache: latein
+      spur: Gehört zu „informieren“ aus lateinisch „informare“ (bilden, unterrichten).
+      merkmal: "„Information“: Endung „-tion“, Betonung am Ende."
+- id: universitaet
+  kern:
+    wort: Universität
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: Meine Tante studiert an der Universität.
+    herkunft:
+      art: fremdwort
+      sprache: latein
+      spur: Kommt von lateinisch „universitas“ (Gesamtheit).
+      merkmal: "„Universität“: Endung „-ität“, Betonung am Ende."
+- id: qualitaet
+  kern:
+    wort: Qualität
+    art: nomen
+    artikel: die
+  nachbarn: []
+  steckbrief:
+    satz: Die Qualität stimmt.
+    herkunft:
+      art: fremdwort
+      sprache: latein
+      spur: Kommt von lateinisch „qualitas“ (Beschaffenheit), im 16. Jahrhundert.
+      merkmal: "„Qualität“: Endung „-ität“, Betonung am Ende."
+- id: stern
+  kern:
+    wort: Stern
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Ein Stern leuchtet.
+    herkunft:
+      art: erbwort
+      sprache: keine
+      spur: „Stern“ ist germanisch und stammt von einem noch viel älteren Wort. Englisch „star“ und niederländisch
+        „ster“ sind ähnlich.
+      merkmal: „Stern“ ist einsilbig, Mehrzahl „die Sterne“.
+- id: auge
+  kern:
+    wort: Auge
+    art: nomen
+    artikel: das
+  nachbarn: []
+  steckbrief:
+    satz: Er hat ein blaues Auge.
+    herkunft:
+      art: erbwort
+      sprache: keine
+      spur: „Auge“ ist germanisch. Englisch „eye“ und gotisch „augo“
+        sind ähnlich.
+      merkmal: „Auge“ wird vorn betont, Mehrzahl „die Augen“.
+- id: fuss
+  kern:
+    wort: Fuß
+    art: nomen
+    artikel: der
+  nachbarn: []
+  steckbrief:
+    satz: Mein Fuß tut weh.
+    herkunft:
+      art: erbwort
+      sprache: keine
+      spur: „Fuß“ ist germanisch. Englisch „foot“ und lateinisch „pes“ gehen auf dieselbe uralte Wurzel zurück.
+      merkmal: „Fuß“ ist einsilbig, Mehrzahl „die Füße“.
+- id: buero
+  kern:
+    wort: Büro
+    art: nomen
+    artikel: das
+  nachbarn: []
+  steckbrief:
+    satz: Sie arbeitet im Büro.
+    herkunft:
+      art: fremdwort
+      sprache: franzoesisch
+      spur: Kommt von französisch „bureau“ (Schreibstube).
+      merkmal: „Büro“ wird am Ende betont, Mehrzahl „die Büros“.
