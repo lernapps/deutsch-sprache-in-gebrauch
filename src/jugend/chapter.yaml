@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Jugendsprache
+summary: Woran man sie erkennt und wozu sie da ist.
+pages: [wiederholung, merkmale, uebersetzen]

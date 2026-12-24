@@ -218,7 +218,7 @@ Je Seite (Einstieg · Wechsel · Ertrag):
 - [x] Kapitel herkunft: fremdwoerter-erkennen mit offener Aufgabe
 - [x] Kapitel wandel: Wiederholung, frueher-und-heute, art-des-wandels mit Steckbrieffeld wandel
 - [x] Komponente Regler (Kopie) mit Polpaar naehe-distanz; Kapitel naehe: Wiederholung, medium-und-haltung, kreuzfaelle
-- [ ] Kapitel jugend: Polpaar jugend-standard, merkmale, uebersetzen
+- [x] Kapitel jugend: Polpaar jugend-standard, merkmale, uebersetzen
 - [ ] Regler-Modus situation; Kapitel register: passend-waehlen, netiquette
 - [ ] Komponente Kommunikationsmodell; Kapitel missverstaendnis: modell, ursachen
 - [ ] Startseite, Glossar und Selbsteinschätzungen

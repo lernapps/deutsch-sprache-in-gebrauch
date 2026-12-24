@@ -4,3 +4,8 @@
   rechts: "Distanz"
   linksSatz: "So redest oder schreibst du mit Vertrauten."
   rechtsSatz: "So ist es förmlich, für Fremde oder Ämter."
+- id: "jugend-standard"
+  links: "Jugendsprache"
+  rechts: "Standardsprache"
+  linksSatz: "So redet man in der Gruppe."
+  rechtsSatz: "So versteht es jeder, auch förmlich."

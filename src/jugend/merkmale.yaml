@@ -1,0 +1,108 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Woran du sie erkennst
+description: Verstärker, Kurzwörter, neue Bedeutungen und wozu das alles dient.
+competencies: [jugendsprache]
+scope: |
+  Jugendsprache ist eine Sprechweise in Gruppen junger Menschen. Typisch sind Verstärker (mega, voll), Wörter aus
+  dem Englischen (chillen), Abkürzungen und neue Bedeutungen (krass). Sie zeigt Zugehörigkeit, grenzt ab und macht
+  Spaß am Spiel mit Sprache. Sie ist kein falsches Deutsch und ändert sich schnell.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein kleines Wort, große Wirkung
+    blocks:
+      - type: text
+        text: |
+          „Die Party war mega!“ Viele junge Leute reden so. Rate, was „mega“ hier tut:
+      - type: single-choice
+        id: mega-raten
+        text: Was bewirkt „mega“ in „Die Party war mega!“?
+        options:
+          - text: Es nennt den Ort der Party.
+            correct: false
+            info: "„mega“ sagt nichts darüber, wo gefeiert wurde."
+          - text: Es verstärkt, wie gut die Party war.
+            correct: true
+            info: "„mega“ steht für „sehr, sehr gut“."
+          - text: Es macht die Party kleiner.
+            correct: false
+            info: "Eher das Gegenteil: Es macht etwas größer."
+          - text: Es fragt nach der Party.
+            correct: false
+            info: "Der Satz ist ein Ausruf, keine Frage."
+        explanation: "Verstärker sind ein typisches Merkmal der Jugendsprache."
+  - type: section
+    id: regel
+    title: Merkmale und Zweck
+    blocks:
+      - type: definition
+        term: Jugendsprache
+        explanation: "Eine Sprechweise in Gruppen junger Menschen. Fachleute nennen so eine Sprechweise **Varietät**."
+      - type: table
+        caption: Vier Merkmale
+        header: ["Merkmal", "Beispiel"]
+        rows:
+          - ["Verstärker", "„mega“, „voll“, „übelst“"]
+          - ["Aus dem Englischen", "„chillen“, „nice“, „lost“"]
+          - ["Abkürzungen", "„lol“, „HA“ (Hausaufgabe)"]
+          - ["Neue Bedeutung", "„krass“: auch „großartig“"]
+      - type: note
+        title: "Merke: Kein falsches Deutsch"
+        blocks:
+          - type: text
+            text: |
+              Jugendsprache hat Aufgaben: Sie zeigt, wer **dazugehört**, **grenzt ab** (etwa von Erwachsenen) und macht
+              **Spaß** am Spiel. Wörter ändern sich schnell. Frag nicht „richtig oder falsch“, sondern „passt es hier?“.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: merkmal-beispiel
+        text: Welches Merkmal zeigt das Beispiel?
+        pairs:
+          - { left: "„Voll gut!“", right: "Verstärker" }
+          - { left: "„Lass uns chillen.“", right: "Wort aus dem Englischen" }
+          - { left: "„Ich hab die HA vergessen.“", right: "Abkürzung" }
+          - { left: "„Krasses Tor!“", right: "neue Bedeutung eines Wortes" }
+        explanation: "Ein Wort kann mehr als ein Merkmal haben. Hier zählt das deutlichste."
+        hint: "Such das Wort, das auffällt, und frag: Was ist daran besonders?"
+      - type: vue-component
+        id: regler-jugend
+        component: Regler
+        props:
+          modus: einordnen
+          polpaar: jugend-standard
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-jugend }
+          texte: { data: regler-texte }
+          anzahl: 3
+        examples:
+          accepted:
+            - answer: { werte: [5, 1, 3] }
+              seed: 1
+          rejected:
+            - answer: { werte: [1, 1, 1] }
+              seed: 1
+      - type: single-choice
+        id: wozu
+        text: "Jonas redet auf dem Schulhof so: „Das Spiel war übelst krass!“, bei der Großmutter aber: „Das Spiel war sehr spannend.“ Warum?"
+        options:
+          - text: Weil er auf dem Schulhof zur Gruppe gehören will und bei der Großmutter verstanden werden will.
+            correct: true
+            info: "Er wählt, was zu den Zuhörern passt."
+          - text: Weil er bei der Großmutter das richtige Deutsch nachholt, das er auf dem Schulhof nicht kann.
+            correct: false
+            info: "Er kann beides und wählt."
+          - text: Weil die Jugendsprache nur auf dem Schulhof erlaubt ist.
+            correct: false
+            info: "Es geht nicht um ein Verbot, sondern um Passen."
+          - text: Weil er die Großmutter nicht leiden kann.
+            correct: false
+            info: "Verständlich reden ist freundlich."
+        explanation: "Sprecher wechseln zwischen Sprechweisen, je nach Gegenüber."
+      - type: true-false
+        id: falsches-deutsch
+        text: "Jugendsprache ist falsches Deutsch."
+        answer: false
+        explanation: "Sie ist eine Sprechweise mit eigenen Regeln und Zwecken. Ob sie passt, hängt von der Situation ab."
