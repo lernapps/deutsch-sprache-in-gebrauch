@@ -62,7 +62,7 @@ Vier Stellen zum Prüfen:
 - Endung | „-tion“, „-ität“, „-eur“
 - Schreibung | „eau“, „th“, „sh“
 - Aussprache | Buchstabe klingt anders als gewohnt („ea“ wie „i“)
-- Betonung | nicht auf der ersten Silbe
+- Betonung | auf der letzten Silbe (Büro, Nation)
 
 **Merke: Merke: Ein Merkmal ist ein Hinweis, kein Beweis**
 
@@ -70,7 +70,7 @@ Sieh dir „Büro“ an: Das „ü“ sieht deutsch aus. Trotzdem ist „Büro�
 am Ende, wie im Französischen („bureau“). Auch die Mehrzahl täuscht: „die Computer“ sieht deutsch aus.
 Prüfe deshalb alle vier Stellen, nicht nur eine.
 
-Auch umgekehrt: „buchstabieren“ hat einen deutschen Stamm, „Handy“ sieht nur englisch aus.
+Es gibt auch den anderen Fall: „buchstabieren“ hat eine fremde Endung an einem deutschen Stamm.
 
 ### Übung
 
@@ -103,8 +103,8 @@ Auch umgekehrt: „buchstabieren“ hat einen deutschen Stamm, „Handy“ sieht
 
 - Aufgabe: Welche Prüfstelle verrät am deutlichsten, dass das Wort fremd ist?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Qualität – Endung; Thema – Schreibung; Computer – Aussprache; Büro – Betonung
-- Erklärung: Endung „-ität“, Schreibung „th“, „u“ wie „ju“ und Betonung am Ende.
+- Lösung: Qualität – Endung; Thema – Schreibung; Computer – Aussprache; Hotel – Betonung
+- Erklärung: Endung „-ität“, Schreibung „th“, „u“ wie „ju“ und „Hotel“ betont man am Ende.
 - Tipp der App: Sprich jedes Wort laut und geh die vier Stellen aus der Tabelle durch.
 - Link: [../?via=tutor#merkmal-zuordnen](../?via=tutor#merkmal-zuordnen)
 
@@ -136,14 +136,14 @@ Auch umgekehrt: „buchstabieren“ hat einen deutschen Stamm, „Handy“ sieht
 
 ### Aufgabe anglizismen-satz
 
-- Aufgabe: Lies den Satz: „Nach dem Training lädt das Team zur Party ein, obwohl der Streik noch läuft.“ Welche Anglizismen sind noch Fremdwörter?
+- Aufgabe: Lies den Satz: „Vor dem Start des Trainings läuft ein Film, danach steigt die Party.“ Welche Anglizismen sind noch Fremdwörter?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Start – Man spricht es wie „Sch-tart“, ganz deutsch.
   - ✓ Training – Man spricht „Träning“, die Schreibung mit „ai“ passt nicht dazu.
-  - ✓ Team – „ea“ klingt wie „ie“.
-  - ✗ Streik – Auch aus dem Englischen, aber heute deutsch geschrieben und gesprochen.
+  - ✗ Film – Auch aus dem Englischen, aber heute deutsch geschrieben und gesprochen.
   - ✓ Party – Das „y“ und die englische Aussprache sind geblieben.
-- Lösung: Training; Team; Party
+- Lösung: Training; Party
 - Erklärung: Ein Anglizismus kann Lehnwort oder Fremdwort sein. Es kommt darauf an, ob er angepasst ist.
 - Link: [../?via=tutor#anglizismen-satz](../?via=tutor#anglizismen-satz)
 

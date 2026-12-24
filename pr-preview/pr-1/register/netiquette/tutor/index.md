@@ -143,7 +143,7 @@ Was du einer Person nicht ins Gesicht sagen würdest, schreib ihr auch nicht. Ei
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Du leitest es nicht weiter und sagst, dass das den Mitschüler bloßstellt. – Stell niemanden bloß.
   - ✗ Du leitest es nur an drei enge Freunde weiter. – Auch von dort verbreitet es sich.
-  - ✗ Du leitest es an die ganze Klasse weiter und schreibst freundlich „bitte nicht lachen“ dazu. – Das Foto ist trotzdem unterwegs.
+  - ✗ Du leitest es nicht weiter, zeigst es aber in der Pause auf deinem Handy herum. – Auch Herumzeigen stellt den Mitschüler bloß.
   - ✗ Du leitest es weiter, weil du es nicht selbst gemacht hast. – Weiterleiten verbreitet es genauso.
 - Lösung: Du leitest es nicht weiter und sagst, dass das den Mitschüler bloßstellt.
 - Erklärung: Was andere bloßstellt, gibt man nicht weiter.

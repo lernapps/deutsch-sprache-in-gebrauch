@@ -52,7 +52,7 @@ Gemeinsamkeiten und Unterschiede benennen. Beispiel: „Nacht“, englisch „ni
 sich.
 
 **Ableitung:** Ich kann mit Vorsilben und Nachsilben neue Wörter bilden und ihre Bedeutung erklären. Beispiel:
-„les“ + „-bar“ ergibt „lesbar“. Manche Endungen kommen aus anderen Sprachen, zum Beispiel „-ion“, „-ität“ und „-ieren“. Sie treten auch an deutsche Stämme: „Buchstabe“ + „-ieren“ ergibt „buchstabieren“.
+„les“ + „-bar“ ergibt „lesbar“. Manche Endungen kommen aus anderen Sprachen, zum Beispiel „-ion“, „-ität“ und „-ieren“. Die Endung „-ieren“ tritt auch an deutsche Stämme: „Buchstabe“ + „-ieren“ ergibt „buchstabieren“.
 
 Kurztest: Welches Wort ist mit „Nacht“ verwandt, obwohl es anders aussieht?
 - lateinisch „nox“ ✓: Die beiden stammen von einem gemeinsamen uralten Wort ab.

@@ -103,7 +103,7 @@ Dinge meint.
   - ✓ Meint das Wort heute mehr oder weniger Dinge als früher? – Weniger: Das ist eine Verengung.
   - ✗ Klingt das Wort heute höflicher oder gröber als früher? – Am Ansehen hat sich hier wenig geändert.
   - ✗ Sieht das neue Ding dem alten in der Form ähnlich? – Eine Heirat ist ein Fest, kein Bild für ein Fest.
-  - ✗ Stammt das Wort heute aus einer anderen Sprache? – Das fragt nach der Herkunft, nicht nach dem Wandel.
+  - ✗ Stammt das Wort aus einer anderen Sprache? – Das fragt nach der Herkunft, nicht nach dem Wandel.
 - Lösung: Meint das Wort heute mehr oder weniger Dinge als früher?
 - Erklärung: Verengung: heute weniger Dinge als früher.
 - Link: [../?via=tutor#welche-frage](../?via=tutor#welche-frage)
@@ -112,7 +112,7 @@ Dinge meint.
 
 - Aufgabe: Welche Art des Wandels ist es?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Schlange“: erst nur das Tier, heute auch Menschen hintereinander – Übertragung; „Sache“: erst ein Streit vor Gericht, heute jedes Ding – Erweiterung; „List“: erst Wissen, heute ein Trick zum Täuschen – Verschlechterung; „Ritter“: erst jeder Reiter, dann ein Mann von Adel – Verbesserung; „Leiche“: erst jeder Körper, heute nur ein toter – Verengung
+- Lösung: „Schlange“: erst nur das Tier, heute auch Menschen hintereinander – Übertragung; „Sache“: erst ein Streit vor Gericht, heute jedes Ding – Erweiterung; „List“: erst Wissen, heute ein Trick zum Täuschen – Verschlechterung; „Ritter“: erst ein Reiter, später ein angesehener Mann von Adel – Verbesserung; „Leiche“: erst jeder Körper, heute nur ein toter – Verengung
 - Erklärung: Die Fragen sind: mehr oder weniger, besser oder schlechter, oder ein Bild?
 - Link: [../?via=tutor#art-zuordnen](../?via=tutor#art-zuordnen)
 
@@ -202,6 +202,6 @@ Dinge meint.
   - P1 (Inhalt) Du nennst, was das Wort früher meinte, und was es heute im Netz meint. Quelle: [/wandel/frueher-und-heute/#regel](../../../wandel/frueher-und-heute/#regel)
   - P2 (Inhalt) Du nennst eine Art des Wandels aus den fünf. Quelle: [/wandel/art-des-wandels/#regel](../../../wandel/art-des-wandels/#regel)
   - P3 (Form) Du begründest mit „weil“, woran du die Art erkennst.
-- Musterantwort: Beispiel: „folgen“ hieß zuerst, hinter jemandem herzugehen. Heute kannst du im Netz jemandem „folgen“, also seine Beiträge sehen, ohne zu gehen. Das ist eine Übertragung, weil das Bild vom Hinterhergehen auf das Netz passt. Auch „Erweiterung“ ist möglich, weil „folgen“ jetzt mehr Dinge meint. Beides gilt hier, weil man das Netz-Folgen als Bild (Übertragung) oder als zusätzliche Bedeutung sehen kann. Wichtig ist, dass deine Begründung zur Art passt.
+- Musterantwort: Beispiel: „folgen“ hieß zuerst, hinter jemandem herzugehen. Heute kannst du im Netz jemandem „folgen“, also seine Beiträge sehen, ohne zu gehen. Das ist eine Übertragung, weil das Bild vom Hinterhergehen auf das Netz passt. Wichtig ist, dass deine Begründung zur Art passt.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigener-wandel](../?via=tutor#eigener-wandel)

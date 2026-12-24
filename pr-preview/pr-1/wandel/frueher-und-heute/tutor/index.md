@@ -65,7 +65,7 @@ Zeit hieß:
 Zwei Beispiele:
 - Wort | früher, dann heute
 - Herberge | Lager für ein Heer, heute einfaches Gasthaus
-- Geselle | Mitbewohner im Saal, heute Handwerker nach der Lehre
+- Geselle | Gefährte, der Saal oder Zimmer teilte, heute Handwerker nach der Lehre
 
 **Merke: Merke: Die alte Bedeutung ist nicht die richtige**
 
@@ -118,7 +118,7 @@ woher die neue kommt.
 - Aufgabe: Ben sagt: „Minister heißt eigentlich Diener. Wer damit ein Regierungsmitglied meint, liegt falsch.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ben hat recht, denn bei jedem Wort gilt für immer die allerälteste Bedeutung. – Dann dürfte „elend“ nur „in der Fremde“ heißen.
+  - ✗ Ben hat recht, denn die erste Bedeutung eines Wortes ist die eigentliche. – Dann dürfte „elend“ nur „in der Fremde“ heißen.
   - ✓ Die heutige Bedeutung ist richtig, die alte erklärt nur, woher sie kommt. – Wörter meinen, was die Sprechenden heute damit meinen.
   - ✗ Beide Bedeutungen gelten heute gleich viel, man darf frei wählen. – Heute versteht kaum jemand „Diener“, wenn du „Minister“ sagst.
   - ✗ Die heutige Bedeutung ist nur ein Fehler, an den man sich gewöhnt hat. – Bedeutungswandel ist kein Fehler.
@@ -132,7 +132,7 @@ woher die neue kommt.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ ein Handwerker, der seine Lehre beendet hat – Das ist die heutige Bedeutung. Der Text ist alt.
-  - ✓ ein Gefährte, der mit einem unterwegs ist – Früher war ein Geselle jemand, mit dem man Unterkunft und Weg teilte.
+  - ✓ ein Gefährte, der mit einem unterwegs ist – Früher war ein Geselle jemand, mit dem man die Unterkunft teilte.
   - ✗ ein Lehrling, der noch nichts kann – Vom Lernen steht nichts im Satz.
   - ✗ ein Gasthaus am Weg – Ein Geselle ist eine Person.
 - Lösung: ein Gefährte, der mit einem unterwegs ist

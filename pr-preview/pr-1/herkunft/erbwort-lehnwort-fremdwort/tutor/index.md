@@ -57,7 +57,7 @@ anderen nicht. Am Ende dieser Seite kannst du drei Gruppen unterscheiden. Rate z
 
 ### Drei Gruppen
 
-- **Erbwort**: Ein Erbwort ist geerbt: Keine andere Sprache hat es geliefert. Es stammt von den Germanen, den Vorfahren der Deutschen, und ist sehr alt, zum Beispiel „Vater“, „Hand“, „Haus“.
+- **Erbwort**: Ein Erbwort ist geerbt: Keine andere Sprache hat es geliefert. Es war schon in der Sprache der Germanen, aus der sich das Deutsche entwickelt hat, und ist sehr alt, zum Beispiel „Vater“, „Hand“, „Haus“.
 
 - **Lehnwort**: Ein Lehnwort ist geliehen: Es kam aus einer anderen Sprache und hat sich angepasst, sodass man ihm nichts Fremdes mehr anmerkt.
 

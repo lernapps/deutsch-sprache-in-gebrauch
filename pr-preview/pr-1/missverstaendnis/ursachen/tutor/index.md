@@ -101,22 +101,22 @@ Eine kurze Frage klärt oft alles. Niemand muss sich dafür schämen.
   - F1: Dem Empfänger die Schuld geben, obwohl der Sender etwas weggelassen hat.
 - Link zu Nummer n: `../?modell-ursachen=n&via=tutor#modell-ursachen`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Wo geht das Gespräch schief, und warum? Ben: „Yo, habt ihr was frei?“ Ben meint: dass er ernsthaft ein Praktikum sucht die Chefin eines Ladens versteht: dass es ein Scherz ist → Lösung: Nachricht; Ton oder Körpersprache. Suchst du wirklich ein Praktikum?
+  - Nr. 1: Wo geht das Gespräch schief, und warum? Ben: „Yo, habt ihr was frei?“ Ben meint: dass er ernsthaft ein Praktikum sucht die Chefin eines Ladens versteht: dass es ein Scherz ist → Lösung: Nachricht oder Sender; Ton oder Körpersprache oder die Nachricht ist unvollständig. Suchst du wirklich ein Praktikum?
   - Nr. 2: Wo geht das Gespräch schief, und warum? Der Vater: „Wir fahren Sonntag, nicht Samstag.“ Der Vater meint: Abfahrt am Sonntag Ida versteht: Abfahrt am Samstag → Lösung: Empfänger; nicht richtig zugehört. An welchem Tag fahren wir?
-  - Nr. 3: Wo geht das Gespräch schief, und warum? Der Chorleiter: „Wir beginnen mit dem Kanon.“ Der Chorleiter meint: ein Lied, das nacheinander einsetzt das neue Mitglied versteht: dass alle gleichzeitig singen → Lösung: Empfänger; fehlendes Vorwissen. Was ist ein Kanon?
-  - Nr. 4: Wo geht das Gespräch schief, und warum? Opa: „Um fünf, okay?“ Opa meint: dass sie um fünf den Hund ausführt Lea, die Musik hört, versteht: dass er um fünf kocht → Lösung: Sender; die Nachricht ist unvollständig. Was soll um fünf passieren?
+  - Nr. 3: Wo geht das Gespräch schief, und warum? Der Chorleiter: „Wir beginnen mit dem Kanon.“ Der Chorleiter meint: ein Lied, bei dem die Stimmen nacheinander einsetzen das neue Mitglied versteht: dass alle gleichzeitig singen → Lösung: Empfänger; fehlendes Vorwissen. Was ist ein Kanon?
+  - Nr. 4: Wo geht das Gespräch schief, und warum? Opa: „Um fünf, okay?“ Opa meint: dass sie um fünf den Hund ausführt Lea, die Musik hört, versteht: dass er um fünf kocht → Lösung: Sender oder Nachricht; die Nachricht ist unvollständig oder nicht richtig zugehört. Was soll um fünf passieren?
   - Nr. 5: Wo geht das Gespräch schief, und warum? Tarik: „Jetzt gilt wieder die Hofregel.“ Tarik meint: eine Sonderregel der Gruppe Mara, die neu mitspielt, versteht: die Schulordnung → Lösung: Empfänger; fehlendes Vorwissen. Wie geht die Hofregel?
-  - Nr. 6: Wo geht das Gespräch schief, und warum? Die Mutter: „Nimm bitte die Birne mit in den Flur.“ Die Mutter meint: die Glühbirne Jan versteht: das Obst → Lösung: Nachricht; ein mehrdeutiges Wort. Welche Birne: die zum Essen oder die für die Lampe?
+  - Nr. 6: Wo geht das Gespräch schief, und warum? Die Mutter: „Nimm bitte die Birne mit in den Flur.“ Die Mutter meint: die Glühbirne Jan versteht: das Obst → Lösung: Nachricht oder Sender; ein mehrdeutiges Wort. Welche Birne: die zum Essen oder die für die Lampe?
   - Nr. 7: Wo geht das Gespräch schief, und warum? Die Lehrerin: „Kein Schwimmen nächste Woche, bringt Turnschuhe.“ Die Lehrerin meint: Sport in der Halle Ole versteht: Schwimmunterricht wie immer → Lösung: Empfänger; nicht richtig zugehört. Was brauchen wir nächste Woche?
-  - Nr. 8: Wo geht das Gespräch schief, und warum? Kim: „Hol mich bitte ab.“ Kim meint: um 18 Uhr an der Sporthalle der Vater versteht: sofort an der Schule → Lösung: Sender; die Nachricht ist unvollständig. Wann und wo soll ich dich abholen?
-  - Nr. 9: Wo geht das Gespräch schief, und warum? Die Schwester: „Du Held!“ Die Schwester meint: einen liebevollen Scherz der Bruder versteht: Spott → Lösung: Nachricht; Ton oder Körpersprache. War das ein Scherz oder ärgerst du dich?
-  - Nr. 10: Wo geht das Gespräch schief, und warum? Die Tante: „Schau bitte nach dem Schloss.“ Die Tante meint: das Türschloss Nele versteht: das alte Schloss im Park → Lösung: Nachricht; ein mehrdeutiges Wort. Welches Schloss meinst du?
+  - Nr. 8: Wo geht das Gespräch schief, und warum? Kim: „Hol mich bitte ab.“ Kim meint: um 18 Uhr an der Sporthalle der Vater versteht: sofort an der Schule → Lösung: Sender oder Nachricht; die Nachricht ist unvollständig. Wann und wo soll ich dich abholen?
+  - Nr. 9: Wo geht das Gespräch schief, und warum? Die Schwester: „Du Held!“ Die Schwester meint: einen liebevollen Scherz der Bruder versteht: Spott → Lösung: Nachricht oder Sender; Ton oder Körpersprache oder ein mehrdeutiges Wort. War das ein Scherz oder ärgerst du dich?
+  - Nr. 10: Wo geht das Gespräch schief, und warum? Die Tante: „Schau bitte nach dem Schloss.“ Die Tante meint: das Türschloss Nele versteht: das alte Schloss im Park → Lösung: Nachricht oder Sender; ein mehrdeutiges Wort. Welches Schloss meinst du?
 
 ### Aufgabe frage-zu-ursache
 
 - Aufgabe: Welche Ursache steckt dahinter?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Oma liest „Nimm den Stick mit“ und packt einen Zweig ein. – mehrdeutiges Wort; Neu im Verein hört Ali: „Wir treffen uns bei Kalle.“ – fehlendes Vorwissen; „Na super“, sagt Mia und rollt mit den Augen. – Ton, Körpersprache; „Ich komme später.“ – Nachricht unvollständig; Tom tippt am Handy, während Lea den Termin nennt. – nicht zugehört
+- Lösung: Oma liest „Bring die Blätter mit“ und sammelt Laub. – mehrdeutiges Wort; Neu im Verein hört Ali: „Wir treffen uns bei Kalle.“ – fehlendes Vorwissen; „Na super“, sagt Mia und rollt mit den Augen. – Ton, Körpersprache; „Ich komme später.“ – Nachricht unvollständig; Tom tippt am Handy, während Lea den Termin nennt. – nicht zugehört
 - Erklärung: Jede Ursache hat eine eigene Hilfe aus der Tabelle.
 - Link: [../?via=tutor#frage-zu-ursache](../?via=tutor#frage-zu-ursache)
 
