@@ -119,10 +119,10 @@ haben **Spaß** am Spiel. Deshalb ändern sich die Wörter schnell: Was alle sag
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ ein Verstärker – „übelst“ heißt hier „sehr“.
   - ✓ ein Wort aus dem Englischen – „nice“ ist Englisch.
-  - ✓ ein Wort mit neuem Sinn – „übelst“ meinte zuerst „am schlimmsten“, hier ist es Lob.
+  - ✗ eine Anrede an eine Person – Niemand wird angesprochen.
   - ✗ eine Abkürzung – Kein Wort ist gekürzt.
-- Lösung: ein Verstärker; ein Wort aus dem Englischen; ein Wort mit neuem Sinn
-- Erklärung: Eine Stelle kann auf mehrere Fragen eine Antwort geben.
+- Lösung: ein Verstärker; ein Wort aus dem Englischen
+- Erklärung: Zwei Merkmale in zwei Wörtern: Eine Stelle kann mehrere haben.
 - Link: [../?via=tutor#mehrfach-merkmal](../?via=tutor#mehrfach-merkmal)
 
 ### Aufgabe regler-jugend
@@ -211,7 +211,7 @@ haben **Spaß** am Spiel. Deshalb ändern sich die Wörter schnell: Was alle sag
   - ✗ Weil er bei der Großmutter endlich das richtige Deutsch nachholt, das er auf dem Schulhof nicht kann. – Er kann beides und wählt.
   - ✓ Weil er auf dem Schulhof zur Gruppe gehören will und bei der Großmutter verstanden werden will. – Er wählt, was zu den Zuhörern passt.
   - ✗ Weil die Jugendsprache nur auf dem Schulhof erlaubt ist. – Es geht nicht um ein Verbot, sondern um Passen.
-  - ✗ Weil er die Großmutter nicht leiden kann. – Verständlich reden ist freundlich.
+  - ✗ Weil er der Großmutter etwas anderes erzählen will als den Freunden. – Er erzählt beiden dasselbe, nur mit anderen Wörtern.
 - Lösung: Weil er auf dem Schulhof zur Gruppe gehören will und bei der Großmutter verstanden werden will.
 - Erklärung: Sprecher wechseln zwischen Sprechweisen, je nach Gegenüber.
 - Link: [../?via=tutor#wozu](../?via=tutor#wozu)

@@ -64,13 +64,13 @@ deinem Trainer. Um das bewusst zu tun, musst du sehen, woran eine Nachricht so o
 
 Der Fund zeigt: Man muss zwei Fragen trennen. Die erste fragt nur, **auf welchem Weg** die Nachricht kommt:
 
-- **Medium**: Kommt die Nachricht **laut** (gesprochen, gehört) oder in **Schrift** (getippt, gedruckt)?
+- **Medium**: Der Weg, auf dem eine Nachricht kommt: **laut** (gesprochen, gehört) oder in **Schrift** (getippt, gedruckt).
 
-Die zweite fragt, **wie nah** du dem anderen bist. Das hört oder liest du an den Wörtern: Scherz, Emoji, „du“,
+Die zweite fragt nach der **Haltung**, also wie nah du dem anderen bist. Das hört oder liest du an den Wörtern: Scherz, Emoji, „du“,
 fehlende Wörter und Kurzformen wie „komm“ oder „nich“ ziehen zur Nähe. Anrede mit „Sie“, ganze Sätze und
 keine Scherze ziehen zur Distanz.
 
-- **Nähe und Distanz**: Bei **Nähe** redet man locker wie mit Vertrauten, bei **Distanz** förmlich wie mit Fremden. Fachleute sagen Nähesprache und Distanzsprache.
+- **Nähe und Distanz**: Die Haltung einer Nachricht: Bei **Nähe** redet man locker wie mit Vertrauten, bei **Distanz** förmlich wie mit Fremden. Fachleute sagen Nähesprache und Distanzsprache.
 
 - Aufgabe `vier-felder` (unten)
 
@@ -84,7 +84,8 @@ Fünf Stufen: „Wann ist das Treffen?“:
 - 4 | „Könnten Sie mir bitte sagen, wann es stattfindet?“
 - 5 ganz fern | „Ich bitte um Mitteilung des Zeitpunkts.“
 
-Die beiden Fragen hängen nicht aneinander. Die Stufe kann beim Reden wie beim Tippen überall liegen.
+In den Übungen stellst du das Medium mit einem **Schalter** ein (Laut oder Schrift) und die Haltung mit einem
+**Regler** (Stufe 1 bis 5). Die beiden Fragen hängen nicht aneinander. Die Stufe kann beim Reden wie beim Tippen überall liegen.
 
 **Merke: Geschrieben heißt nicht fern, laut heißt nicht nah. Frag immer beides einzeln.**
 

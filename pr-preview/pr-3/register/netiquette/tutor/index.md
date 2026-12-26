@@ -175,7 +175,7 @@ Antwort schon dasteht.
 
 ### Aufgabe forum-moderieren
 
-- Aufgabe: Im Klassenforum steht (ausgedacht): - **Noor:** „Hallo, weiß jemand, bis wann wir das Referat abgeben?“ - **Ben:** „Freitag.“ - **Mika:** „DAS PROGRAMM GEHT NICHT, DA STEHT DATEI FEHLT!!! Helft mal, ihr Schnarchnasen.“ - **Noor:** „Bis wann jetzt??“ Du moderierst. Schreib Mika eine Antwort, die ihm hilft und erklärt, was an seinem Beitrag stört. Schreib Noor einen Satz dazu.
+- Aufgabe: Im Klassenforum steht (ausgedacht): - **Noor:** „Hallo, weiß jemand, bis wann wir das Referat abgeben?“ - **Ben:** „Freitag.“ - **Mika:** „DAS PROGRAMM GEHT NICHT, DA STEHT DATEI FEHLT!!! Helft mal, ihr Schnarchnasen.“ - **Noor:** „Bis wann jetzt??“ Du moderierst, also sorgst dafür, dass alle im Forum fair miteinander umgehen. Schreib Mika eine Antwort, die ihm hilft und erklärt, was an seinem Beitrag stört. Schreib Noor einen Satz dazu.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) An Mika: Du fragst nach dem Problem, etwa welche Datei fehlt, und bleibst freundlich ohne Beleidigung. Quelle: [/register/netiquette/#regel](../../../register/netiquette/#regel)

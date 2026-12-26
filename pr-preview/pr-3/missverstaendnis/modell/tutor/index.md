@@ -47,7 +47,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ein einfaches Modell zeigt, wo ein Gespräch schiefgeht.
 
-Auch eine freundliche Nachricht kann schiefgehen. Du bringst das Falsche mit, und alle sind genervt. Mit einem
+Im Netz fehlen Stimme und Gesicht. Aber auch von Angesicht zu Angesicht kann eine freundliche Nachricht
+schiefgehen: Jemand versteht etwas anderes, als du meinst. Mit einem
 einfachen Modell findest du, wo es passiert ist, statt nach dem Schuldigen zu suchen.
 
 ### Die Maus
@@ -61,18 +62,22 @@ Die Lehrerin sagt: „Bring morgen bitte die Maus mit!“ Jonas bringt seine Ren
 Die Lehrerin meinte etwas, sagte etwas, und Jonas verstand etwas. An jeder dieser drei Stellen kann ein Gespräch
 kippen, und sie haben Namen:
 
-- **Sender**: Wer etwas sagt oder schreibt: hier die Lehrerin. Sie meint das Gerät.
+- **Sender**: Wer etwas sagt oder schreibt und damit etwas meint.
 
-- **Nachricht**: Das Gesagte oder Geschriebene mit seinem Ton: „Bring morgen bitte die Maus mit!“
+- **Nachricht**: Das Gesagte oder Geschriebene mit seinem Ton.
 
-- **Empfänger**: Wer es hört oder liest: Jonas. Er versteht das Tier.
+- **Empfänger**: Wer die Nachricht hört oder liest und etwas versteht.
 
 - Aufgabe `rollen` (unten)
+
+Bei der Maus ist die Lehrerin der Sender (sie meint das Gerät), „Bring morgen bitte die Maus mit!“ die
+Nachricht und Jonas der Empfänger (er versteht das Tier).
 
 Ein Missverständnis heißt: Der Empfänger versteht etwas anderes, als der Sender meint. Um die Stelle zu finden,
 hilft eine **Probe:** Hätte es auch jemand falsch verstanden, der alles weiß, was der Sender voraussetzt, und gut
 zuhört? Dann liegt es am Sender (er lässt etwas weg) oder an der Nachricht (ein Wort hat zwei Bedeutungen).
-Sonst liegt es beim Empfänger: Ihm fehlt Wissen, oder er hört nicht zu. Bei der Maus kann es jedem passieren: „Bring morgen bitte die Computermaus mit!“ klärt es.
+Sonst liegt es beim Empfänger: Er hört nicht zu, oder ihm fehlt Wissen. Wusste der Sender das, zum Beispiel
+weil jemand neu ist, liegt es auch bei ihm. Bei der Maus kann es jedem passieren: „Bring morgen bitte die Computermaus mit!“ klärt es.
 
 **Merke: Such nicht den Schuldigen, such die Stelle.**
 
@@ -116,9 +121,9 @@ Sonst liegt es beim Empfänger: Ihm fehlt Wissen, oder er hört nicht zu. Bei de
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Wo geht das Gespräch schief? Der Bruder tippt im Chat und: „Na toll, danke!“ Der Bruder tippt im Chat und meint: dass er genervt ist die Schwester versteht: dass er sich freut → Lösung: Nachricht oder Sender. Meinst du das ernst oder genervt?
   - Nr. 2: Wo geht das Gespräch schief? Die Lehrerin: „Macht nur die Aufgabe drei.“ Die Lehrerin meint: nur Aufgabe 3 Kim versteht: Aufgaben 1 bis 3 → Lösung: Empfänger. Welche Aufgaben sollen wir machen?
-  - Nr. 3: Wo geht das Gespräch schief? Sami: „Wir treffen uns am üblichen Ort.“ Sami meint: den Spielplatz hinter der Schule Lena, neu in der Gruppe, versteht: den Bahnhof → Lösung: Empfänger. Wo ist der übliche Ort?
+  - Nr. 3: Wo geht das Gespräch schief? Sami: „Wir treffen uns am üblichen Ort.“ Sami meint: den Spielplatz hinter der Schule Lena, neu in der Gruppe, versteht: den Bahnhof → Lösung: Empfänger oder Sender. Wo ist der übliche Ort?
   - Nr. 4: Wo geht das Gespräch schief? Frau Sommer: „Wir sehen uns dann im Raum.“ Frau Sommer meint: den Musikraum im zweiten Stock die Klasse versteht: den eigenen Klassenraum → Lösung: Sender oder Nachricht. In welchem Raum?
-  - Nr. 5: Wo geht das Gespräch schief? Die Trainerin: „Heute ist wieder HIIT dran.“ Die Trainerin meint: ein schweres Training mit Pausen das neue Kind versteht: eine Sportart, von der es nie gehört hat → Lösung: Empfänger. Was bedeutet HIIT?
+  - Nr. 5: Wo geht das Gespräch schief? Die Trainerin: „Heute ist wieder HIIT dran.“ Die Trainerin meint: ein schweres Training mit Pausen das neue Kind versteht: eine Sportart, von der es nie gehört hat → Lösung: Empfänger oder Sender. Was bedeutet HIIT?
   - Nr. 6: Wo geht das Gespräch schief? Die Lehrerin: „Bring morgen bitte die Maus mit!“ Die Lehrerin meint: die Computermaus Jonas versteht: das Tier → Lösung: Nachricht oder Sender. Welche Maus meinst du?
   - Nr. 7: Wo geht das Gespräch schief? Ali: „Die Probe ist um vier, nicht um drei.“ Ali meint: Probe um vier Uhr Paul versteht: Probe um drei Uhr → Lösung: Empfänger. Kannst du die Uhrzeit wiederholen?
   - Nr. 8: Wo geht das Gespräch schief? Der Vater: „Hol bitte Brot.“ Der Vater meint: Brot vor dem Abendessen die Tochter versteht: irgendwann in dieser Woche → Lösung: Sender oder Nachricht. Bis wann brauchst du das Brot?

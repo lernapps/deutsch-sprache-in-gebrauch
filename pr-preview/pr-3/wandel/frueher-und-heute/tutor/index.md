@@ -91,7 +91,7 @@ Lager für ein Heer, heute ist es ein einfaches Gasthaus.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Weiche Betten und gutes Essen galten damals als große Not. – Gutes Essen war auch früher nichts Schlimmes. Such den Fehler beim Wort „Elend“.
   - ✓ „Elend“ meinte damals, fern von zu Hause in der Fremde zu sein. – Er lebt weit weg von zu Hause. Es kann ihm dort trotzdem gut gehen.
-  - ✗ Der Ritter übertreibt, weil Ritter gern jammern. – Dann müsste das Wort „Elend“ heute und damals dasselbe meinen. Es tut das aber nicht.
+  - ✗ Der Ritter übertreibt und meint „Elend“ nur als Scherz. – Dann müsste das Wort „Elend“ heute und damals dasselbe meinen. Es tut das aber nicht.
   - ✗ „Elend“ war damals der Name seiner Burg. – Ein Name ist es nicht. Das Wort hat nur eine andere Bedeutung.
 - Lösung: „Elend“ meinte damals, fern von zu Hause in der Fremde zu sein.
 - Erklärung: Das Wort ist dasselbe geblieben, seine Bedeutung nicht.
