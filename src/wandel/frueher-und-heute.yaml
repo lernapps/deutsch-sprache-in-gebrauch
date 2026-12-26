@@ -6,56 +6,59 @@ scope: |
   Bei einem Bedeutungswandel bleibt das Wort gleich, aber es bedeutet heute etwas anderes als früher. „Elend“ hieß
   früher „in der Fremde“, heute „große Not“. Die neue Bedeutung ist nicht falsch: Sprache ändert sich.
 blocks:
+  - type: text
+    text: |
+      Bisher ging es darum, woher Wörter kommen. Ein Wort kann aber auch bleiben und trotzdem etwas anderes meinen. Das
+      merkst du, wenn du ein altes Märchen oder Lied liest und ein Satz plötzlich keinen Sinn mehr ergibt.
   - type: section
     id: einstieg
-    title: Ein Wort, zwei Zeiten
+    title: Ein seltsamer Ritter
     blocks:
-      - type: text
-        text: |
-          Ein Wort kann seit Jahrhunderten gleich klingen und doch etwas anderes meinen. Rate, was „Elend“ vor langer
-          Zeit hieß:
+      - type: example
+        title: Ein Ritter von damals (ausgedacht, in heutigem Deutsch)
+        blocks:
+          - type: text
+            text: |
+              „Seit drei Jahren lebe ich im **Elend**. Dabei esse ich gut und schlafe in weichen Betten.“
       - type: single-choice
-        id: elend-frueher
-        text: Was bedeutete „elend“ vor sehr langer Zeit?
+        id: ritter-elend
+        text: Wie kann beides wahr sein?
         options:
-          - text: sehr arm an Geld
+          - text: Weiche Betten und gutes Essen galten damals als große Not.
             correct: false
-            info: "Arm sein gehört erst später dazu. Ursprünglich geht es um einen Ort."
-          - text: krank und lange Zeit im Bett liegend
-            correct: false
-            info: "Von Krankheit war nicht die Rede. Ursprünglich geht es um einen Ort."
-          - text: müde von der Arbeit
-            correct: false
-            info: "Ursprünglich geht es nicht um Arbeit, sondern um einen Ort."
-          - text: in der Fremde, fern von zu Hause
+            info: "Gutes Essen war auch früher nichts Schlimmes. Such den Fehler beim Wort „Elend“."
+          - text: „Elend“ meinte damals, fern von zu Hause in der Fremde zu sein.
             correct: true
-            info: "Das alte Wort hängt mit „Land“ zusammen: im anderen Land."
-        explanation: "Wer fern von zu Hause leben musste, hatte es schwer. Daraus wurde die heutige Bedeutung „große Not“."
+            info: "Er lebt weit weg von zu Hause. Es kann ihm dort trotzdem gut gehen."
+          - text: Der Ritter übertreibt, weil Ritter gern jammern.
+            correct: false
+            info: "Dann müsste das Wort „Elend“ heute und damals dasselbe meinen. Es tut das aber nicht."
+          - text: „Elend“ war damals der Name seiner Burg.
+            correct: false
+            info: "Ein Name ist es nicht. Das Wort hat nur eine andere Bedeutung."
+        explanation: "Das Wort ist dasselbe geblieben, seine Bedeutung nicht."
   - type: section
     id: regel
     title: Gleiches Wort, neuer Sinn
     blocks:
-      - type: definition
-        term: Bedeutungswandel
-        explanation: "Ein Wort bleibt gleich, aber seine Bedeutung ändert sich mit der Zeit."
+      - type: text
+        text: |
+          Der Satz klingt nur heute widersprüchlich. „Elend“ hängt mit „Land“ zusammen und hieß: im anderen Land. Wer fern
+          von zu Hause leben musste, hatte es oft schwer, und so kam der Sinn „große Not“ dazu und setzte sich durch.
       - type: timeline
         events:
           - { date: 750, label: "um 750", title: "„elend“: aus der Fremde kommend" }
           - { date: 1050, label: "seit dem 11. Jahrhundert", title: "auch: bedürftig, unglücklich" }
           - { date: 2000, label: "heute", title: "arm, in großer Not" }
-      - type: table
-        caption: Zwei Beispiele
-        header: ["Wort", "früher, dann heute"]
-        rows:
-          - ["Herberge", "Lager für ein Heer, heute einfaches Gasthaus"]
-          - ["Geselle", "Gefährte, der Saal oder Zimmer teilte, heute Handwerker nach der Lehre"]
-      - type: note
-        title: "Merke: Die alte Bedeutung ist nicht die richtige"
-        blocks:
-          - type: text
-            text: |
-              Niemand muss heute „Herberge“ als Heerlager verstehen. Sprache ändert sich. Die alte Bedeutung erklärt nur,
-              woher die neue kommt.
+      - type: definition
+        term: Bedeutungswandel
+        explanation: "Ein Wort bleibt gleich, aber seine Bedeutung ändert sich mit der Zeit."
+      - type: text
+        text: |
+          Den alten Sinn findest du oft in einem verwandten Wort. In „Herberge“ steckt noch das „Heer“: Zuerst war es ein
+          Lager für ein Heer, heute ist es ein einfaches Gasthaus.
+
+          **Merke: Die alte Bedeutung ist nicht die richtige. Sie erklärt nur, woher die neue kommt.**
   - type: section
     id: uebung
     title: Übung
@@ -98,14 +101,14 @@ blocks:
         explanation: "Sprache ändert sich. Die alte Bedeutung ist nicht die richtigere."
       - type: single-choice
         id: alter-geselle
-        text: "In einem sehr alten Text steht: „Er war mir auf der Reise ein treuer Geselle.“ Was ist hier mit „Geselle“ gemeint?"
+        text: "In einem sehr alten Text steht: „Er war mir auf der Reise ein treuer Geselle.“ Spur: In „Geselle“ steckt „Saal“. Was ist gemeint?"
         options:
           - text: ein Handwerker, der seine Lehre beendet hat
             correct: false
             info: "Das ist die heutige Bedeutung. Der Text ist alt."
           - text: ein Gefährte, der mit einem unterwegs ist
             correct: true
-            info: "Früher war ein Geselle jemand, mit dem man die Unterkunft teilte."
+            info: "Ein Geselle war jemand, mit dem man den Saal oder das Zimmer teilte."
           - text: ein Lehrling, der noch nichts kann
             correct: false
             info: "Vom Lernen steht nichts im Satz."
