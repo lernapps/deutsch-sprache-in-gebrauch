@@ -67,9 +67,9 @@ Am Abend tippt er denselben Satz ins Klassenforum. Ben ist gekränkt.
 Aus dem Fund folgen die Regeln. Du siehst kein Gesicht, also **grüße und bitte** ausdrücklich. Du hörst keine
 Stimme, und Großbuchstaben liest man als Schreien, also schreib **nicht alles groß**. Andere lesen mit, also
 **kritisiere die Sache**, nicht die Person, und **stell niemanden bloß**. Gesendetes lässt sich oft nicht
-zurückholen, also **lies vor dem Senden**. Antworten bleiben stehen, also **lies erst**, ob sie schon dasteht.
+zurückholen, also **lies vor dem Senden**. Antworten bleiben stehen, also **lies erst**, ob deine Antwort schon dasteht.
 
-**Merke: Was Stimme und Gesicht sonst zeigen, musst du im Netz dazuschreiben oder weglassen.**
+**Merke: Was Stimme und Gesicht sonst zeigen, musst du im Netz dazuschreiben.**
 
 ### Übung
 

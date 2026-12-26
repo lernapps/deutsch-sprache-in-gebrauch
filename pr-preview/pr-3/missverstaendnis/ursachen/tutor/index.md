@@ -124,7 +124,7 @@ und Orte. Oder er hat **nicht aufgepasst** wie Tom (nicht zugehört oder nicht g
 
 - Aufgabe: Welche Ursache steckt dahinter?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Oma liest „Bring die Blätter mit“ und sammelt Laub. – mehrdeutiges Wort; Neu in der AG hört Sara: „Bring wie immer dein Set mit.“ – fehlendes Vorwissen; Jakob liest „Toll gemacht.“ und hält Spott für ein Lob. – Ton, Körpersprache; „Ich komme später.“ – Nachricht unvollständig; Tom tippt am Handy, während Lea den Termin nennt. – nicht zugehört
+- Lösung: Oma liest „Bring die Blätter mit“ und sammelt Laub. – mehrdeutiges Wort; Neu in der AG hört Sara: „Bring wie immer dein Set mit.“ – fehlendes Vorwissen; Jakob liest „Toll gemacht.“ und hält Spott für ein Lob. – Ton, Körpersprache; „Ich komme später.“ – Nachricht unvollständig; Tom tippt am Handy, während Lea den Termin nennt. – nicht aufgepasst
 - Erklärung: Jede Ursache hat eine eigene Hilfe.
 - Link: [../?via=tutor#frage-zu-ursache](../?via=tutor#frage-zu-ursache)
 
@@ -143,7 +143,7 @@ und Orte. Oder er hat **nicht aufgepasst** wie Tom (nicht zugehört oder nicht g
 
 ### Aufgabe verabredung-retten
 
-- Aufgabe: Nia ist neu in der Gruppe. Im Chat steht (ausgedacht): - **Jule:** „Wir treffen uns morgen am üblichen Ort.“ - **Nia:** „ok.“ - **Jule:** „Bringt die Sachen mit!“ Jule meint den Bolzplatz am Bach um 15 Uhr, mit Ball und Wasser. Nia wartet am nächsten Tag ohne alles auf dem Schulhof. Jule sagt: „Sie hat doch ok geschrieben!“ Erkläre Jule, welche zwei Ursachen hier zusammenkamen, schreib seine Nachricht neu und nenne eine Frage, die Nia hätte stellen können.
+- Aufgabe: Nia ist neu in der Gruppe. Im Chat steht (ausgedacht): - **Jule:** „Wir treffen uns morgen am üblichen Ort.“ - **Nia:** „ok.“ - **Jule:** „Bringt die Sachen mit!“ Jule meint den Bolzplatz am Bach um 15 Uhr, mit Ball und Wasser. Nia wartet am nächsten Tag ohne alles auf dem Schulhof. Jule sagt: „Sie hat doch ok geschrieben!“ Erkläre Jule, welche zwei Ursachen hier zusammenkamen, schreib Jules Nachricht neu und nenne eine Frage, die Nia hätte stellen können.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) „Der übliche Ort“: Nia ist neu, ihr fehlt Vorwissen. Quelle: [/missverstaendnis/ursachen/#regel](../../../missverstaendnis/ursachen/#regel)

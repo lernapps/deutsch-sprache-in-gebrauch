@@ -76,9 +76,9 @@ Nachricht und Jonas der Empfänger (er versteht das Tier).
 Ein Missverständnis heißt: Der Empfänger versteht etwas anderes, als der Sender meint. Um die Stelle zu finden,
 hilft eine **Probe:** Hätte es auch jemand falsch verstanden, der alles weiß, was der Sender voraussetzt, und gut
 zuhört? Dann liegt es am Sender (er lässt etwas weg) oder an der Nachricht (ein Wort hat zwei Bedeutungen).
-Sender und Nachricht gehören oft zusammen: Wer etwas weglässt, schickt eine unvollständige Nachricht, dann
-stimmt beides. Sonst liegt es beim Empfänger: Er hört nicht zu, oder ihm fehlt Wissen. Wusste der Sender das, zum Beispiel
-weil jemand neu ist, liegt es auch bei ihm. Bei der Maus kann es jedem passieren: „Bring morgen bitte die Computermaus mit!“ klärt es.
+Sonst liegt es beim Empfänger: Er hört nicht zu, oder ihm fehlt Wissen. Wusste der Sender das, zum Beispiel
+weil jemand neu ist, liegt es auch bei ihm.
+Sender und Nachricht gehören oft zusammen: Wer etwas weglässt, schickt eine unvollständige Nachricht, dann stimmt beides. Bei der Maus kann es jedem passieren: „Bring morgen bitte die Computermaus mit!“ klärt es.
 
 **Merke: Such nicht den Schuldigen, such die Stelle.**
 
@@ -133,7 +133,7 @@ weil jemand neu ist, liegt es auch bei ihm. Bei der Maus kann es jedem passieren
 
 ### Aufgabe schuld
 
-- Aufgabe: Mia sagt: „Die Maus ist allein Jonas’ Fehler.“ Was spricht dagegen?
+- Aufgabe: Mia sagt: „Das Missverständnis ist allein Jonas’ Fehler.“ Was spricht dagegen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Jonas hätte beim Zuhören die Augen schließen und länger nachdenken sollen. – Zuhören hat er, das Wort selbst lässt zwei Dinge zu.
