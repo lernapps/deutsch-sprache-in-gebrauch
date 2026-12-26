@@ -159,7 +159,7 @@ blocks:
       - type: open-task
         id: entwuerfe-sommer
         task: |
-          Jonas will der Schulleiterin Frau Sommer sagen, dass er morgen wegen eines Zahnarzttermins später kommt. Er hat
+          Jonas will der Schulleiterin Frau Sommer sagen, dass er morgen wegen eines Zahnarzttermins erst zur dritten Stunde kommt. Er hat
           zwei Entwürfe (ausgedacht):
 
           **1:** „hey frau sommer, komm morgen später, zahnarzt, sry“
@@ -173,10 +173,10 @@ blocks:
             source: /register/passend-waehlen/#regel
           - text: "Entwurf 2 ist geschraubt: Frau Sommer muss suchen, was überhaupt gemeint ist."
             source: /register/passend-waehlen/#regel
-          - text: "Deine Nachricht hat Anrede und Gruß, ganze Sätze und sagt: morgen später, wegen des Zahnarzts."
+          - text: "Deine Nachricht hat Anrede und Gruß, ganze Sätze und sagt: morgen erst zur dritten Stunde, wegen des Zahnarzts."
             source: /register/passend-waehlen/#regel
         solution: |
           „1 ist zu locker: ‚hey‘ und ‚sry‘ sagt man unter Freunden, nicht zur Schulleiterin. 2 ist geschraubt: Man muss
           lange lesen, bis man den Zahnarzt findet.“
-          Neu: „Sehr geehrte Frau Sommer, morgen komme ich wegen eines Zahnarzttermins später. Mit freundlichen Grüßen,
+          Neu: „Sehr geehrte Frau Sommer, morgen komme ich wegen eines Zahnarzttermins erst zur dritten Stunde. Mit freundlichen Grüßen,
           Jonas“

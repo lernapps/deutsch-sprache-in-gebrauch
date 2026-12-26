@@ -82,18 +82,18 @@ blocks:
             info: "„ä“ ist deutsch."
           - text: "an der Schreibung mit „th“ oder „sh“"
             correct: false
-            info: "Kommt hier nicht vor."
+            info: "Fehlt hier."
         explanation: "Zwei Stellen zugleich: Endung und Betonung."
         hint: "Sprich das Wort laut und geh alle vier Stellen durch."
       - type: matching
         id: stelle-erklaeren
-        text: "Welche Erklärung passt zu welchem Wort?"
+        text: "Wo verrät sich jedes Wort?"
         pairs:
-          - { left: "buchstabieren", right: "fremde Endung an einem deutschen Stamm" }
-          - { left: "Büro", right: "sieht deutsch aus, wird aber am Ende betont" }
-          - { left: "Wein", right: "kam aus dem Lateinischen und hat sich ganz angepasst" }
-          - { left: "Shampoo", right: "die Schreibung ist noch englisch" }
-        explanation: "Herkunft und Aussehen sind zweierlei."
+          - { left: "Station", right: "am Ende des Wortes" }
+          - { left: "Thema", right: "an zwei Buchstaben am Anfang" }
+          - { left: "Cousin", right: "an der französischen Aussprache" }
+          - { left: "Wein", right: "gar nicht, obwohl es von außen kam" }
+        explanation: "Jedes Wort anders."
       - type: multiple-choice
         id: noch-fremd
         text: Alle vier Wörter kamen aus anderen Sprachen. Welche sind heute noch Fremdwörter?
@@ -103,7 +103,7 @@ blocks:
             info: "„Sh“ und „oo“ sind englische Schreibung."
           - text: Zucker
             correct: false
-            info: "Nichts Fremdes mehr, es ist angepasst."
+            info: "Ist angepasst."
           - text: Cousin
             correct: true
             info: "Die französische Aussprache ist geblieben."
@@ -166,11 +166,11 @@ blocks:
             source: /herkunft/erbwort-lehnwort-fremdwort/#regel
           - text: "„Team“ und „Computer“ sind Fremdwörter: Man spricht sie noch englisch („Tiem“, „Kompjuter“)."
             source: /herkunft/fremdwoerter-erkennen/#regel
-          - text: "„halbiert“: Die fremde Endung „-ieren“ steht am deutschen „halb“. Ein Merkmal ist kein Beweis."
+          - text: "„halbiert“: Die fremde Endung „-ieren“ steht am deutschen „halb“. Es ist im Deutschen gebildet, nicht geholt: Ein Merkmal ist kein Beweis."
             source: /herkunft/fremdwoerter-erkennen/#regel
           - text: "Ich habe Tom widersprochen: Dass ein Wort von anderswo kam, macht es noch nicht zum Fremdwort."
             source: /herkunft/erbwort-lehnwort-fremdwort/#regel
         solution: |
           „Tom, ‚Küche‘ und ‚Keks‘ sind Lehnwörter: Sie klingen längst deutsch. ‚Team‘ und ‚Computer‘ sind Fremdwörter, man spricht sie noch englisch. ‚halbiert‘ hat die
-          Endung ‚-ieren‘, aber der Stamm ‚halb‘ ist deutsch. Also: Von anderswo geholt heißt noch lange nicht
+          Endung ‚-ieren‘, aber der Stamm ‚halb‘ ist deutsch: Es wurde nicht geholt, sondern bei uns gebildet. Also: Von anderswo geholt heißt noch lange nicht
           Fremdwort, und streichen müssen wir nichts, was alle verstehen.“

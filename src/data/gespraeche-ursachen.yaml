@@ -68,7 +68,7 @@
   satz: Um fünf, okay?
   meint: dass sie um fünf den Hund ausführt
   versteht: dass er um fünf kocht
-  stellen: sender nachricht
+  stellen: sender nachricht empfaenger
   ursachen: unvollstaendig zuhoeren
   frage: Was soll um fünf passieren?
 - id: turnschuhe

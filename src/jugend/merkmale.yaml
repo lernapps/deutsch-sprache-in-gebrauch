@@ -51,8 +51,8 @@ blocks:
           Die Nachricht zeigt, woran man sie erkennt. Aber die Merkmale beantworten verschiedene Fragen, darum kann ein
           Wort mehrere haben. **Wie stark?** Verstärker wie „mega“, „voll“, „übelst“. **Woher?** Wörter aus dem Englischen
           wie „chillen“, „nice“, „lost“. **Wie kurz?** Abkürzungen wie „lol“ oder „hdl“ (hab dich lieb). **Was bedeutet es
-          jetzt?** Alte Wörter mit neuem Sinn: „krass“ heißt auch „großartig“. „Nice“ ist also aus dem Englischen und
-          gleichzeitig ein Urteil.
+          jetzt?** Alte Wörter mit neuem Sinn: „krass“ heißt auch „großartig“. Ein Wort wie „nice“ kommt also
+          aus dem Englischen und lobt zugleich.
 
           Warum machen Menschen das? So zeigen sie, wer **dazugehört**, sie **grenzen** sich ab (etwa von Erwachsenen) und
           haben **Spaß** am Spiel. Deshalb ändern sich die Wörter schnell: Was alle sagen, grenzt nichts mehr ab.
@@ -66,7 +66,7 @@ blocks:
         id: merkmal-beispiel
         text: "Welches Merkmal fällt beim Beispiel am stärksten auf?"
         pairs:
-          - { left: "„Echt lustig!“", right: "Verstärker" }
+          - { left: "„Voll lustig!“", right: "Verstärker" }
           - { left: "„Bist du safe dabei?“", right: "Wort aus dem Englischen" }
           - { left: "„kp, frag Ali.“ (kein Plan)", right: "Abkürzung" }
           - { left: "„Fettes Geschenk!“", right: "neue Bedeutung eines Wortes" }
@@ -167,9 +167,9 @@ blocks:
           - text: "Jugendwörter verwendet man nur in der Schule, danach vergisst man sie."
             correct: false
             info: "Der Opa hat das Wort ja noch nicht vergessen."
-          - text: "Das Wort war Umgangssprache der Erwachsenen und nie ein Jugendwort."
+          - text: "Nur Menschen im Alter des Opas dürfen heute „dufte“ sagen."
             correct: false
-            info: "Er sagt ja selbst „zu meiner Zeit“: Es war damals sein Wort."
+            info: "Niemand verbietet ein Wort. Es wird nur kaum noch benutzt."
           - text: "Der Opa spricht eine andere Sprache als du."
             correct: false
             info: "Es ist Deutsch, nur mit anderen Wörtern."

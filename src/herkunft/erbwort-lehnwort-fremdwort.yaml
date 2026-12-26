@@ -51,7 +51,7 @@ blocks:
           schon immer da:
       - type: definition
         term: Erbwort
-        explanation: "Ein geerbtes Wort: Keine andere Sprache hat es geliefert. Es war schon in der Sprache der Germanen, aus der sich das Deutsche entwickelt hat, zum Beispiel „Vater“, „Hand“, „Haus“."
+        explanation: "Ein geerbtes Wort: Es wurde nicht aus einer anderen Sprache geholt, sondern von den germanischen und noch älteren Vorfahren des Deutschen geerbt, zum Beispiel „Vater“, „Hand“, „Haus“."
       - type: text
         text: |
           Ähnlich heißt dabei nicht geliehen: Englisch „father“ und lateinisch „pater“ sehen „Vater“ ähnlich, weil alle drei
@@ -164,18 +164,18 @@ blocks:
               seed: 1
       - type: multiple-choice
         id: fremdwoerter-im-satz
-        text: "Lies den Satz: „Im Restaurant steht am Fenster ein Computer neben der alten Mauer.“ Welche Nomen sind Fremdwörter?"
+        text: "Lies den Satz: „Der Friseur stellt das Shampoo neben die Schere und den Kamm.“ Welche Nomen sind Fremdwörter?"
         options:
-          - text: "Restaurant"
+          - text: "Friseur"
             correct: true
-            info: "Die französische Aussprache am Ende ist geblieben."
-          - text: "Fenster"
+            info: "Am Ende spricht man es französisch: „-ör“."
+          - text: "Schere"
             correct: false
-            info: "Kam aus dem Lateinischen, hat sich aber angepasst."
-          - text: "Computer"
+            info: "Sprich und schreib es: nichts Fremdes."
+          - text: "Shampoo"
             correct: true
-            info: "Man spricht es englisch: „kom-pju-ter“."
-          - text: "Mauer"
+            info: "„Sh“ und „oo“ sind englische Schreibung."
+          - text: "Kamm"
             correct: false
-            info: "Früh geholt, klingt heute ganz deutsch."
+            info: "Sprich und schreib es: nichts Fremdes."
         explanation: "Fremdwörter zeigen ihre Herkunft noch."

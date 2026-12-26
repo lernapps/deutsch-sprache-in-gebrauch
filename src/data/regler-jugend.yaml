@@ -46,9 +46,9 @@
   zuRechts: „hat mir gefallen“
 - botschaft: film
   stufe: 5
-  text: Der Film hat mir außerordentlich gut gefallen.
+  text: Die Filmvorführung war für mich außerordentlich erfreulich.
   zuLinks: "-"
-  zuRechts: „außerordentlich“
+  zuRechts: „Filmvorführung“ und „außerordentlich erfreulich“
 - botschaft: party
   stufe: 1
   text: Die Party gestern war übelst nice.

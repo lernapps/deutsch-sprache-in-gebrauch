@@ -78,8 +78,8 @@ blocks:
         text: "Welche Ursache steckt dahinter?"
         pairs:
           - { left: "Oma liest „Bring die Blätter mit“ und sammelt Laub.", right: "mehrdeutiges Wort" }
-          - { left: "Neu im Verein hört Ali: „Wir treffen uns bei Kalle.“", right: "fehlendes Vorwissen" }
-          - { left: "„Na super“, sagt Mia und rollt mit den Augen.", right: "Ton, Körpersprache" }
+          - { left: "Neu in der AG hört Sara: „Bring wie immer dein Set mit.“", right: "fehlendes Vorwissen" }
+          - { left: "Jakob liest „Toll gemacht.“ und hält Spott für ein Lob.", right: "Ton, Körpersprache" }
           - { left: "„Ich komme später.“", right: "Nachricht unvollständig" }
           - { left: "Tom tippt am Handy, während Lea den Termin nennt.", right: "nicht zugehört" }
         explanation: "Jede Ursache hat eine eigene Hilfe."
@@ -121,7 +121,7 @@ blocks:
         points:
           - text: "„Der übliche Ort“: Nia ist neu, ihr fehlt Vorwissen."
             source: /missverstaendnis/ursachen/#regel
-          - text: "„Die Sachen“: Die Nachricht ist unvollständig."
+          - text: "„Die Sachen“ und die fehlende Uhrzeit: Die Nachricht ist unvollständig."
             source: /missverstaendnis/ursachen/#regel
           - text: "Deine neue Nachricht nennt Spielplatz hinter der Schule, morgen um 15 Uhr, Ball und Wasser."
             source: /missverstaendnis/ursachen/#regel
@@ -129,6 +129,6 @@ blocks:
             source: /missverstaendnis/ursachen/#regel
         solution: |
           „Sami, Nia ist neu und kennt den ‚üblichen Ort‘ nicht: Ihr fehlt Vorwissen. Und ‚die Sachen‘ ist unvollständig,
-          das kann alles sein. Besser: ‚Wir treffen uns morgen um 15 Uhr auf dem Spielplatz hinter der Schule. Bringt
+          das kann alles sein, und die Uhrzeit fehlt. Besser: ‚Wir treffen uns morgen um 15 Uhr auf dem Spielplatz hinter der Schule. Bringt
           Ball und Wasser mit.‘ Nia hätte fragen können: ‚Wo ist der übliche Ort und welche Sachen?‘ Ihr ‚ok.‘ hieß nur,
           dass sie die Nachricht gelesen hat.“

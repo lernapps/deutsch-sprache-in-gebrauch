@@ -62,9 +62,9 @@ blocks:
       - type: text
         text: |
           Ein Missverständnis heißt: Der Empfänger versteht etwas anderes, als der Sender meint. Um die Stelle zu finden,
-          hilft eine **Probe:** Hätte es jeder andere auch falsch verstehen können? Dann liegt es am Sender (er lässt etwas
-          weg) oder an der Nachricht (ein Wort hat zwei Bedeutungen). Nur dieser Empfänger? Dann liegt es bei ihm, etwa
-          weil er nicht zuhört. Bei der Maus kann es jedem passieren: „Bring morgen bitte die Computermaus mit!“ klärt es.
+          hilft eine **Probe:** Hätte es auch jemand falsch verstanden, der alles weiß, was der Sender voraussetzt, und gut
+          zuhört? Dann liegt es am Sender (er lässt etwas weg) oder an der Nachricht (ein Wort hat zwei Bedeutungen).
+          Sonst liegt es beim Empfänger: Ihm fehlt Wissen, oder er hört nicht zu. Bei der Maus kann es jedem passieren: „Bring morgen bitte die Computermaus mit!“ klärt es.
 
           **Merke: Such nicht den Schuldigen, such die Stelle.**
   - type: section

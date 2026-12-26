@@ -128,9 +128,9 @@ blocks:
         id: radio-wird-nachricht
         text: "Du gibst die Radiomeldung „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uhr“ als Sprachnachricht an deine Freundin weiter. Was passt?"
         options:
-          - text: "„Du, das geht um sechs los.“"
+          - text: "„Du, die Stadt sagt, die Sitzung geht um sechs los.“"
             correct: true
-            info: "Das Medium bleibt laut, die Haltung wird nah."
+            info: "Inhalt und Medium bleiben, die Haltung wird nah."
           - text: "„Nach Angaben der Stadt beginnt die Sitzung um achtzehn Uhr.“"
             correct: false
             info: "Das ist der Radioton, gesprochen, aber fern."

@@ -78,12 +78,12 @@ blocks:
           - text: "„Ich sehe das anders, weil die Zahlen nicht passen.“"
             correct: true
             info: "Kritik an der Sache mit Grund."
-          - text: "„Deine Idee ist totaler Quatsch, du Anfänger.“"
+          - text: "„Danke, hat sich erledigt 🙄“"
             correct: false
-            info: "Sie greift die Person an."
-          - text: "„ANTWORTET MAL ENDLICH!“"
+            info: "Die verdrehten Augen machen aus dem Dank Spott."
+          - text: "„??“"
             correct: false
-            info: "Alles groß und drängend."
+            info: "Ohne Gruß und Frage weiß niemand, was du willst, und es wirkt drängend."
         explanation: "Freundlich und klar geht auch mit Kritik."
       - type: single-choice
         id: schon-beantwortet
