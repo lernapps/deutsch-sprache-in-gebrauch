@@ -5,7 +5,7 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-Plan: `.vibe/plans/01-deutsch-sprache-in-gebrauch.md`. Auftrag: lernapps/apps#1494 (gemeinsame Regeln des Epics in
+Pläne: `.vibe/plans/01-deutsch-sprache-in-gebrauch.md` (erste Version), `02-ueberarbeitung.md` (Umbau nach Nachtrag 7). Auftrag: lernapps/apps#1494 (gemeinsame Regeln des Epics in
 #488, Spiegel in `docs/konzepte/epic/` des Branches `konzepte/deutsch` von lernapps/app-templates).
 
 ## Curriculum
@@ -29,9 +29,19 @@ Jedes Kapitel beginnt mit `wiederholung` (`recap`).
 
 ## Content structure
 
-Seite: `einstieg` (Frage zum Ausprobieren, dann die Antwort), Erklärung (`regel`/`beispiel`, Gegenbeispiel,
-typischer Fehler als Kasten „Merke“), `uebung` (von erkennen über anwenden bis offen). Mindestens vier Übungen,
-nicht alle derselben Art. Das letzte Blatt jedes Kapitels endet mit `open-task` mit Prüfpunkten und Musterlösung.
+Jede Inhaltsseite, in dieser Reihenfolge (Vorbild: Kapitel „Wandel“ in lernapps/deutsch-sprache-und-wirkung):
+
+1. Ein Textblock: knüpft an die vorige Seite an und sagt, wozu das Kind es braucht, an einer Lage aus seinem Leben
+   (nie „Hier lernst du“, nie „Rate:“).
+2. `einstieg`: ein Fund (`example` oder Text) und eine Frage, bei der das Kind selbst etwas bemerkt.
+3. `regel`: eine zusammenhängende Erklärung als Fließtext, die diesen Fund erklärt, mit genau einem **Merke:**.
+   Definitionskarten nur für neue Fachwörter (Glossar), sie wiederholen nichts aus dem Text. Keine zweite Box oder
+   Tabelle mit demselben Inhalt. Höchstens vier Text-/Definitionsblöcke am Stück, dann eine kleine Übung dazwischen.
+4. `uebung`: begründen und anwenden. Überlappen Kategorien (fremde Merkmale, Arten des Wandels, Jugendmerkmale),
+   ist die Überlappung selbst Thema der Aufgabe.
+5. Am Ende jedes Kapitels (letzte Seite; `passend-waehlen` hat auch eine) `offen`: `open-task` mit abgedrucktem,
+   ausgedachtem Material und Adressat, die mehr verlangt als die Aufgaben davor. 3–4 Prüfpunkte nennen den Inhalt,
+   der an diesem Material stehen muss (nie nur „begründe mit weil“). Die Musterlösung erfüllt genau diese Punkte.
 
 ## Terminology
 
@@ -45,7 +55,7 @@ keine abwertenden Beispiele, keine echten Personen oder Marken.
 
 ## Exercise patterns
 
-- Einstieg: `single-choice` mit 4 Optionen.
+- Einstieg: Fund plus `single-choice` oder `multiple-choice` mit 4 Optionen.
 - Begriffe und Regeln: `matching`, `multiple-choice`, `true-false`.
 - `Wortnetz`, Modus `steckbrief` (Kapitel herkunft, wandel): Daten `src/data/steckbriefe.yaml`.
 - `Regler` (naehe, jugend, register): Daten `src/data/regler-*.yaml`.
@@ -57,7 +67,7 @@ keine abwertenden Beispiele, keine echten Personen oder Marken.
   `src/data/gespraeche-ursachen.yaml` (Seite `ursachen`), verschiedene Gespräche.
 - Zweite, schwerere Runde nach der ersten: `Regler` mit `nah: true` (Nachbarstufe als Ablenker), `Wortnetz` mit
   `ohneSpur: true` (Lehn- oder Fremdwort am Wort).
-- Offen: `open-task`.
+- Offen: `open-task` (siehe Content structure).
 
 Optionen: immer 4 bei `single-choice`; die richtige steht an wechselnder Stelle. Die Laufzeit
 mischt je Aufgabe fest, die Quellreihenfolge ist also nicht die angezeigte: nach dem Build in `_site/` nachsehen.
@@ -95,4 +105,4 @@ Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `src/app.yaml` eintrag
 - Etiketten in Fassungen nennen das Medium nicht („Auf dem Display“ statt „Chat“).
 - Matching nicht über gemeinsame Wörter oder Buchstaben lösbar.
 - Zu jeder neuen Aufgabe prüfen, ob die Antwort direkt darüber steht (Beispielwörter nicht wiederverwenden).
-- Die Probe im Modell: „Hätte es jeder andere auch falsch verstanden?“ Stellen in den Daten folgen ihr.
+- Die Probe im Modell: „Hätte es auch jemand falsch verstanden, der alles Vorausgesetzte weiß und gut zuhört?“ Stellen in den Daten folgen ihr.

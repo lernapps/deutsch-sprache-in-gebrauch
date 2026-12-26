@@ -1,7 +1,7 @@
 # K-13 Regler: Jugendsprache (Stufe 1) bis sehr förmliches Standarddeutsch (Stufe 5). Beispiele: Wörter, die um 2020 viel benutzt wurden; sie ändern sich.
 - botschaft: aufgabe
   stufe: 1
-  text: Die Mathe-Aufgabe war so lost, ich hab nix gecheckt.
+  text: Bei der Mathe-Aufgabe war ich voll lost, hab nix gecheckt.
   zuLinks: „lost“, „nix“ und „gecheckt“
   zuRechts: "-"
 - botschaft: aufgabe
@@ -46,9 +46,9 @@
   zuRechts: „hat mir gefallen“
 - botschaft: film
   stufe: 5
-  text: Der Film hat mir außerordentlich gut gefallen.
+  text: Die Filmvorführung war für mich außerordentlich erfreulich.
   zuLinks: "-"
-  zuRechts: „außerordentlich“
+  zuRechts: „Filmvorführung“ und „außerordentlich erfreulich“
 - botschaft: party
   stufe: 1
   text: Die Party gestern war übelst nice.
@@ -91,9 +91,9 @@
   zuRechts: klare Wörter
 - botschaft: pause
   stufe: 4
-  text: Hättest du Lust, mit uns eine Pause zu machen?
+  text: Hätten Sie Lust, mit uns eine Pause zu machen?
   zuLinks: "-"
-  zuRechts: „Hättest du Lust“
+  zuRechts: „Hätten Sie Lust“
 - botschaft: pause
   stufe: 5
   text: Darf ich Sie einladen, mit uns eine Erholungspause einzulegen?

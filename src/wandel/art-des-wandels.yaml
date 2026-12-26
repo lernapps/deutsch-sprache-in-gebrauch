@@ -7,80 +7,119 @@ scope: |
   klingen (Verbesserung, Verschlechterung) oder wegen einer Ähnlichkeit auf etwas anderes übertragen sein
   (Übertragung).
 blocks:
+  - type: text
+    text: |
+      Du weißt: Ein Wort kann seinen Sinn ändern. Aber „er ist anders geworden“ erklärt wenig. Wenn du jemandem sagen
+      willst, warum ein alter Text komisch klingt, brauchst du genauere Fragen.
   - type: section
     id: einstieg
-    title: Besser oder schlechter?
+    title: Vier Wörter, früher und heute
+    blocks:
+      - type: example
+        title: Vier Wörter
+        blocks:
+          - type: text
+            text: |
+              - **Knecht:** früher ein junger Krieger, heute jemand, der anderen dienen muss.
+              - **Minister:** früher Diener, heute jemand in der Regierung.
+              - **Hochzeit:** früher jedes große Fest, heute die Heirat.
+              - **Maus:** ein kleines Tier, heute auch das Gerät am Computer.
+      - type: multiple-choice
+        id: wertung-fund
+        text: Bei welchen zwei Wörtern hat sich geändert, ob das Wort gut oder gering klingt?
+        options:
+          - text: Knecht
+            correct: true
+            info: "Ein Krieger war angesehen, wer dienen muss, weniger."
+          - text: Minister
+            correct: true
+            info: "Aus dem Diener wurde jemand mit hohem Amt."
+          - text: Hochzeit
+            correct: false
+            info: "Feste bleiben Feste. Hier sind es nur weniger Arten von Festen."
+          - text: Maus
+            correct: false
+            info: "Das Tier und das Gerät klingen weder besser noch schlechter."
+        explanation: "Nicht jeder Wandel ist gleich: Bei zwei Wörtern ändert sich die Achtung, bei den anderen etwas anderes."
+  - type: section
+    id: regel
+    title: Drei Fragen
     blocks:
       - type: text
         text: |
-          Vergleichst du früher und heute, siehst du, was sich geändert hat. Dafür gibt es fünf Arten. Rate zuerst:
-      - type: single-choice
-        id: minister-raten
-        text: "„Minister“ hieß früher „Diener“, heute ist es jemand in der Regierung. Wie klingt das Wort heute?"
-        options:
-          - text: genauso wie früher
-            correct: false
-            info: "Ein Mitglied der Regierung hat ein hohes Amt, ein Diener nicht."
-          - text: angesehener als früher
-            correct: true
-            info: "Aus dem Diener wurde jemand mit hohem Amt."
-          - text: schlechter als früher
-            correct: false
-            info: "Ein hohes Amt gilt als etwas Gutes."
-          - text: Man kann es nicht vergleichen.
-            correct: false
-            info: "Doch: Frag, ob heute mehr oder weniger Achtung mitschwingt."
-        explanation: "Wenn ein Wort angesehener klingt als früher, nennt man das Verbesserung."
-  - type: section
-    id: regel
-    title: Fünf Arten
-    blocks:
-      - type: definition
-        term: Erweiterung
-        explanation: "Das Wort meint heute mehr als früher. „fertig“: früher „bereit zur Fahrt“, heute bei allem, was bereit oder zu Ende ist."
+          Die vier Wörter haben sich verschieden verändert. Drei Fragen machen das sichtbar. **Erstens: Meint das Wort heute
+          mehr oder weniger Dinge?** „Hochzeit“ meint weniger:
       - type: definition
         term: Verengung
-        explanation: "Das Wort meint heute weniger als früher. „Mut“: früher jede Stimmung, heute nur Tapferkeit."
+        explanation: "Das Wort meint heute weniger als früher, wie „Hochzeit“."
+      - type: definition
+        term: Erweiterung
+        explanation: "Das Wort meint heute mehr als früher, wie „fertig“: früher „bereit zur Fahrt“, heute alles, was bereit oder zu Ende ist."
       - type: single-choice
         id: welche-frage
-        text: "„Hochzeit“ meinte früher jedes große Fest, heute nur noch die Heirat. Welche Frage führt dich zur Art?"
+        text: "„fahren“ hieß früher jedes Fortbewegen, auch zu Fuß. Heute braucht man dafür ein Fahrzeug. Welche Frage führt dich zur Art?"
         options:
           - text: "Meint das Wort heute mehr oder weniger Dinge als früher?"
             correct: true
-            info: "Weniger: Das ist eine Verengung."
-          - text: "Klingt das Wort heute höflicher oder gröber als früher?"
+            info: "Weniger: Zu Fuß gehört nicht mehr dazu. Das ist eine Verengung."
+          - text: "Klingt das Wort heute angesehener oder geringer als früher?"
             correct: false
             info: "Am Ansehen hat sich hier wenig geändert."
           - text: "Sieht das neue Ding dem alten in der Form ähnlich?"
             correct: false
-            info: "Eine Heirat ist ein Fest, kein Bild für ein Fest."
-          - text: "Stammt das Wort aus einer anderen Sprache?"
+            info: "Ein Fahrzeug ist kein Bild für das Gehen."
+          - text: "Stammt das Wort aus einer anderen Sprache als früher?"
             correct: false
             info: "Das fragt nach der Herkunft, nicht nach dem Wandel."
-        explanation: "Verengung: heute weniger Dinge als früher."
+        explanation: "Verengung: heute weniger Fälle als früher."
+      - type: text
+        text: |
+          **Zweitens: Klingt das Wort heute angesehener oder geringer?**
       - type: definition
         term: Verbesserung
-        explanation: "Das Wort klingt heute angesehener. „Minister“: früher Diener, heute Regierungsmitglied."
+        explanation: "Das Wort klingt heute angesehener, wie „Minister“."
       - type: definition
         term: Verschlechterung
-        explanation: "Das Wort klingt heute geringer. „Knecht“: früher ein junger Krieger, heute jemand, der anderen dienen muss."
+        explanation: "Das Wort klingt heute geringer, wie „Knecht“."
+      - type: single-choice
+        id: gemein-frage
+        text: "„gemein“ hieß früher „allen gemeinsam“. Heute heißt es „niederträchtig“. Welche Art ist das?"
+        options:
+          - text: "Erweiterung: Heute meint es mehr als früher."
+            correct: false
+            info: "Ob es mehr oder weniger Dinge sind, ist hier nicht die Hauptsache."
+          - text: "Verengung: Heute meint es weniger als früher."
+            correct: false
+            info: "Es geht nicht um die Zahl der Dinge, sondern um das Ansehen."
+          - text: "Verschlechterung: Das Wort klingt heute geringer."
+            correct: true
+            info: "Aus „allen gemeinsam“ wurde ein Vorwurf."
+          - text: "Verbesserung: Das Wort klingt heute angesehener."
+            correct: false
+            info: "Heute ist es ein Vorwurf."
+        explanation: "Die zweite Frage, nach dem Ansehen, führt zur Art."
+      - type: text
+        text: |
+          **Drittens: Steckt ein Bild dahinter?** Manchmal bekommt ein Wort einen neuen Sinn, weil etwas ähnlich aussieht:
+          „Kopf“ hieß zuerst „Becher“, und der Schädel sieht ihm ähnlich.
       - type: definition
         term: Übertragung
-        explanation: "Wegen einer Ähnlichkeit bekommt ein Wort etwas Neues zu meinen. „Kopf“: früher „Becher“, heute das Haupt, wegen der Form."
-      - type: note
-        title: "Merke: Ein Bild geht vor"
-        blocks:
-          - type: text
-            text: |
-              Steckt eine Ähnlichkeit dahinter (Form, Aussehen), ist es eine Übertragung, auch wenn das Wort jetzt mehr
-              Dinge meint.
+        explanation: "Wegen einer Ähnlichkeit meint ein Wort etwas Neues."
+      - type: text
+        text: |
+          Die Fragen schließen sich nicht aus. „Maus“ meint heute auch ein zweites Ding, also mehr. Trotzdem nennt man es
+          Übertragung, weil das Gerät wegen seiner Form an das Tier erinnert.
+
+          Auch Umfang und Ansehen können zusammenkommen: Ändert sich das Ansehen, nennt man den Wandel meist danach.
+
+          **Merke: Steckt ein Bild dahinter, ist es eine Übertragung, auch wenn das Wort jetzt mehr meint.**
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: matching
         id: art-zuordnen
-        text: "Welche Art des Wandels ist es?"
+        text: "Welche Art des Wandels ist es? Frag jeweils zuerst, ob ein Bild dahintersteckt."
         pairs:
           - { left: "„Schlange“: erst nur das Tier, heute auch Menschen hintereinander", right: "Übertragung" }
           - { left: "„Sache“: erst ein Streit vor Gericht, heute jedes Ding", right: "Erweiterung" }
@@ -107,22 +146,26 @@ blocks:
               seed: 1
   - type: section
     id: offen
-    title: Dein Wandel
+    title: Aylins Wandposter
     blocks:
       - type: open-task
-        id: eigener-wandel
+        id: poster-pruefen
         task: |
-          Die Wörter „teilen“ und „folgen“ benutzt du heute auch im Netz. Wähle eins. Schreib, was es früher und was es
-          heute meint und welche Art des Wandels es ist. Begründe mit „weil“.
+          Deine Mitschülerin Aylin macht ein Wandposter über Bedeutungswandel (ausgedacht). Darauf steht:
+
+          1. „‚Hochzeit‘ ist eine Verschlechterung: Früher hieß es jedes große Fest, heute nur noch die Heirat.“
+          2. „Wer im Netz jemandem ‚folgt‘, benutzt das Wort falsch, weil man nicht hinterhergeht.“
+          3. „Die ‚Maus‘ am Computer ist nur eine Erweiterung: Jetzt meint das Wort zwei Dinge.“
+
+          Schreib Aylin zu jedem Satz in ein bis zwei Sätzen, was nicht stimmt und warum.
         points:
-          - text: Du nennst, was das Wort früher meinte, und was es heute im Netz meint.
-            source: /wandel/frueher-und-heute/#regel
-          - text: Du nennst eine Art des Wandels aus den fünf.
+          - text: "„Hochzeit“: Es ist eine Verengung (weniger Feste als früher), das Wort klingt nicht geringer."
             source: /wandel/art-des-wandels/#regel
-          - text: Du begründest mit „weil“, woran du die Art erkennst.
-            kind: form
+          - text: "„folgen“: Das ist nicht falsch. Es ist eine Übertragung, das Bild vom Hinterhergehen passt auf das Netz."
+            source: /wandel/art-des-wandels/#regel
+          - text: "„Maus“: Es ist eine Übertragung, weil die Form an das Tier erinnert. Das Bild geht vor."
+            source: /wandel/art-des-wandels/#regel
         solution: |
-          Beispiel: „folgen“ hieß zuerst, hinter jemandem herzugehen. Heute kannst du im Netz jemandem „folgen“, also
-          seine Beiträge sehen, ohne zu gehen. Das ist eine Übertragung, weil das Bild vom Hinterhergehen auf das Netz
-          passt.
-          Wichtig ist, dass deine Begründung zur Art passt.
+          „Aylin, bei ‚Hochzeit‘ klingt nichts schlechter, es sind nur weniger Feste gemeint: eine Verengung. ‚folgen‘ ist
+          nicht falsch, das Wort hat das Bild vom Hinterhergehen auf das Netz übertragen. Und die ‚Maus‘ ist zwar ein
+          zweites Ding, aber sie heißt wegen ihrer Form so, also ist es eine Übertragung.“

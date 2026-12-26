@@ -6,6 +6,7 @@
 - text: Du fragst im Sportverein deinen Trainer, den du seit Jahren kennst, nach der Uhrzeit.
   stufe: 2
   merkmale: Ihr kennt euch gut, doch er ist erwachsen und leitet die Gruppe.
+  auch: "3"
 - text: Du sprichst in der Stadt eine fremde Person an, um nach dem Weg zu fragen.
   stufe: 3
   merkmale: Ihr kennt euch nicht, aber es ist ein kurzes Gespräch auf der Straße.
@@ -21,6 +22,7 @@
 - text: Du redest im Unterricht vor der Klasse über dein Referatsthema.
   stufe: 3
   merkmale: Alle kennen dich, aber du erklärst etwas, das alle verstehen sollen.
+  auch: "4"
 - text: Du schreibst deiner Mutter, die im Rathaus arbeitet, auf ihr privates Handy, dass du später kommst.
   stufe: 1
   merkmale: Sie arbeitet zwar im Amt, aber du schreibst ihr privat als Kind.

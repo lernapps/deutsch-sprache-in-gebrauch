@@ -7,67 +7,57 @@ scope: |
   wie zu Vertrauten, locker, kurz. Fern heißt: förmlich, wie zu Fremden oder Ämtern. Fachwörter dafür sind
   Nähesprache und Distanzsprache.
 blocks:
+  - type: text
+    text: |
+      Bisher ging es um einzelne Wörter. Jetzt geht es um ganze Nachrichten. Deiner Freundin schreibst du anders als
+      deinem Trainer. Um das bewusst zu tun, musst du sehen, woran eine Nachricht so oder so klingt.
   - type: section
     id: einstieg
-    title: Geschrieben, aber wie?
+    title: Getippt und gesprochen
     blocks:
-      - type: text
-        text: |
-          Du tippst im Chat: „bin gleich da 🙈“. Du schreibst, und doch klingt es wie Reden. Rate, woran das liegt:
+      - type: example
+        title: Zwei Nachrichten (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **Im Chat:** „bin gleich da 🙈“
+
+              **Im Radio:** „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uhr.“
       - type: single-choice
-        id: chat-raten
-        text: Warum klingt die Chatnachricht wie Reden?
+        id: chat-radio
+        text: Die eine ist getippt, die andere gesprochen. Was fällt dir auf?
         options:
-          - text: Weil man im Chat gar keine richtigen Buchstaben benutzt.
+          - text: Beide klingen gleich locker, nur die Länge ist verschieden.
             correct: false
-            info: "Die Nachricht besteht aus Buchstaben, sie ist geschrieben."
-          - text: Weil alle Chats laut vorgelesen werden.
-            correct: false
-            info: "Gelesen wird sie meist still."
-          - text: Weil man so schreibt, wie man mit Vertrauten redet.
+            info: "Lies beide laut: Zu wem würdest du den Radiosatz so sagen?"
+          - text: Das Getippte klingt wie geredet, das Gesprochene wie geschrieben.
             correct: true
-            info: "Locker, kurz, mit Scherz: so redet man, wenn man sich nahe ist."
-          - text: Weil Schrift immer lockerer ist als Reden.
+            info: "Der Chat klingt wie ein Gespräch, die Radiomeldung wie ein Bericht."
+          - text: Das Getippte klingt förmlich, weil Schrift immer förmlicher ist.
             correct: false
-            info: "Ein Brief an ein Amt ist Schrift und sehr förmlich."
-        explanation: "Das Medium ist Schrift, die Haltung ist nah. Das sind zwei verschiedene Fragen."
+            info: "Ein Emoji und eine halbe Antwort sind nicht förmlich."
+          - text: Das Gesprochene klingt locker, weil Reden immer lockerer ist.
+            correct: false
+            info: "Die Radiomeldung klingt sachlich und förmlich."
+        explanation: "Ob etwas getippt oder gesprochen ist, sagt noch nicht, wie es klingt."
   - type: section
     id: regel
     title: Zwei Fragen
     blocks:
+      - type: text
+        text: |
+          Der Fund zeigt: Man muss zwei Fragen trennen. Die erste fragt nur, **auf welchem Weg** die Nachricht kommt:
       - type: definition
         term: Medium
-        explanation: "Die Frage: Kommt es **laut** (gesprochen, gehört) oder in **Schrift** (getippt, gedruckt)?"
+        explanation: "Der Weg, auf dem eine Nachricht kommt: **laut** (gesprochen, gehört) oder in **Schrift** (getippt, gedruckt)."
+      - type: text
+        text: |
+          Die zweite fragt nach der **Haltung**, also wie nah du dem anderen bist. Das hört oder liest du an den Wörtern: Scherz, Emoji, „du“,
+          fehlende Wörter und Kurzformen wie „komm“ oder „nich“ ziehen zur Nähe. Anrede mit „Sie“, ganze Sätze und
+          keine Scherze ziehen zur Distanz.
       - type: definition
         term: Nähe und Distanz
-        explanation: "Die Frage: Wie nah bin ich jemandem? Bei **Nähe** redet man locker, bei **Distanz** förmlich. Fachleute sagen Nähesprache und Distanzsprache."
-      - type: table
-        caption: Zeichen der Haltung
-        header: ["Nähe", "Distanz"]
-        rows:
-          - ["Scherz, Emoji", "keine Scherze"]
-          - ["„du“, „hey“", "„Sie“, Anrede"]
-          - ["Wörter fehlen", "ganze Sätze"]
-          - ["„komm“, „nich“", "„komme“, „nicht“"]
-      - type: table
-        caption: "Fünf Stufen: „Wann ist das Treffen?“"
-        header: ["Stufe", "Beispiel"]
-        rows:
-          - ["1 ganz nah", "„wann gehts los? 🤔“"]
-          - ["2", "„Sag mal, wann geht's los?“"]
-          - ["3 dazwischen", "„Weißt du, wann das Treffen anfängt?“"]
-          - ["4", "„Könnten Sie mir bitte sagen, wann es stattfindet?“"]
-          - ["5 ganz fern", "„Ich bitte um Mitteilung des Zeitpunkts.“"]
-      - type: note
-        title: "Merke: Geschrieben heißt nicht fern"
-        blocks:
-          - type: text
-            text: |
-              Ein Chat ist Schrift, oft sehr nah. Eine Rede ist laut, oft sehr fern. Frag immer beides einzeln.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
+        explanation: "Die Haltung einer Nachricht: Bei **Nähe** redet man locker wie mit Vertrauten, bei **Distanz** förmlich wie mit Fremden. Fachleute sagen Nähesprache und Distanzsprache."
       - type: matching
         id: vier-felder
         text: "Ordne zu: Medium und Haltung."
@@ -78,6 +68,29 @@ blocks:
           - { left: "Ein Antrag an das Rathaus", right: "Schrift, fern" }
         explanation: "Medium und Haltung wechseln unabhängig voneinander."
         hint: "Beantworte für jede Zeile zwei Fragen: Hört oder liest man es? Wie gut kennt man sich?"
+      - type: text
+        text: |
+          Zwischen den beiden Enden liegen Stufen. So wird aus einer Frage Schritt für Schritt etwas Förmlicheres:
+      - type: table
+        caption: "Fünf Stufen: „Wann ist das Treffen?“"
+        header: ["Stufe", "Beispiel"]
+        rows:
+          - ["1 ganz nah", "„wann gehts los? 🤔“"]
+          - ["2", "„Sag mal, wann geht's los?“"]
+          - ["3 dazwischen", "„Weißt du, wann das Treffen anfängt?“"]
+          - ["4", "„Könnten Sie mir bitte sagen, wann es stattfindet?“"]
+          - ["5 ganz fern", "„Ich bitte um Mitteilung des Zeitpunkts.“"]
+      - type: text
+        text: |
+          In den Übungen stellst du das Medium mit einem **Schalter** ein (Laut oder Schrift) und die Haltung mit einem
+          **Regler** (Stufe 1 bis 5). Die beiden Fragen hängen nicht aneinander: Gehen sie über Kreuz (laut und fern, Schrift und nah), nennen wir das
+          hier **Kreuzfall**. Die Stufe kann beim Reden wie beim Tippen überall liegen.
+
+          **Merke: Geschrieben heißt nicht fern, laut heißt nicht nah. Frag immer beides einzeln.**
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
       - type: vue-component
         id: regler-naehe-schalter
         component: Regler
@@ -117,9 +130,9 @@ blocks:
         id: radio-wird-nachricht
         text: "Du gibst die Radiomeldung „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uhr“ als Sprachnachricht an deine Freundin weiter. Was passt?"
         options:
-          - text: "„Du, das geht um sechs los.“"
+          - text: "„Du, die Stadt sagt, die Sitzung geht um sechs los.“"
             correct: true
-            info: "Das Medium bleibt laut, die Haltung wird nah."
+            info: "Inhalt und Medium bleiben, die Haltung wird nah."
           - text: "„Nach Angaben der Stadt beginnt die Sitzung um achtzehn Uhr.“"
             correct: false
             info: "Das ist der Radioton, gesprochen, aber fern."

@@ -23,7 +23,7 @@
   satz: Wir treffen uns am üblichen Ort.
   meint: den Spielplatz hinter der Schule
   versteht: den Bahnhof
-  stellen: empfaenger
+  stellen: empfaenger sender
   ursachen: vorwissen
   frage: Wo ist der übliche Ort?
 - id: abk
@@ -32,11 +32,11 @@
   satz: Heute ist wieder HIIT dran.
   meint: ein schweres Training mit Pausen
   versteht: eine Sportart, von der es nie gehört hat
-  stellen: empfaenger
+  stellen: empfaenger sender
   ursachen: vorwissen
   frage: Was bedeutet HIIT?
 - id: augenrollen
-  sender: Der Bruder verdreht die Augen und
+  sender: Der Bruder tippt im Chat und
   empfaenger: die Schwester
   satz: Na toll, danke!
   meint: dass er genervt ist

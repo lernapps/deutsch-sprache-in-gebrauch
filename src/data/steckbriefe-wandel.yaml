@@ -93,6 +93,8 @@
         - ein Gegner auf dem Weg
       heute: Begleiter und Freund
       art: erweiterung
+      auch:
+        - verbesserung
       spur: Im Wort steckt „Fahrt“.
 - id: toll
   kern:

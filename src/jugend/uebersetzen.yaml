@@ -6,44 +6,54 @@ scope: |
   Jugendsprache in Standardsprache zu übertragen heißt, die Bedeutung mit Wörtern zu sagen, die alle verstehen. Die
   Beispiele zeigen Wörter, die um 2020 viel benutzt wurden; sie ändern sich.
 blocks:
+  - type: text
+    text: |
+      Auf der letzten Seite hast du Merkmale benannt. Jetzt überträgst du. Das brauchst du, wenn jemand dich nicht
+      versteht, etwa deine Großtante am Telefon oder ein Trainer, der noch nie „lost“ gehört hat.
   - type: section
     id: einstieg
-    title: Was heißt das?
+    title: Wörtlich geht es schief
     blocks:
-      - type: text
-        text: |
-          „Ich bin voll lost.“ Stell dir vor, deine Großtante fragt, was du meinst. Rate:
-      - type: single-choice
-        id: lost-raten
-        text: "Wie sagst du „Ich bin voll lost“ verständlich?"
-        options:
-          - text: Ich bin sehr müde.
-            correct: false
-            info: "„lost“ hat mit Müdigkeit nichts zu tun."
-          - text: Ich habe unterwegs etwas verloren.
-            correct: false
-            info: "Englisch „lost“ heißt verloren, hier ist aber gemeint: nicht zurechtkommen."
-          - text: Ich weiß gerade gar nicht weiter.
-            correct: true
-            info: "„lost“ meint hier: ratlos, ohne Überblick."
-          - text: Ich habe keine Lust.
-            correct: false
-            info: "Das klingt nur ähnlich."
-        explanation: "Beim Übersetzen zählt die Bedeutung, nicht der Klang."
-  - type: section
-    id: regel
-    title: So übersetzt du
-    blocks:
-      - type: text
-        text: |
-          Frag: Was ist gemeint? Sag es dann mit Wörtern, die alle kennen. Verstärker wie „mega“ werden zu „sehr“.
-      - type: note
-        title: "Merke: Nicht alles muss übersetzt werden"
+      - type: example
+        title: Ein Übersetzungsversuch (ausgedacht)
         blocks:
           - type: text
             text: |
-              Unter Freunden passt die Jugendsprache oft. Übersetzen brauchst du, wenn jemand sie nicht versteht oder
-              die Lage förmlich ist.
+              Jemand sagt: „Das neue Lied **feier** ich.“ Sein Onkel übersetzt Wort für Wort: „Ich mache ein Fest für
+              das neue Lied.“
+      - type: single-choice
+        id: feiern-woertlich
+        text: Warum klappt die Übersetzung des Onkels nicht?
+        options:
+          - text: „Das Lied“ ist ein altes Wort, der Onkel hat es falsch gelesen.
+            correct: false
+            info: "„Lied“ versteht jeder. Der Fehler liegt bei „feiern“."
+          - text: „feiern“ meint hier „sehr gut finden“, nicht ein Fest machen.
+            correct: true
+            info: "Das Wort hat in der Gruppe einen neuen Sinn."
+          - text: Der Satz ist eine Abkürzung, die man erst ausschreiben muss.
+            correct: false
+            info: "Kein Wort ist gekürzt. Der Sinn hat sich geändert."
+          - text: Der Onkel hat „ich“ vergessen, deshalb fehlt ein Teil.
+            correct: false
+            info: "„Ich“ steht da. Es geht um den Sinn von „feiern“."
+        explanation: "Man überträgt den Sinn, nicht die Wörter."
+  - type: section
+    id: regel
+    title: So überträgst du
+    blocks:
+      - type: text
+        text: |
+          Der Onkel hat die Wörter übersetzt, nicht das Gemeinte. Darum gehst du so vor: Frag zuerst, **was der Satz
+          meint**. Sag es dann mit Wörtern, die alle kennen. Aus „das Lied feier ich“ wird „das Lied gefällt mir sehr“,
+          aus Verstärkern wie „mega“ wird „sehr“.
+
+          Auf dem Regler unten steht links die Jugendsprache, rechts die sehr förmliche Sprache. In der Mitte liegt die
+          **Standardsprache**, die alle verstehen.
+
+          Zurück geht es auch: Wer in der Gruppe dazugehören will, verstärkt und nimmt die Wörter der Gruppe.
+
+          **Merke: Übertrag den Sinn, und nur, wenn die Lage es braucht.** Unter Freunden passt die Jugendsprache oft.
   - type: section
     id: uebung
     title: Übung
@@ -52,29 +62,12 @@ blocks:
         id: uebersetzen-paare
         text: Welche Übersetzung passt?
         pairs:
-          - { left: "„chillen“", right: "sich ausruhen" }
-          - { left: "„lost sein“", right: "nicht weiterwissen" }
-          - { left: "„nice“", right: "schön oder gut" }
-          - { left: "„checken“", right: "verstehen" }
-        explanation: "Jugendwörter haben oft mehrere Bedeutungen; im Satz wird eine klar."
+          - { left: "„Nach dem Training chillen wir.“", right: "sich ausruhen" }
+          - { left: "„Bei Aufgabe drei war ich lost.“", right: "nicht weiterwissen" }
+          - { left: "„Deine Jacke ist nice.“", right: "schön oder gut" }
+          - { left: "„Das checke ich nicht.“", right: "verstehen" }
+        explanation: "Erst der Satz zeigt, was gemeint ist."
         hint: "Stell dir das Wort in einem Satz vor."
-      - type: single-choice
-        id: feiern
-        text: "„Das neue Lied feier ich.“ Wie überträgst du das verständlich?"
-        options:
-          - text: "Zu dem neuen Lied mache ich eine Feier."
-            correct: false
-            info: "Das ist wörtlich übersetzt, gemeint ist etwas anderes."
-          - text: "Das neue Lied gefällt mir sehr."
-            correct: true
-            info: "„feiern“ heißt hier: sehr gut finden."
-          - text: "Das neue Lied läuft auf einem Fest."
-            correct: false
-            info: "Von einem Fest ist nicht die Rede."
-          - text: "Das neue Lied ist mir zu laut."
-            correct: false
-            info: "„feiern“ ist ein Lob."
-        explanation: "Beim Übersetzen zählt, was gemeint ist, nicht das einzelne Wort."
       - type: vue-component
         id: regler-uebersetzen
         component: Regler
@@ -115,7 +108,7 @@ blocks:
           nah: true
           situationen:
             - { text: "Du redest mit Gleichaltrigen, die du erst kurz kennst.", stufe: 2 }
-            - { text: "Du erzählst es höflich einer Nachbarin.", stufe: 4 }
+            - { text: "Du erzählst es höflich einer älteren Nachbarin, die du siezt.", stufe: 4 }
         examples:
           accepted:
             - answer: { werte: [2] }
@@ -142,21 +135,24 @@ blocks:
         explanation: "Jugendsprache verstärkt gern und nimmt Wörter, die die Gruppe kennt."
   - type: section
     id: offen
-    title: Beide Richtungen
+    title: Für Oma
     blocks:
       - type: open-task
-        id: hin-und-zurueck
+        id: nachricht-oma
         task: |
-          Schreib zwei Sätze aus deinem Alltag in Jugendsprache, so wie du sie kennst. Übersetz sie in Standardsprache, die eine
-          ältere Person versteht. Schreib dann: In welcher Situation würdest du welche Fassung benutzen, und warum?
+          Dein Freund will seiner Oma diese Nachricht schicken (ausgedacht): „Oma, das Konzert war übelst nice, aber am
+          Ende war ich voll lost, weil der Bus weg war.“
+
+          Schreib die Nachricht so um, dass Oma alles versteht. Erkläre deinem Freund dann an zwei Wörtern, welches
+          Merkmal sie zu Jugendsprache macht. Beantworte zuletzt: Müsste er auch im Klassenchat alles übertragen?
         points:
-          - text: Zu beiden Sätzen steht eine verständliche Übersetzung mit derselben Bedeutung.
+          - text: "Deine Fassung sagt: Das Konzert hat mir sehr gefallen, aber am Ende wusste ich nicht weiter, weil der Bus weg war."
             source: /jugend/uebersetzen/#regel
-          - text: Du nennst für jede Fassung eine passende Situation.
+          - text: "Du nennst zwei Wörter mit Merkmal, etwa „übelst“ (Verstärker) und „nice“ oder „lost“ (aus dem Englischen)."
             source: /jugend/merkmale/#regel
-          - text: Du begründest mit „weil“ und nennst einen Zweck (Zugehörigkeit, Verständlichkeit, Spiel).
-            kind: form
+          - text: "Klassenchat: Nein, dort versteht man ihn, und die Wörter zeigen, dass er dazugehört."
+            source: /jugend/merkmale/#regel
         solution: |
-          „Das Training war mega.“ – Standard: „Das Training hat mir sehr gut gefallen.“ Mit Freunden nehme ich die
-          erste Fassung, weil ich dazugehöre und es Spaß macht. Beim Trainer die zweite, weil er mich genau verstehen
-          soll.
+          „Liebe Oma, das Konzert hat mir sehr gut gefallen. Am Ende wusste ich aber nicht weiter, weil der Bus weg war.“
+          Zu deinem Freund: „‚übelst‘ ist ein Verstärker, er heißt hier ‚sehr‘. ‚lost‘ kommt aus dem Englischen. Im
+          Klassenchat musst du nichts übertragen: Die anderen verstehen dich, und so zeigst du, dass du dazugehörst.“

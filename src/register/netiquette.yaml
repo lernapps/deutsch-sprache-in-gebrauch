@@ -6,53 +6,54 @@ scope: |
   Netiquette sind Regeln für höfliches Verhalten beim Schreiben im Netz. Man sieht das Gesicht des Gegenübers nicht,
   deshalb schreibt man freundlich und klar. Dauerhafte Großbuchstaben wirken wie Schreien.
 blocks:
+  - type: text
+    text: |
+      Eben hast du nach dem Gegenüber gewählt. Im Netz fehlt dir dabei etwas, das du sonst immer hast. Wer das weiß,
+      schreibt im Klassenforum so, dass andere helfen, statt sich zu ärgern.
   - type: section
     id: einstieg
-    title: Laut geschrieben
+    title: Gesprochen lustig, getippt nicht
     blocks:
-      - type: text
-        text: |
-          Jemand schreibt im Klassenforum: „WANN IST DAS ENDLICH FERTIG???“ Rate, wie das ankommt:
+      - type: example
+        title: Derselbe Satz (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              In der Pause sagt Paul lachend: „Na toll, du Genie!“ Alle lachen.
+
+              Am Abend tippt er denselben Satz ins Klassenforum. Ben ist gekränkt.
       - type: single-choice
-        id: gross-raten
-        text: Wie wirkt eine Nachricht nur in Großbuchstaben mit drei Fragezeichen?
+        id: genie-getippt
+        text: Warum kann derselbe Satz getippt verletzen?
         options:
-          - text: wie ein Schreien oder Drängeln
+          - text: Getippte Sätze sind strenger, weil man sie so lange stehen sieht.
+            correct: false
+            info: "Stehen bleiben sie, aber das allein macht sie nicht strenger."
+          - text: Ohne Stimme und Gesicht liest man nur die Wörter, und die klingen wie Spott.
             correct: true
-            info: "Viele lesen das als laut und ungeduldig."
-          - text: wie ein Flüstern
+            info: "Das Lachen, das den Scherz zeigte, fehlt."
+          - text: Im Forum ist das Scherzen verboten, deshalb ärgert sich jeder.
             correct: false
-            info: "Große Buchstaben fallen auf, sie sind das Gegenteil von leise."
-          - text: wie ein Brief an ein Amt
+            info: "Scherzen ist nicht verboten. Es muss nur erkennbar sein."
+          - text: Beim Tippen ändern sich die Wörter, und Ben liest etwas anderes.
             correct: false
-            info: "Ein Amtsbrief ist förmlich und normal geschrieben."
-          - text: genau wie jede andere Nachricht
-            correct: false
-            info: "Die Form ändert, wie es klingt."
-        explanation: "Weil man Gesicht und Stimme nicht sieht, liest man die Form als Ton."
+            info: "Die Wörter sind genau dieselben."
+        explanation: "Was Stimme und Gesicht sonst erklären, fehlt."
   - type: section
     id: regel
-    title: Regeln im Netz
+    title: Was im Netz fehlt
     blocks:
       - type: definition
         term: Netiquette
         explanation: "Regeln für höfliches Verhalten beim Schreiben im Netz."
-      - type: table
-        caption: Sechs Regeln
-        header: ["Regel", "Warum"]
-        rows:
-          - ["Grüße und bitte höflich", "Dein Gegenüber ist ein Mensch."]
-          - ["Schreib nicht alles groß", "Das wirkt wie Schreien."]
-          - ["Kritisiere die Sache", "Beleidigen verletzt."]
-          - ["Lies vor dem Senden", "Gesendetes lässt sich oft nicht zurückholen."]
-          - ["Lies erst, dann antworte", "Vielleicht steht die Antwort schon da."]
-          - ["Stell niemanden bloß", "Weitergeleitetes verbreitet sich."]
-      - type: note
-        title: "Merke: Höflich auch im Netz"
-        blocks:
-          - type: text
-            text: |
-              Was du einer Person nicht ins Gesicht sagen würdest, schreib ihr auch nicht. Ein Beitrag hat Gruß, Anliegen, Problem und Dank.
+      - type: text
+        text: |
+          Aus dem Fund folgen die Regeln. Du siehst kein Gesicht, also **grüße und bitte** ausdrücklich. Du hörst keine
+          Stimme, und Großbuchstaben liest man als Schreien, also schreib **nicht alles groß**. Andere lesen mit, also
+          **kritisiere die Sache**, nicht die Person, und **stell niemanden bloß**. Gesendetes lässt sich oft nicht
+          zurückholen, also **lies vor dem Senden**. Antworten bleiben stehen, also **lies erst**, ob deine Antwort schon dasteht.
+
+          **Merke: Was Stimme und Gesicht sonst zeigen, musst du im Netz dazuschreiben.**
   - type: section
     id: uebung
     title: Übung
@@ -76,12 +77,12 @@ blocks:
           - text: "„Ich sehe das anders, weil die Zahlen nicht passen.“"
             correct: true
             info: "Kritik an der Sache mit Grund."
-          - text: "„Deine Idee ist totaler Quatsch, du Anfänger.“"
+          - text: "„Danke, hat sich erledigt 🙄“"
             correct: false
-            info: "Sie greift die Person an."
-          - text: "„ANTWORTET MAL ENDLICH!“"
+            info: "Die verdrehten Augen machen aus dem Dank Spott."
+          - text: "„??“"
             correct: false
-            info: "Alles groß und drängend."
+            info: "Ohne Gruß und Frage weiß niemand, was du willst, und es wirkt drängend."
         explanation: "Freundlich und klar geht auch mit Kritik."
       - type: single-choice
         id: schon-beantwortet
@@ -93,10 +94,10 @@ blocks:
           - text: "Du schreibst sofort noch einmal „Freitag“, damit du auch mitgeholfen hast."
             correct: false
             info: "Das steht schon da, es macht den Verlauf nur länger."
-          - text: "Du schreibst „Lies doch selbst!“"
+          - text: "Du schreibst „Lies doch selbst!“, damit die Person es beim nächsten Mal tut."
             correct: false
             info: "Das ist schroff und hilft nicht."
-          - text: "Du schreibst alles groß, damit man es findet."
+          - text: "Du schreibst „FREITAG“ in Großbuchstaben, damit die Person es findet."
             correct: false
             info: "Das wirkt wie Schreien."
         explanation: "Lies erst, dann antworte."
@@ -123,14 +124,14 @@ blocks:
         options:
           - text: "Alles gut, denn es kommt kein Schimpfwort und auch keine Beleidigung darin vor."
             correct: false
-            info: "Höflichkeit ist mehr als keine Schimpfwörter."
+            info: "Höflich ist mehr: Gruß und Grund gehören dazu."
           - text: "Es kritisiert die Sache, aber ohne Gruß und Grund wirkt es schroff."
             correct: true
             info: "Die Person wird nicht beleidigt, hilfreich ist es trotzdem kaum."
-          - text: "Es ist eine Beleidigung der Person."
+          - text: "Es ist eine Beleidigung, weil es die Person selbst als dumm hinstellt."
             correct: false
             info: "Über die Person steht dort nichts."
-          - text: "Es ist zu förmlich für ein Forum."
+          - text: "Es ist zu förmlich für ein Forum, weil es ganze Sätze benutzt."
             correct: false
             info: "Förmlich wäre das Gegenteil: Anrede und ganze Sätze."
         explanation: "Besser: „Hallo, ich komme auf ein anderes Ergebnis, weil …“"
@@ -146,21 +147,28 @@ blocks:
         hint: "Womit beginnt und womit endet ein Beitrag?"
   - type: section
     id: offen
-    title: Mach es freundlich
+    title: Du moderierst
     blocks:
       - type: open-task
-        id: forenbeitrag
+        id: forum-moderieren
         task: |
-          Ein Beitrag lautet: „DAS PROGRAMM GEHT NICHT!!! Kann das mal jemand richten, ihr Schnarchnasen?“ Schreib ihn so
-          um, dass du Hilfe bekommst. Nenne zwei Dinge, die du geändert hast, und warum.
+          Im Klassenforum steht (ausgedacht):
+
+          - **Noor:** „Hallo, weiß jemand, bis wann wir das Referat abgeben?“
+          - **Ben:** „Freitag.“
+          - **Mika:** „DAS PROGRAMM GEHT NICHT, DA STEHT DATEI FEHLT!!! Helft mal, ihr Schnarchnasen.“
+          - **Noor:** „Bis wann jetzt??“
+
+          Du moderierst, also sorgst dafür, dass alle im Forum fair miteinander umgehen. Schreib Mika eine Antwort, die ihm hilft und erklärt, was an seinem Beitrag stört. Schreib Noor
+          einen Satz dazu.
         points:
-          - text: Dein Beitrag grüßt, bittet und erklärt, was nicht geht.
+          - text: "An Mika: Du fragst nach dem Problem, etwa welche Datei fehlt, und bleibst freundlich ohne Beleidigung."
             source: /register/netiquette/#regel
-          - text: Er enthält keine Beleidigung und nicht alles in Großbuchstaben.
+          - text: "Du sagst, warum der Beitrag stört: Großbuchstaben wirken wie Schreien, „Schnarchnasen“ beleidigt die Helfer."
             source: /register/netiquette/#regel
-          - text: Du begründest zwei Änderungen mit „weil“.
-            kind: form
+          - text: "An Noor: Die Antwort „Freitag“ steht schon oben, also erst lesen."
+            source: /register/netiquette/#regel
         solution: |
-          „Hallo zusammen, mein Programm startet nicht, es kommt die Meldung ‚Datei fehlt‘. Kann mir jemand helfen?
-          Danke!“ Geändert habe ich die Großbuchstaben, weil sie wie Schreien wirken, und die Beleidigung, weil sie die
-          Leute verletzt, die helfen könnten.
+          „Hallo Mika, welche Datei fehlt denn? Dann suchen wir mit. Kleiner Tipp: Großbuchstaben klingen wie Schreien,
+          und ‚Schnarchnasen‘ kränkt genau die, die dir helfen könnten.
+          Noor, Ben hat schon geantwortet: Freitag. Lies gern erst den Verlauf.“

@@ -7,30 +7,41 @@ scope: |
   dem Englischen (chillen), Abkürzungen und neue Bedeutungen (krass). Sie zeigt Zugehörigkeit, grenzt ab und macht
   Spaß am Spiel mit Sprache. Sie ist kein falsches Deutsch und ändert sich schnell.
 blocks:
+  - type: text
+    text: |
+      Du weißt: Wie nah oder fern etwas klingt, liegt an den Wörtern. Jetzt geht es um eine besondere Nähesprache, die du
+      vielleicht selbst kennst. Wenn du ihre Merkmale benennen kannst, verstehst du, warum Erwachsene manchmal nicht
+      mitkommen, und entscheidest selbst, wann sie passt.
   - type: section
     id: einstieg
-    title: Ein kleines Wort, große Wirkung
+    title: Eine Nachricht mit vier auffälligen Stellen
     blocks:
-      - type: text
-        text: |
-          „Die Party war mega laut!“ Viele junge Leute reden so. Rate, was „mega“ hier tut:
-      - type: single-choice
-        id: mega-raten
-        text: Was bewirkt „mega“ in „Die Party war mega laut!“?
+      - type: example
+        title: Aus einem Gruppenchat (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              „**Übelst** **krass**, der Auftritt! **kp**, ob ich morgen **safe** dabei bin.“
+      - type: multiple-choice
+        id: chat-merkmale
+        text: Was fällt an den fett gedruckten Stellen auf? Wähle, was stimmt.
         options:
-          - text: Es nennt den Ort, an dem es war.
-            correct: false
-            info: "„mega“ sagt nichts darüber, wo gefeiert wurde."
-          - text: Es verstärkt, wie laut es war.
+          - text: "„Übelst“ macht „krass“ noch stärker."
             correct: true
-            info: "„mega laut“ heißt „sehr, sehr laut“."
-          - text: Es macht die Party kleiner.
+            info: "Es heißt hier so viel wie „sehr“."
+          - text: "„kp“ ist eine Abkürzung für „kein Plan“."
+            correct: true
+            info: "Die Anfangsbuchstaben stehen dafür."
+          - text: "„safe“ kommt aus dem Englischen und heißt hier „sicher“."
+            correct: true
+            info: "Ein englisches Wort."
+          - text: "„krass“ ist ein altes Wort mit neuem Sinn: Es heißt hier „großartig“."
+            correct: true
+            info: "Ein altes Wort, hier als Lob."
+          - text: "„Übelst“ heißt hier, dass es dem Schreiber schlecht geht."
             correct: false
-            info: "Eher das Gegenteil: Es macht etwas größer."
-          - text: Es fragt nach der Party.
-            correct: false
-            info: "Der Satz ist ein Ausruf, keine Frage."
-        explanation: "Verstärker sind ein typisches Merkmal der Jugendsprache."
+            info: "Das Wort klingt nach „übel“, wirkt hier aber nur verstärkend."
+        explanation: "Vier Stellen, vier verschiedene Arten, anders zu klingen."
   - type: section
     id: regel
     title: Merkmale und Zweck
@@ -38,52 +49,49 @@ blocks:
       - type: definition
         term: Jugendsprache
         explanation: "Eine Sprechweise in Gruppen junger Menschen."
-      - type: table
-        caption: Vier Merkmale
-        header: ["Merkmal", "Beispiel"]
-        rows:
-          - ["Verstärker", "„mega“, „voll“, „übelst“"]
-          - ["Aus dem Englischen", "„chillen“, „nice“, „lost“"]
-          - ["Abkürzungen", "„lol“ (ich lache), „hdl“ (hab dich lieb)"]
-          - ["Neue Bedeutung", "„krass“: auch „großartig“"]
-      - type: note
-        title: "Merke: Kein falsches Deutsch"
-        blocks:
-          - type: text
-            text: |
-              Jugendsprache hat Aufgaben: Sie zeigt, wer **dazugehört**, **grenzt ab** (etwa von Erwachsenen) und macht
-              **Spaß** am Spiel. Wörter ändern sich schnell. Frag nicht „richtig oder falsch“, sondern „passt es hier?“.
+      - type: text
+        text: |
+          Die Nachricht zeigt, woran man sie erkennt. Aber die Merkmale beantworten verschiedene Fragen, darum kann ein
+          Wort mehrere haben. **Wie stark?** Verstärker wie „mega“, „voll“, „übelst“. **Woher?** Wörter aus dem Englischen
+          wie „chillen“, „nice“, „lost“. **Wie kurz?** Abkürzungen wie „lol“ oder „hdl“ (hab dich lieb). **Was bedeutet es
+          jetzt?** Alte Wörter mit neuem Sinn: „krass“ heißt auch „großartig“. Ein Wort wie „nice“ kommt also
+          aus dem Englischen und lobt zugleich.
+
+          Warum machen Menschen das? So zeigen sie, wer **dazugehört**, sie **grenzen** sich ab (etwa von Erwachsenen) und
+          haben **Spaß** am Spiel. Deshalb ändern sich die Wörter schnell: Was alle sagen, grenzt nichts mehr ab.
+
+          **Merke: Frag nicht „richtig oder falsch?“, sondern „passt es hier, und wozu?“.**
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: matching
         id: merkmal-beispiel
-        text: "Welches Merkmal zeigt das Beispiel?"
+        text: "Welches Merkmal zeigt die Stelle vor allem?"
         pairs:
-          - { left: "„Echt lustig!“", right: "Verstärker" }
-          - { left: "„Bist du safe dabei?“", right: "Wort aus dem Englischen" }
-          - { left: "„kp, frag Ali.“ (kein Plan)", right: "Abkürzung" }
-          - { left: "„Fettes Geschenk!“", right: "neue Bedeutung eines Wortes" }
-        explanation: "Hier zählt das Merkmal, das am stärksten auffällt."
-        hint: "Such das Wort, das auffällt, und frag: Was ist daran besonders?"
+          - { left: "„mega“ in „mega lustig“", right: "Verstärker" }
+          - { left: "„safe“ in „Bist du safe dabei?“", right: "Wort aus dem Englischen" }
+          - { left: "„kp“ in „kp, frag Ali“", right: "Abkürzung" }
+          - { left: "„Hammer“ in „Der Ausflug war der Hammer“", right: "neuer Sinn eines alten Wortes" }
+        explanation: "Die Merkmale beantworten verschiedene Fragen."
+        hint: "Frag bei jeder Stelle: Wie stark, woher, wie kurz oder was bedeutet es jetzt?"
       - type: multiple-choice
-        id: zwei-merkmale
-        text: "Welche zwei Merkmale stecken in „übelst nice“?"
+        id: mehrfach-merkmal
+        text: "Manche Stellen haben mehrere Merkmale. Was trifft auf „übelst nice“ zu?"
         options:
-          - text: "Verstärker"
+          - text: "ein Verstärker"
             correct: true
             info: "„übelst“ heißt hier „sehr“."
-          - text: "Wort aus dem Englischen"
+          - text: "ein Wort aus dem Englischen"
             correct: true
             info: "„nice“ ist Englisch."
-          - text: "Abkürzung"
-            correct: false
-            info: "Kein Wort ist gekürzt."
-          - text: "Anrede"
+          - text: "eine Anrede an eine Person"
             correct: false
             info: "Niemand wird angesprochen."
-        explanation: "Ein Satz kann mehrere Merkmale haben."
+          - text: "eine Abkürzung"
+            correct: false
+            info: "Kein Wort ist gekürzt."
+        explanation: "Zwei Merkmale in zwei Wörtern: Eine Stelle kann mehrere haben."
       - type: vue-component
         id: regler-jugend
         component: Regler
@@ -114,9 +122,9 @@ blocks:
           - text: Weil die Jugendsprache nur auf dem Schulhof erlaubt ist.
             correct: false
             info: "Es geht nicht um ein Verbot, sondern um Passen."
-          - text: Weil er die Großmutter nicht leiden kann.
+          - text: Weil er der Großmutter etwas anderes erzählen will als den Freunden.
             correct: false
-            info: "Verständlich reden ist freundlich."
+            info: "Er erzählt beiden dasselbe, nur mit anderen Wörtern."
         explanation: "Sprecher wechseln zwischen Sprechweisen, je nach Gegenüber."
       - type: single-choice
         id: vorstellung
@@ -162,9 +170,9 @@ blocks:
           - text: "Jugendwörter verwendet man nur in der Schule, danach vergisst man sie."
             correct: false
             info: "Der Opa hat das Wort ja noch nicht vergessen."
-          - text: "Das Wort war Umgangssprache der Erwachsenen und nie ein Jugendwort."
+          - text: "Nur Menschen im Alter des Opas dürfen heute „dufte“ sagen."
             correct: false
-            info: "Er sagt ja selbst „zu meiner Zeit“: Es war damals sein Wort."
+            info: "Niemand verbietet ein Wort. Es wird nur kaum noch benutzt."
           - text: "Der Opa spricht eine andere Sprache als du."
             correct: false
             info: "Es ist Deutsch, nur mit anderen Wörtern."
