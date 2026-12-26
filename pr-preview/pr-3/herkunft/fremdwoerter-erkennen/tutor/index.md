@@ -115,7 +115,7 @@ an einem deutschen Stamm, „Buchstabe“.
   - ✓ an der Endung – „-ität“ ist fremd.
   - ✓ an der Betonung – Betont wird die letzte Silbe: Qua-li-TÄT.
   - ✗ an der Schreibung mit „ä“ – „ä“ ist deutsch.
-  - ✗ an der Schreibung mit „th“ oder „sh“ – Kommt hier nicht vor.
+  - ✗ an der Schreibung mit „th“ oder „sh“ – Fehlt hier.
 - Lösung: an der Endung; an der Betonung
 - Erklärung: Zwei Stellen zugleich: Endung und Betonung.
 - Tipp der App: Sprich das Wort laut und geh alle vier Stellen durch.
@@ -123,10 +123,10 @@ an einem deutschen Stamm, „Buchstabe“.
 
 ### Aufgabe stelle-erklaeren
 
-- Aufgabe: Welche Erklärung passt zu welchem Wort?
+- Aufgabe: Wo verrät sich jedes Wort?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: buchstabieren – fremde Endung an einem deutschen Stamm; Büro – sieht deutsch aus, wird aber am Ende betont; Wein – kam aus dem Lateinischen und hat sich ganz angepasst; Shampoo – die Schreibung ist noch englisch
-- Erklärung: Herkunft und Aussehen sind zweierlei.
+- Lösung: Station – am Ende des Wortes; Thema – an zwei Buchstaben am Anfang; Cousin – an der französischen Aussprache; Wein – gar nicht, obwohl es von außen kam
+- Erklärung: Jedes Wort anders.
 - Link: [../?via=tutor#stelle-erklaeren](../?via=tutor#stelle-erklaeren)
 
 ### Aufgabe noch-fremd
@@ -135,7 +135,7 @@ an einem deutschen Stamm, „Buchstabe“.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Shampoo – „Sh“ und „oo“ sind englische Schreibung.
-  - ✗ Zucker – Nichts Fremdes mehr, es ist angepasst.
+  - ✗ Zucker – Ist angepasst.
   - ✓ Cousin – Die französische Aussprache ist geblieben.
   - ✗ Schule – Klingt heute ganz deutsch.
 - Lösung: Shampoo; Cousin
@@ -175,8 +175,8 @@ an einem deutschen Stamm, „Buchstabe“.
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) „Küche“ und „Keks“ sind Lehnwörter: geholt, aber längst eingedeutscht. Quelle: [/herkunft/erbwort-lehnwort-fremdwort/#regel](../../../herkunft/erbwort-lehnwort-fremdwort/#regel)
   - P2 (Inhalt) „Team“ und „Computer“ sind Fremdwörter: Man spricht sie noch englisch („Tiem“, „Kompjuter“). Quelle: [/herkunft/fremdwoerter-erkennen/#regel](../../../herkunft/fremdwoerter-erkennen/#regel)
-  - P3 (Inhalt) „halbiert“: Die fremde Endung „-ieren“ steht am deutschen „halb“. Ein Merkmal ist kein Beweis. Quelle: [/herkunft/fremdwoerter-erkennen/#regel](../../../herkunft/fremdwoerter-erkennen/#regel)
+  - P3 (Inhalt) „halbiert“: Die fremde Endung „-ieren“ steht am deutschen „halb“. Es ist im Deutschen gebildet, nicht geholt: Ein Merkmal ist kein Beweis. Quelle: [/herkunft/fremdwoerter-erkennen/#regel](../../../herkunft/fremdwoerter-erkennen/#regel)
   - P4 (Inhalt) Ich habe Tom widersprochen: Dass ein Wort von anderswo kam, macht es noch nicht zum Fremdwort. Quelle: [/herkunft/erbwort-lehnwort-fremdwort/#regel](../../../herkunft/erbwort-lehnwort-fremdwort/#regel)
-- Musterantwort: „Tom, ‚Küche‘ und ‚Keks‘ sind Lehnwörter: Sie klingen längst deutsch. ‚Team‘ und ‚Computer‘ sind Fremdwörter, man spricht sie noch englisch. ‚halbiert‘ hat die Endung ‚-ieren‘, aber der Stamm ‚halb‘ ist deutsch. Also: Von anderswo geholt heißt noch lange nicht Fremdwort, und streichen müssen wir nichts, was alle verstehen.“
+- Musterantwort: „Tom, ‚Küche‘ und ‚Keks‘ sind Lehnwörter: Sie klingen längst deutsch. ‚Team‘ und ‚Computer‘ sind Fremdwörter, man spricht sie noch englisch. ‚halbiert‘ hat die Endung ‚-ieren‘, aber der Stamm ‚halb‘ ist deutsch: Es wurde nicht geholt, sondern bei uns gebildet. Also: Von anderswo geholt heißt noch lange nicht Fremdwort, und streichen müssen wir nichts, was alle verstehen.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#plakat-tom](../?via=tutor#plakat-tom)

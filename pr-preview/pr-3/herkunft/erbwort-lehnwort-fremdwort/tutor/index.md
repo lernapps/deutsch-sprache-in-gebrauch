@@ -65,7 +65,7 @@ zeigen, dass manche Wörter von außen kamen und heute niemandem mehr auffallen.
 Zwei Fragen erklären das Schild. Die erste: **Wurde das Wort aus einer anderen Sprache geholt?** Wenn nein, war es
 schon immer da:
 
-- **Erbwort**: Ein geerbtes Wort: Keine andere Sprache hat es geliefert. Es war schon in der Sprache der Germanen, aus der sich das Deutsche entwickelt hat, zum Beispiel „Vater“, „Hand“, „Haus“.
+- **Erbwort**: Ein geerbtes Wort: Es wurde nicht aus einer anderen Sprache geholt, sondern von den germanischen und noch älteren Vorfahren des Deutschen geerbt, zum Beispiel „Vater“, „Hand“, „Haus“.
 
 Ähnlich heißt dabei nicht geliehen: Englisch „father“ und lateinisch „pater“ sehen „Vater“ ähnlich, weil alle drei
 von einem noch älteren Wort abstammen. Keines hat das andere geholt.
@@ -150,7 +150,7 @@ Küchen“). Das sind Hinweise, keine Beweise: Auch „die Restaurants“ bildet
   - Nr. 17: Fülle den Steckbrief für „Wein“ aus. Die Germanen übernahmen es früh: lateinisch „vinum“. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Lehnwort; Aus welcher Sprache? aus dem Lateinischen „Wein“: einsilbig, „ei“, Mehrzahl „die Weine“.
   - Nr. 18: Fülle den Steckbrief für „Ziegel“ aus. Kommt von lateinisch „tegula“, dem Dachziegel. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Lehnwort; Aus welcher Sprache? aus dem Lateinischen „Ziegel“: Betonung vorn, Ende „-el“ wie bei „Löffel“.
   - Nr. 19: Fülle den Steckbrief für „Streik“ aus. Kommt von englisch „strike“, im 19. Jahrhundert. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Lehnwort; Aus welcher Sprache? aus dem Englischen „Streik“: Schreibung „ei“, und „streiken“ wird wie „weinen“ verändert.
-  - Nr. 20: Fülle den Steckbrief für „Fenster“ aus. Die Germanen holten es aus dem Lateinischen: „fenestra“ hieß die Öffnung in der Wand. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Lehnwort; Aus welcher Sprache? aus dem Lateinischen „Fenster“: Betonung vorn, Ende „-er“, Mehrzahl „die Fenster“.
+  - Nr. 20: Fülle den Steckbrief für „Fenster“ aus. Es kam früh aus dem Lateinischen: „fenestra“ hieß die Öffnung in der Wand. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Lehnwort; Aus welcher Sprache? aus dem Lateinischen „Fenster“: Betonung vorn, Ende „-er“, Mehrzahl „die Fenster“.
   - Nr. 21: Fülle den Steckbrief für „Wasser“ aus. Sprachforscher führen „Wasser“ auf ein sehr altes germanisches Wort zurück. Englisch „water“ und niederländisch „water“ sehen ähnlich aus. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Erbwort; Aus welcher Sprache? aus keiner anderen „Wasser“ ist zweisilbig, vorn betont, Mehrzahl „die Wasser“.
   - Nr. 22: Fülle den Steckbrief für „Keller“ aus. Das lateinische Wort „cellarium“ (Vorratskammer) kam mit dem römischen Steinbau. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Lehnwort; Aus welcher Sprache? aus dem Lateinischen „Keller“: Betonung vorn, Mehrzahl „die Keller“.
   - Nr. 23: Fülle den Steckbrief für „Auge“ aus. „Auge“ ist germanisch. Englisch „eye“ und gotisch „augo“ sind ähnlich. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Erbwort; Aus welcher Sprache? aus keiner anderen „Auge“ wird vorn betont, Mehrzahl „die Augen“.
@@ -216,13 +216,13 @@ Küchen“). Das sind Hinweise, keine Beweise: Auch „die Restaurants“ bildet
 
 ### Aufgabe fremdwoerter-im-satz
 
-- Aufgabe: Lies den Satz: „Im Restaurant steht am Fenster ein Computer neben der alten Mauer.“ Welche Nomen sind Fremdwörter?
+- Aufgabe: Lies den Satz: „Der Friseur stellt das Shampoo neben die Schere und den Kamm.“ Welche Nomen sind Fremdwörter?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Restaurant – Die französische Aussprache am Ende ist geblieben.
-  - ✗ Fenster – Kam aus dem Lateinischen, hat sich aber angepasst.
-  - ✓ Computer – Man spricht es englisch: „kom-pju-ter“.
-  - ✗ Mauer – Früh geholt, klingt heute ganz deutsch.
-- Lösung: Restaurant; Computer
+  - ✓ Friseur – Am Ende spricht man es französisch: „-ör“.
+  - ✗ Schere – Sprich und schreib es: nichts Fremdes.
+  - ✓ Shampoo – „Sh“ und „oo“ sind englische Schreibung.
+  - ✗ Kamm – Sprich und schreib es: nichts Fremdes.
+- Lösung: Friseur; Shampoo
 - Erklärung: Fremdwörter zeigen ihre Herkunft noch.
 - Link: [../?via=tutor#fremdwoerter-im-satz](../?via=tutor#fremdwoerter-im-satz)

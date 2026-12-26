@@ -70,9 +70,9 @@ kippen, und sie haben Namen:
 - Aufgabe `rollen` (unten)
 
 Ein Missverständnis heißt: Der Empfänger versteht etwas anderes, als der Sender meint. Um die Stelle zu finden,
-hilft eine **Probe:** Hätte es jeder andere auch falsch verstehen können? Dann liegt es am Sender (er lässt etwas
-weg) oder an der Nachricht (ein Wort hat zwei Bedeutungen). Nur dieser Empfänger? Dann liegt es bei ihm, etwa
-weil er nicht zuhört. Bei der Maus kann es jedem passieren: „Bring morgen bitte die Computermaus mit!“ klärt es.
+hilft eine **Probe:** Hätte es auch jemand falsch verstanden, der alles weiß, was der Sender voraussetzt, und gut
+zuhört? Dann liegt es am Sender (er lässt etwas weg) oder an der Nachricht (ein Wort hat zwei Bedeutungen).
+Sonst liegt es beim Empfänger: Ihm fehlt Wissen, oder er hört nicht zu. Bei der Maus kann es jedem passieren: „Bring morgen bitte die Computermaus mit!“ klärt es.
 
 **Merke: Such nicht den Schuldigen, such die Stelle.**
 
@@ -114,7 +114,7 @@ weil er nicht zuhört. Bei der Maus kann es jedem passieren: „Bring morgen bit
   - F1: Dem Empfänger die Schuld geben, obwohl der Sender etwas weggelassen hat.
 - Link zu Nummer n: `../?modell-stellen=n&via=tutor#modell-stellen`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Wo geht das Gespräch schief? Der Bruder verdreht die Augen und: „Na toll, danke!“ Der Bruder verdreht die Augen und meint: dass er genervt ist die Schwester versteht: dass er sich freut → Lösung: Nachricht oder Sender. Meinst du das ernst oder genervt?
+  - Nr. 1: Wo geht das Gespräch schief? Der Bruder tippt im Chat und: „Na toll, danke!“ Der Bruder tippt im Chat und meint: dass er genervt ist die Schwester versteht: dass er sich freut → Lösung: Nachricht oder Sender. Meinst du das ernst oder genervt?
   - Nr. 2: Wo geht das Gespräch schief? Die Lehrerin: „Macht nur die Aufgabe drei.“ Die Lehrerin meint: nur Aufgabe 3 Kim versteht: Aufgaben 1 bis 3 → Lösung: Empfänger. Welche Aufgaben sollen wir machen?
   - Nr. 3: Wo geht das Gespräch schief? Sami: „Wir treffen uns am üblichen Ort.“ Sami meint: den Spielplatz hinter der Schule Lena, neu in der Gruppe, versteht: den Bahnhof → Lösung: Empfänger. Wo ist der übliche Ort?
   - Nr. 4: Wo geht das Gespräch schief? Frau Sommer: „Wir sehen uns dann im Raum.“ Frau Sommer meint: den Musikraum im zweiten Stock die Klasse versteht: den eigenen Klassenraum → Lösung: Sender oder Nachricht. In welchem Raum?

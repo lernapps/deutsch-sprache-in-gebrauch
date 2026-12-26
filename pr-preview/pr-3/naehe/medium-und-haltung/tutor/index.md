@@ -212,10 +212,10 @@ Die beiden Fragen hängen nicht aneinander. Die Stufe kann beim Reden wie beim T
 - Aufgabe: Du gibst die Radiomeldung „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uhr“ als Sprachnachricht an deine Freundin weiter. Was passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Du, das geht um sechs los.“ – Das Medium bleibt laut, die Haltung wird nah.
+  - ✓ „Du, die Stadt sagt, die Sitzung geht um sechs los.“ – Inhalt und Medium bleiben, die Haltung wird nah.
   - ✗ „Nach Angaben der Stadt beginnt die Sitzung um achtzehn Uhr.“ – Das ist der Radioton, gesprochen, aber fern.
   - ✗ „Kurze Meldung: Beginn achtzehn Uhr laut Stadt.“ – So meldet es das Radio, nicht du deiner Freundin.
   - ✗ „Sehr geehrte Freundin, die Sitzung beginnt um achtzehn Uhr.“ – Eine Anrede wie im Brief passt nicht zur Freundin.
-- Lösung: „Du, das geht um sechs los.“
+- Lösung: „Du, die Stadt sagt, die Sitzung geht um sechs los.“
 - Erklärung: Medium und Haltung ändern sich unabhängig voneinander.
 - Link: [../?via=tutor#radio-wird-nachricht](../?via=tutor#radio-wird-nachricht)

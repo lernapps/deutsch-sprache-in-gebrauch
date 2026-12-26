@@ -111,7 +111,7 @@ Orte. Oder er hat **nicht zugehört** wie Tom: Dann lässt man die Sache wiederh
   - Nr. 1: Wo geht das Gespräch schief, und warum? Ben: „Yo, habt ihr was frei?“ Ben meint: dass er ernsthaft ein Praktikum sucht die Chefin eines Ladens versteht: dass es ein Scherz ist → Lösung: Nachricht oder Sender; Ton oder Körpersprache oder die Nachricht ist unvollständig. Suchst du wirklich ein Praktikum?
   - Nr. 2: Wo geht das Gespräch schief, und warum? Der Vater: „Wir fahren Sonntag, nicht Samstag.“ Der Vater meint: Abfahrt am Sonntag Ida versteht: Abfahrt am Samstag → Lösung: Empfänger; nicht richtig zugehört. An welchem Tag fahren wir?
   - Nr. 3: Wo geht das Gespräch schief, und warum? Der Chorleiter: „Wir beginnen mit dem Kanon.“ Der Chorleiter meint: ein Lied, bei dem die Stimmen nacheinander einsetzen das neue Mitglied versteht: dass alle gleichzeitig singen → Lösung: Empfänger; fehlendes Vorwissen. Was ist ein Kanon?
-  - Nr. 4: Wo geht das Gespräch schief, und warum? Opa: „Um fünf, okay?“ Opa meint: dass sie um fünf den Hund ausführt Lea, die Musik hört, versteht: dass er um fünf kocht → Lösung: Sender oder Nachricht; die Nachricht ist unvollständig oder nicht richtig zugehört. Was soll um fünf passieren?
+  - Nr. 4: Wo geht das Gespräch schief, und warum? Opa: „Um fünf, okay?“ Opa meint: dass sie um fünf den Hund ausführt Lea, die Musik hört, versteht: dass er um fünf kocht → Lösung: Sender oder Nachricht oder Empfänger; die Nachricht ist unvollständig oder nicht richtig zugehört. Was soll um fünf passieren?
   - Nr. 5: Wo geht das Gespräch schief, und warum? Tarik: „Jetzt gilt wieder die Hofregel.“ Tarik meint: eine Sonderregel der Gruppe Mara, die neu mitspielt, versteht: die Schulordnung → Lösung: Empfänger; fehlendes Vorwissen. Wie geht die Hofregel?
   - Nr. 6: Wo geht das Gespräch schief, und warum? Die Mutter: „Nimm bitte die Birne mit in den Flur.“ Die Mutter meint: die Glühbirne Jan versteht: das Obst → Lösung: Nachricht oder Sender; ein mehrdeutiges Wort. Welche Birne: die zum Essen oder die für die Lampe?
   - Nr. 7: Wo geht das Gespräch schief, und warum? Die Lehrerin: „Kein Schwimmen nächste Woche, bringt Turnschuhe.“ Die Lehrerin meint: Sport in der Halle Ole versteht: Schwimmunterricht wie immer → Lösung: Empfänger; nicht richtig zugehört. Was brauchen wir nächste Woche?
@@ -123,7 +123,7 @@ Orte. Oder er hat **nicht zugehört** wie Tom: Dann lässt man die Sache wiederh
 
 - Aufgabe: Welche Ursache steckt dahinter?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Oma liest „Bring die Blätter mit“ und sammelt Laub. – mehrdeutiges Wort; Neu im Verein hört Ali: „Wir treffen uns bei Kalle.“ – fehlendes Vorwissen; „Na super“, sagt Mia und rollt mit den Augen. – Ton, Körpersprache; „Ich komme später.“ – Nachricht unvollständig; Tom tippt am Handy, während Lea den Termin nennt. – nicht zugehört
+- Lösung: Oma liest „Bring die Blätter mit“ und sammelt Laub. – mehrdeutiges Wort; Neu in der AG hört Sara: „Bring wie immer dein Set mit.“ – fehlendes Vorwissen; Jakob liest „Toll gemacht.“ und hält Spott für ein Lob. – Ton, Körpersprache; „Ich komme später.“ – Nachricht unvollständig; Tom tippt am Handy, während Lea den Termin nennt. – nicht zugehört
 - Erklärung: Jede Ursache hat eine eigene Hilfe.
 - Link: [../?via=tutor#frage-zu-ursache](../?via=tutor#frage-zu-ursache)
 
@@ -146,9 +146,9 @@ Orte. Oder er hat **nicht zugehört** wie Tom: Dann lässt man die Sache wiederh
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) „Der übliche Ort“: Nia ist neu, ihr fehlt Vorwissen. Quelle: [/missverstaendnis/ursachen/#regel](../../../missverstaendnis/ursachen/#regel)
-  - P2 (Inhalt) „Die Sachen“: Die Nachricht ist unvollständig. Quelle: [/missverstaendnis/ursachen/#regel](../../../missverstaendnis/ursachen/#regel)
+  - P2 (Inhalt) „Die Sachen“ und die fehlende Uhrzeit: Die Nachricht ist unvollständig. Quelle: [/missverstaendnis/ursachen/#regel](../../../missverstaendnis/ursachen/#regel)
   - P3 (Inhalt) Deine neue Nachricht nennt Spielplatz hinter der Schule, morgen um 15 Uhr, Ball und Wasser. Quelle: [/missverstaendnis/ursachen/#regel](../../../missverstaendnis/ursachen/#regel)
   - P4 (Inhalt) Nias Frage zielt auf das Fehlende, etwa: „Wo ist der übliche Ort?“ Ihr „ok.“ hieß nicht, dass sie alles wusste. Quelle: [/missverstaendnis/ursachen/#regel](../../../missverstaendnis/ursachen/#regel)
-- Musterantwort: „Sami, Nia ist neu und kennt den ‚üblichen Ort‘ nicht: Ihr fehlt Vorwissen. Und ‚die Sachen‘ ist unvollständig, das kann alles sein. Besser: ‚Wir treffen uns morgen um 15 Uhr auf dem Spielplatz hinter der Schule. Bringt Ball und Wasser mit.‘ Nia hätte fragen können: ‚Wo ist der übliche Ort und welche Sachen?‘ Ihr ‚ok.‘ hieß nur, dass sie die Nachricht gelesen hat.“
+- Musterantwort: „Sami, Nia ist neu und kennt den ‚üblichen Ort‘ nicht: Ihr fehlt Vorwissen. Und ‚die Sachen‘ ist unvollständig, das kann alles sein, und die Uhrzeit fehlt. Besser: ‚Wir treffen uns morgen um 15 Uhr auf dem Spielplatz hinter der Schule. Bringt Ball und Wasser mit.‘ Nia hätte fragen können: ‚Wo ist der übliche Ort und welche Sachen?‘ Ihr ‚ok.‘ hieß nur, dass sie die Nachricht gelesen hat.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#verabredung-retten](../?via=tutor#verabredung-retten)

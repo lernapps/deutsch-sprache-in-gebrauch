@@ -119,8 +119,8 @@ Antwort schon dasteht.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ „Hallo zusammen, hat jemand das Blatt von gestern? Danke!“ – Gruß, Bitte, klar.
   - ✓ „Ich sehe das anders, weil die Zahlen nicht passen.“ – Kritik an der Sache mit Grund.
-  - ✗ „Deine Idee ist totaler Quatsch, du Anfänger.“ – Sie greift die Person an.
-  - ✗ „ANTWORTET MAL ENDLICH!“ – Alles groß und drängend.
+  - ✗ „Danke, hat sich erledigt 🙄“ – Die verdrehten Augen machen aus dem Dank Spott.
+  - ✗ „??“ – Ohne Gruß und Frage weiß niemand, was du willst, und es wirkt drängend.
 - Lösung: „Hallo zusammen, hat jemand das Blatt von gestern? Danke!“; „Ich sehe das anders, weil die Zahlen nicht passen.“
 - Erklärung: Freundlich und klar geht auch mit Kritik.
 - Link: [../?via=tutor#gute-beitraege](../?via=tutor#gute-beitraege)

@@ -244,12 +244,12 @@ ganze Sätze mit Anrede, nicht mehr.
 
 ### Aufgabe entwuerfe-sommer
 
-- Aufgabe: Jonas will der Schulleiterin Frau Sommer sagen, dass er morgen wegen eines Zahnarzttermins später kommt. Er hat zwei Entwürfe (ausgedacht): **1:** „hey frau sommer, komm morgen später, zahnarzt, sry“ **2:** „Hiermit erlaube ich mir, Ihnen höflichst mitzuteilen, dass meinerseits am morgigen Tage eine zahnärztliche Verhinderung vorliegt.“ Sag zu jedem Entwurf in einem Satz, warum er nicht passt. Schreib dann Jonas’ Nachricht neu.
+- Aufgabe: Jonas will der Schulleiterin Frau Sommer sagen, dass er morgen wegen eines Zahnarzttermins erst zur dritten Stunde kommt. Er hat zwei Entwürfe (ausgedacht): **1:** „hey frau sommer, komm morgen später, zahnarzt, sry“ **2:** „Hiermit erlaube ich mir, Ihnen höflichst mitzuteilen, dass meinerseits am morgigen Tage eine zahnärztliche Verhinderung vorliegt.“ Sag zu jedem Entwurf in einem Satz, warum er nicht passt. Schreib dann Jonas’ Nachricht neu.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Entwurf 1 ist zu nah: „hey“, „sry“ und fehlende Wörter passen nicht zur Schulleiterin. Quelle: [/register/passend-waehlen/#regel](../../../register/passend-waehlen/#regel)
   - P2 (Inhalt) Entwurf 2 ist geschraubt: Frau Sommer muss suchen, was überhaupt gemeint ist. Quelle: [/register/passend-waehlen/#regel](../../../register/passend-waehlen/#regel)
-  - P3 (Inhalt) Deine Nachricht hat Anrede und Gruß, ganze Sätze und sagt: morgen später, wegen des Zahnarzts. Quelle: [/register/passend-waehlen/#regel](../../../register/passend-waehlen/#regel)
-- Musterantwort: „1 ist zu locker: ‚hey‘ und ‚sry‘ sagt man unter Freunden, nicht zur Schulleiterin. 2 ist geschraubt: Man muss lange lesen, bis man den Zahnarzt findet.“ Neu: „Sehr geehrte Frau Sommer, morgen komme ich wegen eines Zahnarzttermins später. Mit freundlichen Grüßen, Jonas“
+  - P3 (Inhalt) Deine Nachricht hat Anrede und Gruß, ganze Sätze und sagt: morgen erst zur dritten Stunde, wegen des Zahnarzts. Quelle: [/register/passend-waehlen/#regel](../../../register/passend-waehlen/#regel)
+- Musterantwort: „1 ist zu locker: ‚hey‘ und ‚sry‘ sagt man unter Freunden, nicht zur Schulleiterin. 2 ist geschraubt: Man muss lange lesen, bis man den Zahnarzt findet.“ Neu: „Sehr geehrte Frau Sommer, morgen komme ich wegen eines Zahnarzttermins erst zur dritten Stunde. Mit freundlichen Grüßen, Jonas“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#entwuerfe-sommer](../?via=tutor#entwuerfe-sommer)

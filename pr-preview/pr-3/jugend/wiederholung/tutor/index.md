@@ -48,7 +48,7 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 Standardsprache und Bildungssprache.
 
 **Standardsprache und Bildungssprache:** Ich kann Standardsprache und Bildungssprache unterscheiden und die
-passende wählen. Standardsprache verstehen alle: „Es regnet.“ Bildungssprache ist genauer: „Es fallen
+passende wählen. Standardsprache verstehen alle: „Es regnet.“ Bildungssprache ist förmlicher und oft fachlicher: „Es fallen
 Niederschläge.“
 
 Kurztest: Welcher Satz ist in Standardsprache?
