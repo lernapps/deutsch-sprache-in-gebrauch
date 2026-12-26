@@ -64,13 +64,12 @@ Am Abend tippt er denselben Satz ins Klassenforum. Ben ist gekränkt.
 
 - **Netiquette**: Regeln für höfliches Verhalten beim Schreiben im Netz.
 
-Aus dem Fund folgen die Regeln, denn jede ersetzt etwas, das fehlt oder anders ist. Du siehst kein Gesicht, also
-**grüße und bitte** ausdrücklich, und schreib **nicht alles groß**, sonst klingt es wie Schreien. Andere lesen mit,
-also **kritisiere die Sache**, nicht die Person, und **stell niemanden bloß**. Gesendetes lässt sich oft nicht
-zurückholen, also **lies vor dem Senden**. Und es redet niemand gleichzeitig mit, also **lies erst**, ob die
-Antwort schon dasteht.
+Aus dem Fund folgen die Regeln. Du siehst kein Gesicht, also **grüße und bitte** ausdrücklich. Du hörst keine
+Stimme, und Großbuchstaben liest man als Schreien, also schreib **nicht alles groß**. Andere lesen mit, also
+**kritisiere die Sache**, nicht die Person, und **stell niemanden bloß**. Gesendetes lässt sich oft nicht
+zurückholen, also **lies vor dem Senden**. Antworten bleiben stehen, also **lies erst**, ob sie schon dasteht.
 
-**Merke: Was du jemandem nicht ins Gesicht sagen würdest, schreib ihm auch nicht.**
+**Merke: Was Stimme und Gesicht sonst zeigen, musst du im Netz dazuschreiben oder weglassen.**
 
 ### Übung
 
@@ -132,8 +131,8 @@ Antwort schon dasteht.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Du liest erst alle Antworten und schreibst nichts Doppeltes. – Die Antwort steht schon da.
   - ✗ Du schreibst sofort noch einmal „Freitag“, damit du auch mitgeholfen hast. – Das steht schon da, es macht den Verlauf nur länger.
-  - ✗ Du schreibst „Lies doch selbst!“ – Das ist schroff und hilft nicht.
-  - ✗ Du schreibst alles groß, damit man es findet. – Das wirkt wie Schreien.
+  - ✗ Du schreibst „Lies doch selbst!“, damit die Person es beim nächsten Mal tut. – Das ist schroff und hilft nicht.
+  - ✗ Du schreibst „FREITAG“ in Großbuchstaben, damit die Person es findet. – Das wirkt wie Schreien.
 - Lösung: Du liest erst alle Antworten und schreibst nichts Doppeltes.
 - Erklärung: Lies erst, dann antworte.
 - Link: [../?via=tutor#schon-beantwortet](../?via=tutor#schon-beantwortet)
@@ -156,10 +155,10 @@ Antwort schon dasteht.
 - Aufgabe: Im Forum schreibt jemand nur: „Falsch. Rechne nochmal.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Alles gut, denn es kommt kein Schimpfwort und auch keine Beleidigung darin vor. – Höflichkeit ist mehr als keine Schimpfwörter.
+  - ✗ Alles gut, denn es kommt kein Schimpfwort und auch keine Beleidigung darin vor. – Höflich ist mehr: Gruß und Grund gehören dazu.
   - ✓ Es kritisiert die Sache, aber ohne Gruß und Grund wirkt es schroff. – Die Person wird nicht beleidigt, hilfreich ist es trotzdem kaum.
-  - ✗ Es ist eine Beleidigung der Person. – Über die Person steht dort nichts.
-  - ✗ Es ist zu förmlich für ein Forum. – Förmlich wäre das Gegenteil: Anrede und ganze Sätze.
+  - ✗ Es ist eine Beleidigung, weil es die Person selbst als dumm hinstellt. – Über die Person steht dort nichts.
+  - ✗ Es ist zu förmlich für ein Forum, weil es ganze Sätze benutzt. – Förmlich wäre das Gegenteil: Anrede und ganze Sätze.
 - Lösung: Es kritisiert die Sache, aber ohne Gruß und Grund wirkt es schroff.
 - Erklärung: Besser: „Hallo, ich komme auf ein anderes Ergebnis, weil …“
 - Link: [../?via=tutor#grenzfall](../?via=tutor#grenzfall)

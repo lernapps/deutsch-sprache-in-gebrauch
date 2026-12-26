@@ -66,9 +66,9 @@ willst, warum ein alter Text komisch klingt, brauchst du genauere Fragen.
 Die vier Wörter haben sich verschieden verändert. Drei Fragen machen das sichtbar. **Erstens: Meint das Wort heute
 mehr oder weniger Dinge?** „Hochzeit“ meint weniger:
 
-- **Erweiterung**: Das Wort meint heute mehr als früher, wie „fertig“: früher „bereit zur Fahrt“, heute alles, was bereit oder zu Ende ist.
-
 - **Verengung**: Das Wort meint heute weniger als früher, wie „Hochzeit“.
+
+- **Erweiterung**: Das Wort meint heute mehr als früher, wie „fertig“: früher „bereit zur Fahrt“, heute alles, was bereit oder zu Ende ist.
 
 - Aufgabe `welche-frage` (unten)
 
@@ -87,6 +87,8 @@ mehr oder weniger Dinge?** „Hochzeit“ meint weniger:
 
 Die Fragen schließen sich nicht aus. „Maus“ meint heute auch ein zweites Ding, also mehr. Trotzdem nennt man es
 Übertragung, weil das Gerät wegen seiner Form an das Tier erinnert.
+
+Auch Umfang und Ansehen können zusammenkommen: Ändert sich das Ansehen, nennt man den Wandel meist danach.
 
 **Merke: Steckt ein Bild dahinter, ist es eine Übertragung, auch wenn das Wort jetzt mehr meint.**
 

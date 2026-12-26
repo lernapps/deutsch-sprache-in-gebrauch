@@ -47,7 +47,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Endung, Schreibung, Aussprache und Betonung zeigen, ob ein Wort noch fremd ist.
 
-Auf der letzten Seite hast du gefragt, ob man einem Wort seine Fremde noch anmerkt. Jetzt prüfst du das selbst.
+Auf der letzten Seite hast du gefragt, ob man einem Wort seine fremde Herkunft noch anmerkt. Jetzt prüfst du das selbst.
 Das hilft dir, wenn du ein Wort vorliest oder schreibst und es anders klingt, als es aussieht, etwa auf einer
 Einladung oder im Referat.
 
@@ -125,7 +125,7 @@ an einem deutschen Stamm, „Buchstabe“.
 
 - Aufgabe: Wo verrät sich jedes Wort?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Station – am Ende des Wortes; Thema – an zwei Buchstaben am Anfang; Cousin – an der französischen Aussprache; Wein – gar nicht, obwohl es von außen kam
+- Lösung: Station – an einer häufigen fremden Endung; Thema – an zwei Buchstaben am Anfang; Cousin – an der französischen Aussprache; Wein – gar nicht, obwohl es von außen kam
 - Erklärung: Jedes Wort anders.
 - Link: [../?via=tutor#stelle-erklaeren](../?via=tutor#stelle-erklaeren)
 
@@ -147,10 +147,10 @@ an einem deutschen Stamm, „Buchstabe“.
 - Aufgabe: Die Spur sagt: „Das Wort Handy ist nur im Deutschen üblich. Auf Englisch heißt das Telefon ‚mobile phone‘.“ Was heißt das für das Merkmal „sieht englisch aus“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Es ist ein sicherer Beweis: Jedes Wort, das englisch aussieht, wird auch in England genau so benutzt. – Lies die Spur noch einmal: Wie nennen Engländer das Telefon?
+  - ✗ Es beweist, dass Engländer das Wort genau so benutzen wie wir. – Lies die Spur noch einmal: Wie nennen Engländer das Telefon?
   - ✓ Es täuscht ein bisschen: Englisch aussehen heißt nicht, dass Engländer das Wort so benutzen. – Das Wort sieht englisch aus, wurde aber in Deutschland so verwendet.
-  - ✗ Es ist egal: „Handy“ ist ein Erbwort. – „Handy“ ist erst wenige Jahrzehnte alt.
-  - ✗ Es ist falsch: „Handy“ sieht ganz deutsch aus. – Man sagt „Händi“, das klingt englisch.
+  - ✗ Es spielt keine Rolle, weil „Handy“ längst ein altes Erbwort ist. – „Handy“ ist erst wenige Jahrzehnte alt.
+  - ✗ Es stimmt nicht, weil „Handy“ genau wie ein deutsches Wort aussieht. – Man sagt „Händi“, das klingt englisch.
 - Lösung: Es täuscht ein bisschen: Englisch aussehen heißt nicht, dass Engländer das Wort so benutzen.
 - Erklärung: Die Spur entscheidet mit.
 - Link: [../?via=tutor#handy-spur](../?via=tutor#handy-spur)

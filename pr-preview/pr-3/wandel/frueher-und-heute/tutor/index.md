@@ -121,10 +121,10 @@ Lager für ein Heer, heute ist es ein einfaches Gasthaus.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ben hat recht, denn die erste Bedeutung eines Wortes ist die eigentliche. – Dann dürfte „elend“ nur „in der Fremde“ heißen.
-  - ✓ Die heutige Bedeutung ist richtig, die alte erklärt nur, woher sie kommt. – Wörter meinen, was die Sprechenden heute damit meinen.
+  - ✓ Ein Wort meint, was die Leute heute damit meinen; „Diener“ ist seine Vorgeschichte. – Wörter meinen, was die Sprechenden heute damit meinen.
   - ✗ Beide Bedeutungen gelten heute gleich viel, man darf frei wählen. – Heute versteht kaum jemand „Diener“, wenn du „Minister“ sagst.
   - ✗ Die heutige Bedeutung ist nur ein Fehler, an den man sich gewöhnt hat. – Bedeutungswandel ist kein Fehler.
-- Lösung: Die heutige Bedeutung ist richtig, die alte erklärt nur, woher sie kommt.
+- Lösung: Ein Wort meint, was die Leute heute damit meinen; „Diener“ ist seine Vorgeschichte.
 - Erklärung: Sprache ändert sich. Die alte Bedeutung ist nicht die richtigere.
 - Link: [../?via=tutor#alte-richtig](../?via=tutor#alte-richtig)
 

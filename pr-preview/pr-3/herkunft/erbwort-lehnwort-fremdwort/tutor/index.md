@@ -78,8 +78,9 @@ Wurde das Wort geholt, folgt die zweite Frage: **Merkt man ihm noch etwas Fremde
 
 - **Fremdwort**: Aus einer anderen Sprache geholt und noch fremd: Aussprache, Schreibung, Betonung oder Endung verraten es, etwa „Restaurant“.
 
-Ob etwas fremd ist, hörst und siehst du: Sprich das Wort laut. Schreib es. Bilde die Mehrzahl („die Mauern“, „die
-Küchen“). Das sind Hinweise, keine Beweise: Auch „die Restaurants“ bildet eine Mehrzahl, klingt aber weiter fremd.
+Ob etwas fremd ist, hörst und siehst du: Sprich das Wort laut. Schreib es. Bilde die Mehrzahl: „Mauern“ und
+„Küchen“ bilden sie wie deutsche Wörter, „Restaurants“ mit „-s“. Das „-s“ ist oft ein Hinweis auf fremd, kein
+Beweis.
 
 **Merke: Frag zuerst, ob das Wort geholt wurde, und dann, ob man es ihm noch anmerkt.**
 
@@ -159,11 +160,11 @@ Küchen“). Das sind Hinweise, keine Beweise: Auch „die Restaurants“ bildet
 
 ### Aufgabe lehnwoerter-finden
 
-- Aufgabe: Welche dieser Wörter sind Lehnwörter? Aus dem Wörterbuch: „Tisch“ kommt von lateinisch „discus“, „Information“ von lateinisch „informare“, „Straße“ von lateinisch „strata“. „Stern“ ist germanisch.
+- Aufgabe: Welche dieser Wörter sind Lehnwörter? Aus dem Wörterbuch: „Tisch“ kommt von lateinisch „discus“, „Information“ von lateinisch „informatio“, „Straße“ von lateinisch „strata“. „Stern“ ist germanisch.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Tisch – Kam aus dem Lateinischen („discus“) und wird heute wie ein deutsches Wort gesprochen.
-  - ✗ Information – Achte auf die Endung und die Betonung.
+  - ✗ Information – Es ist noch fremd: Das hört man an der Betonung am Ende.
   - ✗ Stern – Es wurde nicht geholt, es ist germanisch.
   - ✓ Straße – Kam aus dem Lateinischen („strata“) und hat sich angepasst.
 - Lösung: Tisch; Straße
@@ -178,7 +179,7 @@ Küchen“). Das sind Hinweise, keine Beweise: Auch „die Restaurants“ bildet
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Weil es aus dem Englischen kam und heute wie ein deutsches Wort gesprochen und verändert wird. – Aus englisch „cakes“ wurde „Keks“ mit der Mehrzahl „Kekse“.
   - ✗ Weil es aus dem Englischen kommt, und alle Wörter aus dem Englischen sind nach einiger Zeit immer Lehnwörter. – Denk an „Team“: Es kommt auch aus dem Englischen und ist fremd geblieben.
-  - ✗ Weil es im Duden steht. – Im Duden stehen Erbwörter, Lehnwörter und Fremdwörter.
+  - ✗ Weil es im Duden steht und dort jedes Wort als Lehnwort gilt. – Im Duden stehen Erbwörter, Lehnwörter und Fremdwörter.
   - ✗ Weil es kurz ist, nur eine Silbe hat und deshalb nicht mehr fremd sein kann. – Auch „Team“ ist kurz und trotzdem fremd.
 - Lösung: Weil es aus dem Englischen kam und heute wie ein deutsches Wort gesprochen und verändert wird.
 - Erklärung: Ein Lehnwort hat sich in Aussprache, Schreibung und Veränderung angepasst.

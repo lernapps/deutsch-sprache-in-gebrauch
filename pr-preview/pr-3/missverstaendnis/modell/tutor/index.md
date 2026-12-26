@@ -76,7 +76,8 @@ Nachricht und Jonas der Empfänger (er versteht das Tier).
 Ein Missverständnis heißt: Der Empfänger versteht etwas anderes, als der Sender meint. Um die Stelle zu finden,
 hilft eine **Probe:** Hätte es auch jemand falsch verstanden, der alles weiß, was der Sender voraussetzt, und gut
 zuhört? Dann liegt es am Sender (er lässt etwas weg) oder an der Nachricht (ein Wort hat zwei Bedeutungen).
-Sonst liegt es beim Empfänger: Er hört nicht zu, oder ihm fehlt Wissen. Wusste der Sender das, zum Beispiel
+Sender und Nachricht gehören oft zusammen: Wer etwas weglässt, schickt eine unvollständige Nachricht, dann
+stimmt beides. Sonst liegt es beim Empfänger: Er hört nicht zu, oder ihm fehlt Wissen. Wusste der Sender das, zum Beispiel
 weil jemand neu ist, liegt es auch bei ihm. Bei der Maus kann es jedem passieren: „Bring morgen bitte die Computermaus mit!“ klärt es.
 
 **Merke: Such nicht den Schuldigen, such die Stelle.**
@@ -96,8 +97,8 @@ weil jemand neu ist, liegt es auch bei ihm. Bei der Maus kann es jedem passieren
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Lehrerin wollte ein Haustier sehen, und Jonas lag richtig. – Sie meinte das Gerät für den Computer.
   - ✓ Jonas hat die Maus als Tier verstanden, die Lehrerin meinte das Gerät. – „Maus“ hat zwei Bedeutungen.
-  - ✗ Jonas hat die Lehrerin nicht gesehen. – Das spielt hier keine Rolle.
-  - ✗ Jonas hat nur das Ende des Satzes gehört und das Wort geraten. – Ein Missverständnis passiert meist ohne Absicht.
+  - ✗ Jonas hat die Lehrerin nicht gesehen. – Sehen hätte nicht geholfen, „Maus“ meint zweierlei.
+  - ✗ Jonas hat nur das Ende des Satzes gehört und das Wort geraten. – Er hat den ganzen Satz gehört. Das Wort lässt zwei Dinge zu.
 - Lösung: Jonas hat die Maus als Tier verstanden, die Lehrerin meinte das Gerät.
 - Erklärung: Das Wort hat zwei Bedeutungen.
 - Link: [../?via=tutor#maus-raten](../?via=tutor#maus-raten)
@@ -132,13 +133,13 @@ weil jemand neu ist, liegt es auch bei ihm. Bei der Maus kann es jedem passieren
 
 ### Aufgabe schuld
 
-- Aufgabe: Mia sagt: „Beim Missverständnis mit der Maus ist allein Jonas schuld.“ Was spricht dagegen?
+- Aufgabe: Mia sagt: „Die Maus ist allein Jonas’ Fehler.“ Was spricht dagegen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Jonas hätte gar nicht zuhören dürfen. – Zuhören ist richtig.
+  - ✗ Jonas hätte beim Zuhören die Augen schließen und länger nachdenken sollen. – Zuhören hat er, das Wort selbst lässt zwei Dinge zu.
   - ✓ Das Wort „Maus“ hat zwei Bedeutungen, und die Lehrerin hat nicht gesagt, welche. – Auch Sender und Nachricht können der Grund sein.
   - ✗ Die Lehrerin ist in jedem Fall allein schuld, weil bei jedem Gespräch der Sender verantwortlich ist. – Auch das wäre zu einfach.
-  - ✗ Jonas hat gut zugehört, also kann es gar nicht an ihm liegen. – Zuhören allein reicht nicht, das Wort hat zwei Bedeutungen.
+  - ✗ Jonas hätte wissen müssen, dass im Unterricht nie Tiere gemeint sind. – Das konnte er nicht wissen, denn auch Tiere kommen im Unterricht vor.
 - Lösung: Das Wort „Maus“ hat zwei Bedeutungen, und die Lehrerin hat nicht gesagt, welche.
 - Erklärung: Oft liegt es nicht nur an einer Person.
 - Link: [../?via=tutor#schuld](../?via=tutor#schuld)

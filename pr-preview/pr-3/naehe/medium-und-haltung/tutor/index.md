@@ -85,7 +85,8 @@ Fünf Stufen: „Wann ist das Treffen?“:
 - 5 ganz fern | „Ich bitte um Mitteilung des Zeitpunkts.“
 
 In den Übungen stellst du das Medium mit einem **Schalter** ein (Laut oder Schrift) und die Haltung mit einem
-**Regler** (Stufe 1 bis 5). Die beiden Fragen hängen nicht aneinander. Die Stufe kann beim Reden wie beim Tippen überall liegen.
+**Regler** (Stufe 1 bis 5). Die beiden Fragen hängen nicht aneinander: Gehen sie über Kreuz (laut und fern, Schrift und nah), nennen wir das
+hier **Kreuzfall**. Die Stufe kann beim Reden wie beim Tippen überall liegen.
 
 **Merke: Geschrieben heißt nicht fern, laut heißt nicht nah. Frag immer beides einzeln.**
 
