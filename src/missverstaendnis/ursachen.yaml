@@ -82,7 +82,7 @@ blocks:
           - { left: "Neu in der AG hört Sara: „Bring wie immer dein Set mit.“", right: "fehlendes Vorwissen" }
           - { left: "Jakob liest „Toll gemacht.“ und hält Spott für ein Lob.", right: "Ton, Körpersprache" }
           - { left: "„Ich komme später.“", right: "Nachricht unvollständig" }
-          - { left: "Tom tippt am Handy, während Lea den Termin nennt.", right: "nicht zugehört" }
+          - { left: "Tom tippt am Handy, während Lea den Termin nennt.", right: "nicht aufgepasst" }
         explanation: "Jede Ursache hat eine eigene Hilfe."
       - type: single-choice
         id: klar-sagen
@@ -117,7 +117,7 @@ blocks:
           Jule meint den Bolzplatz am Bach um 15 Uhr, mit Ball und Wasser. Nia wartet am nächsten Tag ohne
           alles auf dem Schulhof. Jule sagt: „Sie hat doch ok geschrieben!“
 
-          Erkläre Jule, welche zwei Ursachen hier zusammenkamen, schreib seine Nachricht neu und nenne eine Frage, die Nia
+          Erkläre Jule, welche zwei Ursachen hier zusammenkamen, schreib Jules Nachricht neu und nenne eine Frage, die Nia
           hätte stellen können.
         points:
           - text: "„Der übliche Ort“: Nia ist neu, ihr fehlt Vorwissen."

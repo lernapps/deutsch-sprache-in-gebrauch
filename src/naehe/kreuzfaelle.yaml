@@ -90,11 +90,7 @@ blocks:
           texte: { data: regler-texte }
           nah: true
           situationen:
-            - {
-                text: "Du sagst es am Telefon deinem Onkel, locker, aber in ganzen Sätzen.",
-                stufe: 2,
-                botschaften: "verspaetung absage",
-              }
+            - { text: "Du sagst es am Telefon deinem Onkel, ganz locker.", stufe: 2, botschaften: "verspaetung" }
             - { text: "Eine Lehrkraft soll es höflich erfahren.", stufe: 4, botschaften: "verspaetung absage" }
         examples:
           accepted:

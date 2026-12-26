@@ -106,7 +106,7 @@ blocks:
           fassungen: { data: regler-naehe }
           texte: { data: regler-texte }
           situationen:
-            - { text: "Dein Bruder soll es erfahren.", stufe: 1, botschaften: "fenster termin verspaetung" }
+            - { text: "Es geht an deinen Bruder.", stufe: 1, botschaften: "fenster termin verspaetung" }
             - { text: "Du schreibst an ein Amt.", stufe: 5, botschaften: "absage termin" }
             - {
                 text: "Du bittest eine erwachsene Person, die du nicht kennst, höflich.",
