@@ -12,17 +12,17 @@ blocks:
       passende wählen. Standardsprache verstehen alle: „Es regnet.“ Bildungssprache ist förmlicher und oft fachlicher: „Es fallen
       Niederschläge.“
   - type: self-test
-    question: Welcher Satz ist in Standardsprache?
+    question: "Ein Kind, das noch Deutsch lernt, fragt, warum die Pflanze am Fenster steht. Welche Antwort passt und ist vollständig?"
     options:
-      - text: „Ich habe die Hausaufgabe nicht verstanden.“
+      - text: "„Die Pflanze steht da halt wegen dem Licht und so.“"
+        correct: false
+        info: "„halt“ und „und so“ lassen offen, was gemeint ist."
+      - text: "„Zur Photosynthese benötigt die Pflanze viel Licht.“"
+        correct: false
+        info: "Das ist Bildungssprache: Das Kind kennt „Photosynthese“ noch nicht."
+      - text: "„Die Pflanze steht am Fenster, weil sie Licht braucht.“"
         correct: true
-        info: Klare Wörter, die alle verstehen.
-      - text: „Ich check die HA null.“
+        info: "Alle verstehen die Wörter, und der Grund steht da."
+      - text: "„Die Pflanze steht am Fenster, so wie viele Pflanzen.“"
         correct: false
-        info: Das ist eine lockere Gruppensprache.
-      - text: „Die Aufgabenstellung entzog sich meinem Verständnis.“
-        correct: false
-        info: Das ist sehr förmliche Bildungssprache.
-      - text: "„Niederschlag ist zu verzeichnen.“"
-        correct: false
-        info: "Das ist sehr förmliche Bildungssprache."
+        info: "Verständlich, aber der Grund fehlt."

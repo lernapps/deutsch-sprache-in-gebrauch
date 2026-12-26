@@ -11,17 +11,17 @@ blocks:
       **Mehrdeutige Wörter:** Ich kann erklären, dass ein Wort mehrere Bedeutungen haben kann, und am Satz erkennen,
       welche gemeint ist. Beispiel: Auf der „Bank“ im Park sitzt man, bei der „Bank“ holt man Geld.
   - type: self-test
-    question: "„Das Schloss klemmt.“ Was ist gemeint?"
+    question: "In welchem Satz lässt sich nicht entscheiden, was „Birne“ meint?"
     options:
-      - text: der Verschluss an einer Tür
+      - text: "„Die Birne liegt neben den Äpfeln in der Schale.“"
+        correct: false
+        info: "Äpfel und Schale zeigen: das Obst."
+      - text: "„Die Birne in der Flurlampe ist seit gestern kaputt.“"
+        correct: false
+        info: "Die Lampe zeigt: die Glühbirne."
+      - text: "„Bring bitte nachher noch eine Birne aus dem Keller mit.“"
         correct: true
-        info: Ein Verschluss kann klemmen.
-      - text: ein großes Gebäude für Könige
+        info: "Im Keller kann Obst oder eine Ersatzlampe liegen."
+      - text: "„Die Birne ist noch hart und schmeckt ganz sauer.“"
         correct: false
-        info: Ein Gebäude klemmt nicht.
-      - text: ein Schlüsselbund
-        correct: false
-        info: Das heißt nicht „Schloss“.
-      - text: "das Ende eines Briefes"
-        correct: false
-        info: "Das heißt „Schluss“, nicht „Schloss“."
+        info: "Hart und sauer passt nur zum Obst."
