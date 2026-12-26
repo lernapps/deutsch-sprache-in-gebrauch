@@ -6,49 +6,56 @@ scope: |
   Häufige Ursachen sind ein mehrdeutiges Wort, fehlendes Vorwissen, Ton und Körpersprache, eine unvollständige
   Nachricht und nicht zuhören. Nachfragen und genau sprechen verhindern viele davon.
 blocks:
+  - type: text
+    text: |
+      Die Stelle findest du jetzt. Damit es nicht wieder passiert, brauchst du die Ursache: Nur wer weiß, was fehlte,
+      weiß auch, was beim nächsten Mal hilft, zum Beispiel bei der Planung mit deiner Gruppe.
   - type: section
     id: einstieg
-    title: Zwei Buchstaben
+    title: Ein Treffen, drei Pannen
     blocks:
-      - type: text
-        text: |
-          Elif schreibt Noah nur „ok.“ Noah denkt: Elif ist sauer. Rate, warum:
+      - type: example
+        title: „Wir treffen uns bei Kalle, ok?“ (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              - **Mia** ist neu und weiß nicht, wer Kalle ist. Sie bleibt zu Hause.
+              - **Tom** tippt nebenbei und liest „bei Karla“. Er steht vor der falschen Tür.
+              - **Ali** antwortet „ok.“. Die anderen lesen: Er ist sauer.
       - type: single-choice
-        id: ok-raten
-        text: Warum kann „ok.“ so wirken?
+        id: drei-pannen
+        text: Alle drei Pannen kommen aus derselben Nachricht. Warum braucht jede eine andere Hilfe?
         options:
-          - text: Weil man beim Schreiben den Ton nicht hört.
+          - text: Weil die Nachricht jedes Mal aus anderen Wörtern besteht.
+            correct: false
+            info: "Die Nachricht ist für alle dieselbe."
+          - text: Weil jedes Mal etwas anderes fehlt, etwa Wissen oder Ton.
             correct: true
-            info: "Ohne Stimme liest Noah den Punkt selbst als kühl."
-          - text: Weil „ok“ ein englisches Wort ist, das unhöflich klingt.
+            info: "Mia fehlt Wissen, Tom Aufmerksamkeit, bei Alis Antwort der Ton."
+          - text: Weil alle drei absichtlich etwas falsch verstehen wollen.
             correct: false
-            info: "Die Sprache ändert nichts am Ton."
-          - text: Weil Noah nicht lesen kann.
+            info: "Ein Missverständnis passiert meist ohne Absicht."
+          - text: Weil immer nur die Person schuld ist, die die Nachricht liest.
             correct: false
-            info: "Er hat die Nachricht gelesen."
-          - text: Weil „ok“ immer Ärger bedeutet.
-            correct: false
-            info: "Meist heißt es einfach: einverstanden."
-        explanation: "Ton und Körpersprache fehlen in der Schrift."
+            info: "Bei „ok.“ liegt es auch daran, dass man den Ton nicht hört."
+        explanation: "Erst die Ursache zeigt, welche Hilfe passt."
   - type: section
     id: regel
     title: Fünf Ursachen
     blocks:
-      - type: table
-        caption: Ursachen und Hilfe
-        header: ["Ursache", "Das hilft"]
-        rows:
-          - ["mehrdeutiges Wort", "das Ding genau nennen"]
-          - ["fehlendes Vorwissen", "Abkürzungen und Orte erklären"]
-          - ["Ton, Körpersprache", "nachfragen, wie es gemeint ist"]
-          - ["Nachricht unvollständig", "wann, wo, was nennen"]
-          - ["nicht zugehört", "wiederholen lassen"]
-      - type: note
-        title: "Merke: Nachfragen ist kein Fehler"
-        blocks:
-          - type: text
-            text: |
-              Eine kurze Frage klärt oft alles. Niemand muss sich dafür schämen.
+      - type: text
+        text: |
+          Die Pannen passen zu den drei Stellen aus dem Modell, und dort liegen die fünf häufigen Ursachen.
+
+          Beim **Sender** fehlt oft etwas: Die **Nachricht ist unvollständig**. Dann hilft es, wann, wo und was zu nennen.
+          In der **Nachricht** selbst kann ein **mehrdeutiges Wort** stehen, dann nennst du das Ding genau. Oder **Ton und
+          Körpersprache** passen nicht, oder sie fehlen ganz, wie bei „ok.“ in der Schrift. Dann fragst du, wie es gemeint
+          ist.
+
+          Beim **Empfänger** fehlt manchmal **Vorwissen**: Mia weiß nicht, wer Kalle ist. Dann erklärt man Abkürzungen und
+          Orte. Oder er hat **nicht zugehört** wie Tom: Dann lässt man die Sache wiederholen.
+
+          **Merke: Nachfragen ist kein Fehler.** Eine kurze Frage klärt oft alles.
   - type: section
     id: uebung
     title: Übung
@@ -75,7 +82,7 @@ blocks:
           - { left: "„Na super“, sagt Mia und rollt mit den Augen.", right: "Ton, Körpersprache" }
           - { left: "„Ich komme später.“", right: "Nachricht unvollständig" }
           - { left: "Tom tippt am Handy, während Lea den Termin nennt.", right: "nicht zugehört" }
-        explanation: "Jede Ursache hat eine eigene Hilfe aus der Tabelle."
+        explanation: "Jede Ursache hat eine eigene Hilfe."
       - type: single-choice
         id: klar-sagen
         text: "Im Ort gibt es zwei Kinos. Welche Nachricht lässt am wenigsten Platz für Missverständnisse?"
@@ -95,20 +102,33 @@ blocks:
         explanation: "Genaue Angaben lassen wenig Platz für zwei Deutungen."
   - type: section
     id: offen
-    title: Rette das Gespräch
+    title: Rette die Verabredung
     blocks:
       - type: open-task
-        id: dialog-retten
+        id: verabredung-retten
         task: |
-          Frau Berg schreibt an die Eltern: „Morgen bitte alles mitbringen.“ Schreib die Nachricht so um, dass niemand
-          sie falsch verstehen kann. Nenne dann, welche Ursache du damit verhindert hast.
+          Nia ist neu in der Gruppe. Im Chat steht (ausgedacht):
+
+          - **Sami:** „Wir treffen uns morgen am üblichen Ort.“
+          - **Nia:** „ok.“
+          - **Sami:** „Bringt die Sachen mit!“
+
+          Sami meint den Spielplatz hinter der Schule um 15 Uhr, mit Ball und Wasser. Nia wartet am nächsten Tag ohne
+          alles auf dem Schulhof. Sami sagt: „Sie hat doch ok geschrieben!“
+
+          Erkläre Sami, welche zwei Ursachen hier zusammenkamen, schreib seine Nachricht neu und nenne eine Frage, die Nia
+          hätte stellen können.
         points:
-          - text: Deine Nachricht nennt, was, wann und wohin mitgebracht werden soll.
+          - text: "„Der übliche Ort“: Nia ist neu, ihr fehlt Vorwissen."
             source: /missverstaendnis/ursachen/#regel
-          - text: Du nennst eine der fünf Ursachen.
+          - text: "„Die Sachen“: Die Nachricht ist unvollständig."
             source: /missverstaendnis/ursachen/#regel
-          - text: Du begründest mit „weil“, warum jetzt niemand falsch versteht.
-            kind: form
+          - text: "Deine neue Nachricht nennt Spielplatz hinter der Schule, morgen um 15 Uhr, Ball und Wasser."
+            source: /missverstaendnis/ursachen/#regel
+          - text: "Nias Frage zielt auf das Fehlende, etwa: „Wo ist der übliche Ort?“ Ihr „ok.“ hieß nicht, dass sie alles wusste."
+            source: /missverstaendnis/ursachen/#regel
         solution: |
-          „Bitte geben Sie Ihrem Kind morgen, Freitag, Sportschuhe und eine Trinkflasche für die Turnhalle mit.“ Verhindert
-          habe ich eine unvollständige Nachricht, weil jetzt klar ist, was, wann und wohin.
+          „Sami, Nia ist neu und kennt den ‚üblichen Ort‘ nicht: Ihr fehlt Vorwissen. Und ‚die Sachen‘ ist unvollständig,
+          das kann alles sein. Besser: ‚Wir treffen uns morgen um 15 Uhr auf dem Spielplatz hinter der Schule. Bringt
+          Ball und Wasser mit.‘ Nia hätte fragen können: ‚Wo ist der übliche Ort und welche Sachen?‘ Ihr ‚ok.‘ hieß nur,
+          dass sie die Nachricht gelesen hat.“

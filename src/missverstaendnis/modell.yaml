@@ -6,13 +6,17 @@ scope: |
   Wer etwas sagt, ist der Sender. Was gesagt wird, ist die Nachricht. Wer es hört oder liest, ist der Empfänger.
   Ein Missverständnis entsteht, wenn der Empfänger etwas anderes versteht, als der Sender meint.
 blocks:
+  - type: text
+    text: |
+      Auch eine freundliche Nachricht kann schiefgehen. Du bringst das Falsche mit, und alle sind genervt. Mit einem
+      einfachen Modell findest du, wo es passiert ist, statt nach dem Schuldigen zu suchen.
   - type: section
     id: einstieg
     title: Die Maus
     blocks:
       - type: text
         text: |
-          Die Lehrerin sagt: „Bring morgen bitte die Maus mit!“ Jonas bringt seine Rennmaus. Rate, was passiert ist:
+          Die Lehrerin sagt: „Bring morgen bitte die Maus mit!“ Jonas bringt seine Rennmaus.
       - type: single-choice
         id: maus-raten
         text: Was ist passiert?
@@ -34,41 +38,19 @@ blocks:
     id: regel
     title: Drei Stellen
     blocks:
-      - type: definition
-        term: Sender
-        explanation: "Wer etwas sagt oder schreibt."
-      - type: definition
-        term: Nachricht
-        explanation: "Das, was gesagt oder geschrieben wird, mit seinem Ton."
-      - type: definition
-        term: Empfänger
-        explanation: "Wer es hört oder liest."
-      - type: table
-        caption: Wo kann es schiefgehen?
-        header: ["Stelle", "Beispiel"]
-        rows:
-          - ["Sender", "lässt etwas Wichtiges weg"]
-          - ["Nachricht", "hat ein Wort mit zwei Bedeutungen oder einen Ton, der anders klingt"]
-          - ["Empfänger", "hört nicht zu oder weiß etwas nicht"]
       - type: text
         text: |
-          **Die Maus im Modell:** Die Lehrerin (Sender) meint das Gerät. Die Nachricht lautet „Bring morgen bitte die Maus
-          mit!“. Jonas (Empfänger) versteht das Tier.
-
-          **So klappt es:** „Bring morgen bitte die Computermaus mit!“ Jetzt meint und versteht man dasselbe.
-
-          **Probe:** Hätte es jeder andere auch falsch verstanden? Dann liegt es am Sender oder an der Nachricht. Nur
-          dieser Empfänger? Dann liegt es am Empfänger.
-      - type: note
-        title: "Merke: Such nicht den Schuldigen, such die Stelle"
-        blocks:
-          - type: text
-            text: |
-              „Der hat halt nicht aufgepasst“ ist oft zu schnell. Prüf zuerst mit der Probe.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
+          Die Lehrerin meinte etwas, sagte etwas, und Jonas verstand etwas. An jeder dieser drei Stellen kann ein Gespräch
+          kippen, und sie haben Namen:
+      - type: definition
+        term: Sender
+        explanation: "Wer etwas sagt oder schreibt: hier die Lehrerin. Sie meint das Gerät."
+      - type: definition
+        term: Nachricht
+        explanation: "Das Gesagte oder Geschriebene mit seinem Ton: „Bring morgen bitte die Maus mit!“"
+      - type: definition
+        term: Empfänger
+        explanation: "Wer es hört oder liest: Jonas. Er versteht das Tier."
       - type: matching
         id: rollen
         text: "Jonas fragt zurück: „Meinen Sie die Computermaus?“ Wer ist jetzt was?"
@@ -77,6 +59,18 @@ blocks:
           - { left: "„Meinen Sie die Computermaus?“", right: "Nachricht" }
           - { left: "die Lehrerin", right: "Empfänger" }
         explanation: "Wer gerade spricht, ist Sender. Im Gespräch wechseln die Rollen."
+      - type: text
+        text: |
+          Ein Missverständnis heißt: Der Empfänger versteht etwas anderes, als der Sender meint. Um die Stelle zu finden,
+          hilft eine **Probe:** Hätte es jeder andere auch falsch verstehen können? Dann liegt es am Sender (er lässt etwas
+          weg) oder an der Nachricht (ein Wort hat zwei Bedeutungen). Nur dieser Empfänger? Dann liegt es bei ihm, etwa
+          weil er nicht zuhört. Bei der Maus kann es jedem passieren: „Bring morgen bitte die Computermaus mit!“ klärt es.
+
+          **Merke: Such nicht den Schuldigen, such die Stelle.**
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
       - type: vue-component
         id: modell-stellen
         component: Kommunikationsmodell

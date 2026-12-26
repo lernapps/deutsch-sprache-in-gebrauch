@@ -160,7 +160,7 @@ ein neues Fachwort. Keine neuen Komponenten oder Muster.
 - [x] Kapitel wandel: beide Seiten, drei Fragen statt fünf Schubladen, offene Aufgabe Wandposter (selbst)
 - [x] Kapitel naehe: beide Seiten, offene Aufgabe Aushang (selbst)
 - [x] Kapitel jugend: beide Seiten, Merkmale dürfen sich überlappen, offene Aufgabe Oma-Nachricht (selbst)
-- [ ] Kapitel register: beide Seiten, offene Aufgaben Entwürfe und Moderation (selbst)
+- [x] Kapitel register: beide Seiten, offene Aufgaben Entwürfe und Moderation (selbst)
 - [ ] Kapitel missverstaendnis: beide Seiten, Ursachen aus den drei Stellen, offene Aufgabe Gruppenchat (selbst)
 <!-- tasks: slices (6 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
