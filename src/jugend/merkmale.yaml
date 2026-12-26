@@ -82,13 +82,13 @@ blocks:
           - text: "ein Wort aus dem Englischen"
             correct: true
             info: "„nice“ ist Englisch."
-          - text: "ein Wort mit neuem Sinn"
-            correct: true
-            info: "„übelst“ meinte zuerst „am schlimmsten“, hier ist es Lob."
+          - text: "eine Anrede an eine Person"
+            correct: false
+            info: "Niemand wird angesprochen."
           - text: "eine Abkürzung"
             correct: false
             info: "Kein Wort ist gekürzt."
-        explanation: "Eine Stelle kann auf mehrere Fragen eine Antwort geben."
+        explanation: "Zwei Merkmale in zwei Wörtern: Eine Stelle kann mehrere haben."
       - type: vue-component
         id: regler-jugend
         component: Regler
@@ -119,9 +119,9 @@ blocks:
           - text: Weil die Jugendsprache nur auf dem Schulhof erlaubt ist.
             correct: false
             info: "Es geht nicht um ein Verbot, sondern um Passen."
-          - text: Weil er die Großmutter nicht leiden kann.
+          - text: Weil er der Großmutter etwas anderes erzählen will als den Freunden.
             correct: false
-            info: "Verständlich reden ist freundlich."
+            info: "Er erzählt beiden dasselbe, nur mit anderen Wörtern."
         explanation: "Sprecher wechseln zwischen Sprechweisen, je nach Gegenüber."
       - type: single-choice
         id: vorstellung

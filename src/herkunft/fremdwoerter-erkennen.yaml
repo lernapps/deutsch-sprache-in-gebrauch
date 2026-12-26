@@ -159,18 +159,18 @@ blocks:
           sie!“ Aus dem Wörterbuch (DWDS): „Küche“ kommt aus spätlateinisch „coquina“, „Keks“ aus englisch „cakes“,
           „Team“ und „Computer“ aus dem Englischen. „halbieren“ ist aus „halb“ und „-ieren“ gebildet.
 
-          Antworte Tom in vier bis fünf Sätzen: Welche Wörter sind Lehnwörter, welche Fremdwörter, und was ist mit
-          „halbiert“?
+          Antworte Tom in vier bis fünf Sätzen: Welche Wörter sind Lehnwörter, welche Fremdwörter, und gehört
+          „halbiert“ dazu?
         points:
-          - text: "„Küche“ und „Keks“ sind Lehnwörter: geholt, aber längst eingedeutscht."
+          - text: "„Küche“ und „Keks“ sind Lehnwörter: geholt und längst angepasst."
             source: /herkunft/erbwort-lehnwort-fremdwort/#regel
           - text: "„Team“ und „Computer“ sind Fremdwörter: Man spricht sie noch englisch („Tiem“, „Kompjuter“)."
             source: /herkunft/fremdwoerter-erkennen/#regel
-          - text: "„halbiert“: Die fremde Endung „-ieren“ steht am deutschen „halb“. Es ist im Deutschen gebildet, nicht geholt: Ein Merkmal ist kein Beweis."
+          - text: "„halbiert“ gehört in keine der beiden Gruppen: Es wurde nicht geholt, sondern bei uns gebildet. Nur die Endung „-ieren“ ist fremd."
             source: /herkunft/fremdwoerter-erkennen/#regel
           - text: "Ich habe Tom widersprochen: Dass ein Wort von anderswo kam, macht es noch nicht zum Fremdwort."
             source: /herkunft/erbwort-lehnwort-fremdwort/#regel
         solution: |
           „Tom, ‚Küche‘ und ‚Keks‘ sind Lehnwörter: Sie klingen längst deutsch. ‚Team‘ und ‚Computer‘ sind Fremdwörter, man spricht sie noch englisch. ‚halbiert‘ hat die
-          Endung ‚-ieren‘, aber der Stamm ‚halb‘ ist deutsch: Es wurde nicht geholt, sondern bei uns gebildet. Also: Von anderswo geholt heißt noch lange nicht
+          Endung ‚-ieren‘, aber der Stamm ‚halb‘ ist deutsch: Es wurde nicht geholt, sondern bei uns gebildet, ist also weder Lehn- noch Fremdwort. Also: Von anderswo geholt heißt noch lange nicht
           Fremdwort, und streichen müssen wir nichts, was alle verstehen.“

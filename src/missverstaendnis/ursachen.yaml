@@ -45,15 +45,16 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die Pannen passen zu den drei Stellen aus dem Modell, und dort liegen die fünf häufigen Ursachen.
+          Die Pannen passen zu den drei Stellen aus dem Modell, und dort liegen die fünf häufigen Ursachen: eine beim
+          Sender, zwei in der Nachricht, zwei beim Empfänger.
 
           Beim **Sender** fehlt oft etwas: Die **Nachricht ist unvollständig**. Dann hilft es, wann, wo und was zu nennen.
           In der **Nachricht** selbst kann ein **mehrdeutiges Wort** stehen, dann nennst du das Ding genau. Oder **Ton und
           Körpersprache** passen nicht, oder sie fehlen ganz, wie bei „ok.“ in der Schrift. Dann fragst du, wie es gemeint
           ist.
 
-          Beim **Empfänger** fehlt manchmal **Vorwissen**: Mia weiß nicht, wer Kalle ist. Dann erklärt man Abkürzungen und
-          Orte. Oder er hat **nicht zugehört** wie Tom: Dann lässt man die Sache wiederholen.
+          Beim **Empfänger** fehlt manchmal **Vorwissen**: Mia weiß nicht, wer Kalle ist. Dann erklärt der Sender Abkürzungen
+          und Orte. Oder er hat **nicht zugehört** wie Tom: Dann lässt man die Sache wiederholen.
 
           **Merke: Nachfragen ist kein Fehler.** Eine kurze Frage klärt oft alles.
   - type: section

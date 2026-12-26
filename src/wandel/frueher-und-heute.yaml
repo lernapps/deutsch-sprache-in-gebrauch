@@ -30,7 +30,7 @@ blocks:
           - text: „Elend“ meinte damals, fern von zu Hause in der Fremde zu sein.
             correct: true
             info: "Er lebt weit weg von zu Hause. Es kann ihm dort trotzdem gut gehen."
-          - text: Der Ritter übertreibt, weil Ritter gern jammern.
+          - text: Der Ritter übertreibt und meint „Elend“ nur als Scherz.
             correct: false
             info: "Dann müsste das Wort „Elend“ heute und damals dasselbe meinen. Es tut das aber nicht."
           - text: „Elend“ war damals der Name seiner Burg.

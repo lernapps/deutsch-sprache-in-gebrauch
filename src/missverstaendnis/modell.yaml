@@ -8,7 +8,8 @@ scope: |
 blocks:
   - type: text
     text: |
-      Auch eine freundliche Nachricht kann schiefgehen. Du bringst das Falsche mit, und alle sind genervt. Mit einem
+      Im Netz fehlen Stimme und Gesicht. Aber auch von Angesicht zu Angesicht kann eine freundliche Nachricht
+      schiefgehen: Jemand versteht etwas anderes, als du meinst. Mit einem
       einfachen Modell findest du, wo es passiert ist, statt nach dem Schuldigen zu suchen.
   - type: section
     id: einstieg
@@ -44,13 +45,13 @@ blocks:
           kippen, und sie haben Namen:
       - type: definition
         term: Sender
-        explanation: "Wer etwas sagt oder schreibt: hier die Lehrerin. Sie meint das Gerät."
+        explanation: "Wer etwas sagt oder schreibt und damit etwas meint."
       - type: definition
         term: Nachricht
-        explanation: "Das Gesagte oder Geschriebene mit seinem Ton: „Bring morgen bitte die Maus mit!“"
+        explanation: "Das Gesagte oder Geschriebene mit seinem Ton."
       - type: definition
         term: Empfänger
-        explanation: "Wer es hört oder liest: Jonas. Er versteht das Tier."
+        explanation: "Wer die Nachricht hört oder liest und etwas versteht."
       - type: matching
         id: rollen
         text: "Jonas fragt zurück: „Meinen Sie die Computermaus?“ Wer ist jetzt was?"
@@ -61,10 +62,14 @@ blocks:
         explanation: "Wer gerade spricht, ist Sender. Im Gespräch wechseln die Rollen."
       - type: text
         text: |
+          Bei der Maus ist die Lehrerin der Sender (sie meint das Gerät), „Bring morgen bitte die Maus mit!“ die
+          Nachricht und Jonas der Empfänger (er versteht das Tier).
+
           Ein Missverständnis heißt: Der Empfänger versteht etwas anderes, als der Sender meint. Um die Stelle zu finden,
           hilft eine **Probe:** Hätte es auch jemand falsch verstanden, der alles weiß, was der Sender voraussetzt, und gut
           zuhört? Dann liegt es am Sender (er lässt etwas weg) oder an der Nachricht (ein Wort hat zwei Bedeutungen).
-          Sonst liegt es beim Empfänger: Ihm fehlt Wissen, oder er hört nicht zu. Bei der Maus kann es jedem passieren: „Bring morgen bitte die Computermaus mit!“ klärt es.
+          Sonst liegt es beim Empfänger: Er hört nicht zu, oder ihm fehlt Wissen. Wusste der Sender das, zum Beispiel
+          weil jemand neu ist, liegt es auch bei ihm. Bei der Maus kann es jedem passieren: „Bring morgen bitte die Computermaus mit!“ klärt es.
 
           **Merke: Such nicht den Schuldigen, such die Stelle.**
   - type: section
