@@ -208,12 +208,16 @@ ein neues Fachwort. Keine neuen Komponenten oder Muster.
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Code abgeschlossen, Commit bis zum Vorschau-PR; Checkpoints Recherche, Plan (beide Orchestrator-Session); Veröffentlichen offen (Merge durch Orchestrator-Session).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Keine Nachricht des Creators; eine der Orchestrator-Session („Weiter“ nach einem Nutzungslimit).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Branch `ueberarbeitung` statt `increment/…` (Vorgabe der Orchestrator-Session).
+- Definitionskarten neben dem Fließtext behalten, weil nur sie das Glossar füllen.
+- Überlappende Kategorien als eigene Aufgaben (guess).
+- Nicht geändert: „Aufgabe Nr. …“ und die allgemeine Rückmeldung bei Zuordnungen kommen aus der Laufzeit.
+- Nicht geändert: vier Sätze der Recap-Selbsttests sind durch Ausschluss lösbar (Wiederholungen nicht Teil des Auftrags).
