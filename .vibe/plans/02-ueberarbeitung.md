@@ -157,7 +157,7 @@ ein neues Fachwort. Keine neuen Komponenten oder Muster.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Kapitel herkunft (Musterkapitel): beide Seiten nach Nachtrag 7, offene Aufgabe Schulfest-Plakat (selbst, nicht parallel)
-- [ ] Kapitel wandel: beide Seiten, drei Fragen statt fünf Schubladen, offene Aufgabe Wandposter (selbst)
+- [x] Kapitel wandel: beide Seiten, drei Fragen statt fünf Schubladen, offene Aufgabe Wandposter (selbst)
 - [ ] Kapitel naehe: beide Seiten, offene Aufgabe Aushang (selbst)
 - [ ] Kapitel jugend: beide Seiten, Merkmale dürfen sich überlappen, offene Aufgabe Oma-Nachricht (selbst)
 - [ ] Kapitel register: beide Seiten, offene Aufgaben Entwürfe und Moderation (selbst)

@@ -6,46 +6,58 @@ scope: |
   Derselbe Inhalt lässt sich nah oder fern sagen. Beim Umschreiben ändert man Anrede, Wortwahl und Satzbau, nicht den
   Inhalt. Laut und Schrift, nah und fern, kommen in allen Kombinationen vor.
 blocks:
+  - type: text
+    text: |
+      Du kennst die zwei Fragen nach Medium und Haltung. Jetzt stellst du sie selbst um. Das brauchst du, wenn du einem
+      Freund, deiner Trainerin und einem Amt dasselbe mitteilen willst und jede Nachricht passen soll.
   - type: section
     id: einstieg
-    title: Die Nachrichten im Radio
+    title: Zweimal absagen
     blocks:
-      - type: text
-        text: |
-          Im Radio hörst du: „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uhr.“ Rate, wie nah das ist.
+      - type: example
+        title: Zwei Nachrichten (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **A:** „sorry, kann nicht, hab noch mathe 😩“
+
+              **B:** „Leider kann ich nicht kommen, weil ich noch Mathematik lernen muss.“
       - type: single-choice
-        id: radio-raten
-        text: "Wie ist die Radionachricht?"
+        id: absage-zweimal
+        text: Was ist in A und B gleich, was verschieden?
         options:
-          - text: laut und nah
+          - text: Gleich ist nur, dass beide getippt sind. Der Inhalt ist verschieden.
             correct: false
-            info: "Sie redet nicht wie mit Freunden."
-          - text: Schrift und fern
-            correct: false
-            info: "Du hörst sie, sie ist laut."
-          - text: Schrift und nah
-            correct: false
-            info: "Weder das eine noch das andere."
-          - text: laut und fern
+            info: "Lies noch einmal: Beide sagen ab, und beide nennen denselben Grund."
+          - text: Gleich sind Absage und Grund. Verschieden sind Wörter und Satzbau.
             correct: true
-            info: "Sie wird gesprochen, klingt aber wie ein Bericht."
-        explanation: "Laut kann fern sein. Gehen Medium und Haltung so über Kreuz, heißt das Kreuzfall."
+            info: "Der Inhalt bleibt, die Form wechselt."
+          - text: B sagt mehr als A, weil B länger ist und deshalb genauer.
+            correct: false
+            info: "Länger ist nicht mehr: Absage und Grund stehen auch in A."
+          - text: A ist eine Absage, B ist eine Frage, ob man absagen darf.
+            correct: false
+            info: "Auch B ist eine klare Absage."
+        explanation: "Man kann die Form wechseln, ohne den Inhalt zu ändern."
   - type: section
     id: regel
     title: Umschreiben
     blocks:
       - type: text
         text: |
-          **Nah:** „sorry, kann nicht, hab noch mathe 😩“
+          Aus A wird B, indem man nur die Haltung umstellt: Die Tatsache (keine Zeit) und der Grund (Mathe) bleiben stehen.
+          Es ändern sich die Anrede, die Wörter („hab“ wird „habe“, „Mathe“ wird „Mathematik“) und der Satzbau. Das Medium
+          muss sich dabei nicht ändern: Beide Nachrichten sind Schrift.
 
-          **Fern:** „Leider kann ich nicht kommen, weil ich noch Mathematik lernen muss.“
-      - type: note
-        title: "Merke: Der Inhalt bleibt, die Form ändert sich"
-        blocks:
-          - type: text
-            text: |
-              Ändere Anrede, Wortwahl und Satzbau. Lass den Grund und die Tatsache stehen. „Fern“ heißt nicht
-              „möglichst lang und geschraubt“, also gekünstelt und umständlich.
+          Weil Medium und Haltung getrennt sind, gibt es Fälle, in denen sie nicht zusammenzupassen scheinen.
+      - type: definition
+        term: Kreuzfall
+        explanation: "Medium und Haltung gehen über Kreuz: laut und doch fern (Radiomeldung) oder Schrift und doch nah (Chat)."
+      - type: text
+        text: |
+          Fern heißt dabei nicht „möglichst lang und geschraubt“, also gekünstelt und umständlich.
+
+          **Merke: Der Inhalt bleibt, die Form ändert sich.**
   - type: section
     id: uebung
     title: Übung
@@ -147,23 +159,24 @@ blocks:
         explanation: "Kreuzfall: Medium und Haltung gehen über Kreuz."
   - type: section
     id: offen
-    title: Schreib um
+    title: Aus der Sprachnachricht wird ein Aushang
     blocks:
       - type: open-task
-        id: chat-zum-brief
+        id: aushang-training
         task: |
-          Aus dem Chat: „hey, das fahrrad ist kaputt, komm später, sry 🙈“. Schreib daraus eine Nachricht an deine
-          Trainerin oder deinen Trainer. Nimm danach die Meldung „Die Sitzung beginnt nach Angaben der Stadt um achtzehn
-          Uhr“ und schreib auf, wie du sie einer Freundin als Sprachnachricht sagst. Nenne zwei Stellen, die du geändert
-          hast, und warum.
+          Lina schickt ihrer Freundin diese Sprachnachricht (ausgedacht): „Du, ey, Training fällt Freitag aus, die Halle
+          ist voll nass, sag's weiter!“
+
+          Die Nachricht soll als Aushang im Verein hängen, damit auch Eltern sie lesen. Schreib den Aushang. Schreib dann:
+          Wo standen Schalter und Regler bei Linas Nachricht, wo stehen sie beim Aushang? Nenne zwei Änderungen.
         points:
-          - text: Die Nachricht an die Trainerin oder den Trainer hat eine Anrede und ganze Sätze.
-            source: /naehe/medium-und-haltung/#regel
-          - text: In beiden Umschreibungen bleibt der Inhalt gleich.
+          - text: "Im Aushang steht: Das Training fällt am Freitag aus, weil die Halle nass ist."
             source: /naehe/kreuzfaelle/#regel
-          - text: Du nennst zwei geänderte Stellen und begründest mit „weil“.
-            kind: form
+          - text: "Linas Nachricht: Schalter „laut“, Regler nah. Aushang: Schalter „Schrift“, Regler eher fern."
+            source: /naehe/medium-und-haltung/#regel
+          - text: "Der Aushang hat keine Nähe-Zeichen mehr: kein „ey“, „voll“ oder „sag's weiter“, dafür eine Anrede oder ganze Sätze."
+            source: /naehe/medium-und-haltung/#regel
         solution: |
-          An den Trainer: „Hallo Herr Kaya, mein Fahrrad ist kaputt, deshalb komme ich später. Entschuldigung.“
-          Als Sprachnachricht: „Du, die Sitzung geht um sechs los, sagt die Stadt.“ Geändert habe ich die Anrede („Hallo
-          Herr Kaya“), weil er kein Freund ist, und „beginnt“ in „geht los“, weil ich mit der Freundin locker rede.
+          „Liebe Eltern, liebe Kinder, das Training am Freitag fällt aus, weil die Halle nass ist. Viele Grüße“
+          Linas Nachricht war laut und nah, der Aushang ist Schrift und fern. Geändert habe ich „Du, ey“ in eine Anrede,
+          weil auch Eltern lesen, und „voll nass“ in „nass“, weil Verstärker nah klingen.
