@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -98,8 +98,9 @@ in `open-task` wie gewünscht zeigt (wird in der Vorschau geprüft).
 - [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
 - [x] (skipped: keine neue Art von Inhalt: Seitenaufbau wie Vorbild, vorhandene Aufgabentypen und Komponenten) The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Orchestrator-Session (für den Creator), 2026-12-26: Ja zu Recherche und Plan. Bei Tom nennt die Checkliste, dass Keks und Küche längst eingedeutscht sind (Lehnwort) und Team erkennbar fremd (Fremdwort), mit Quelle DWDS. Weiter bis Fertig ohne Zwischenstopp.
 
 ### Answers
 
@@ -117,24 +118,24 @@ in `open-task` wie gewünscht zeigt (wird in der Vorschau geprüft).
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] (skipped: keine neue Komponente oder Aufgabenart) Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] (skipped: Plan ging mit der Recherche in einer Nachricht an die Orchestrator-Session) Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator-Session (für den Creator), 2026-12-26: Ja zu Recherche und Plan ... Weiter bis Fertig ohne Zwischenstopp.
 
 ### Content method
 
-<!-- One line each: the guide's patterns, figures and components used, and where; anything new, what it does and
-cannot. Something new goes into the guide in the slice that adds it. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+Seitenaufbau (neu im Inhaltsleitfaden): Anschluss und Wozu · Fund (Text/Beispiel + eine Frage) · eine Erklärung im
+Fließtext mit höchstens einem Merksatz · Übung (vorhandene Fragetypen, `Wortnetz`, `Regler`, `Kommunikationsmodell`) ·
+am Kapitelende `open-task` mit abgedrucktem Material, inhaltlicher Checkliste, Musterlösung. Definitionskarte nur für
+ein neues Fachwort. Keine neuen Komponenten oder Muster.
 
 ## Code
 
@@ -147,15 +148,21 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
 - [ ] Load skill `lernapps-explainer` and the content guide.
 - [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
+- [ ] Kapitel herkunft (Musterkapitel): beide Seiten nach Nachtrag 7, offene Aufgabe Schulfest-Plakat (selbst, nicht parallel)
+- [ ] Kapitel wandel: beide Seiten, drei Fragen statt fünf Schubladen, offene Aufgabe Wandposter (selbst)
+- [ ] Kapitel naehe: beide Seiten, offene Aufgabe Aushang (selbst)
+- [ ] Kapitel jugend: beide Seiten, Merkmale dürfen sich überlappen, offene Aufgabe Oma-Nachricht (selbst)
+- [ ] Kapitel register: beide Seiten, offene Aufgaben Entwürfe und Moderation (selbst)
+- [ ] Kapitel missverstaendnis: beide Seiten, Ursachen aus den drei Stellen, offene Aufgabe Gruppenchat (selbst)
+<!-- tasks: slices (6 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
