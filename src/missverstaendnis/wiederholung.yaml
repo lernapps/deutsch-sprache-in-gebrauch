@@ -11,17 +11,17 @@ blocks:
       **Gesprächsregeln:** Ich kann Gesprächsregeln einhalten: zuhören, ausreden lassen und nachfragen, wenn ich etwas
       nicht verstehe.
   - type: self-test
-    question: Was hilft, wenn du etwas nicht verstanden hast?
+    question: "Mia erklärt ein Spiel, und du hast den letzten Schritt nicht verstanden. Was hilft, ohne sie zu unterbrechen?"
     options:
-      - text: nachfragen
+      - text: "Du fragst sofort dazwischen, sobald ein Schritt unklar ist."
+        correct: false
+        info: "Dann unterbrichst du Mia mitten in der Erklärung."
+      - text: "Du wartest ab und sagst dann nur: „Hä, wie jetzt?“"
+        correct: false
+        info: "Mia weiß dann nicht, was dir fehlt."
+      - text: "Du wartest ab und fragst dann nach dem letzten Schritt."
         correct: true
-        info: Nachfragen klärt, bevor etwas schiefgeht.
-      - text: einfach raten
+        info: "Sie kann ausreden und weiß, was sie wiederholen soll."
+      - text: "Du nickst und schaust beim Spielen bei den anderen ab."
         correct: false
-        info: Raten führt leicht zu Fehlern.
-      - text: schweigen und hoffen
-        correct: false
-        info: Dann erfährt niemand, dass etwas fehlt.
-      - text: "dazwischenreden"
-        correct: false
-        info: "Wer dazwischenredet, hört nicht zu."
+        info: "Vielleicht machen die anderen es auch falsch."

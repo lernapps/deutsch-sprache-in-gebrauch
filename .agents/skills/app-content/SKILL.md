@@ -25,7 +25,8 @@ gesprochene und geschriebene Sprache, Sprachebenen, Gesprächsregeln (nur in Wie
 | `register` | `sprachregister-waehlen`, `netiquette` | `passend-waehlen`, `netiquette` |
 | `missverstaendnis` | `kommunikationsmodell` | `modell`, `ursachen` |
 
-Jedes Kapitel beginnt mit `wiederholung` (`recap`).
+Jedes Kapitel beginnt mit `wiederholung` (`recap`). Ihr `self-test` verlangt Anwenden oder Begründen an einem neuen Fall
+(vier gleich gebaute Optionen, Lösungsstelle wechselt), kein Wiedererkennen.
 
 ## Content structure
 

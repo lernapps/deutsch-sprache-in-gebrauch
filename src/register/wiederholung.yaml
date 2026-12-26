@@ -16,17 +16,17 @@ blocks:
       **Gesprochene und geschriebene Sprache:** Ich kann Merkmale gesprochener und geschriebener Sprache unterscheiden. „Na ja, also …“ hört man beim Reden, ganze
       Sätze liest man eher.
   - type: self-test
-    question: Welcher Satz passt in ein Sachbuch?
+    question: "Der gesprochene Satz „Also die Bienen, die holen da halt Nektar, ne?“ soll in ein Sachbuch. Welche Fassung gelingt?"
     options:
-      - text: „Bienen sammeln Nektar und bestäuben dabei Blüten.“
+      - text: "„Die Bienen, die holen sich da den Nektar.“"
+        correct: false
+        info: "Der doppelte Anlauf und „da“ klingen noch nach Reden."
+      - text: "„Bienen holen sich Nektar und so Zeug.“"
+        correct: false
+        info: "„und so Zeug“ ist ungenau und klingt nach Gespräch."
+      - text: "„Die Bienen sammeln da halt fleißig Nektar.“"
+        correct: false
+        info: "„sammeln“ ist genauer, aber „da halt“ ist geblieben."
+      - text: "„Bienen sammeln in den Blüten den Nektar.“"
         correct: true
-        info: Klar, genau und für alle lesbar.
-      - text: „Bienen, die sind voll fleißig, ey.“
-        correct: false
-        info: Das klingt nach Reden in der Gruppe.
-      - text: „Na, die Biene halt, du weißt schon.“
-        correct: false
-        info: Das sagt man im Gespräch, nicht im Sachbuch.
-      - text: "„Boah, Bienen, mega!“"
-        correct: false
-        info: "Das ist ein Ausruf in der Gruppe."
+        info: "Ganzer, genauer Satz ohne Füllwörter."

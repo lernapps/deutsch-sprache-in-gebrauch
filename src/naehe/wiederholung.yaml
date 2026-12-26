@@ -11,17 +11,17 @@ blocks:
       **Gesprochen und geschrieben:** Ich kann Unterschiede zwischen gesprochener und geschriebener Sprache erkennen.
       Beispiel: Beim Reden sagt man „Ähm, also, ich komm gleich“, beim Schreiben eher „Ich komme gleich.“
   - type: self-test
-    question: Welcher Satz klingt am meisten nach Reden?
+    question: "„Na ja, der Bus, der kam halt nicht, ne?“ Welche Fassung ist geschrieben und behält alles Wichtige?"
     options:
-      - text: „Na ja, weißt du, das war echt blöd.“
+      - text: "„Na ja, der Bus kam halt leider nicht.“"
+        correct: false
+        info: "„Na ja“ und „halt“ klingen weiter nach Reden."
+      - text: "„Der Bus ist nicht gekommen.“"
         correct: true
-        info: „Na ja“ und „weißt du“ hört man vor allem beim Reden.
-      - text: „Das Ergebnis war enttäuschend.“
+        info: "Die Füllwörter und der doppelte Anlauf fehlen, die Nachricht bleibt."
+      - text: "„Der Bus, der kam nicht, ne.“"
         correct: false
-        info: Ein klarer, kurzer Satz, wie man ihn schreibt.
-      - text: „Der Vorfall wurde gemeldet.“
+        info: "Der doppelte Anlauf und „ne“ sind geblieben."
+      - text: "„Es ist leider nicht gekommen.“"
         correct: false
-        info: Das klingt wie ein Bericht.
-      - text: "„Die Sitzung wird eröffnet.“"
-        correct: false
-        info: "Das sagt man förmlich bei einem Treffen."
+        info: "Jetzt fehlt, was nicht gekommen ist."
