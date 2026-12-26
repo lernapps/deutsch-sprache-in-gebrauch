@@ -8,7 +8,7 @@ scope: |
 blocks:
   - type: text
     text: |
-      Du kennst die zwei Fragen nach Medium und Haltung. Jetzt stellst du sie selbst um. Das brauchst du, wenn du einem
+      Du kennst die zwei Fragen nach Medium und Haltung. Jetzt änderst du selbst die Haltung. Das brauchst du, wenn du einem
       Freund, deiner Trainerin und einem Amt dasselbe mitteilen willst und jede Nachricht passen soll.
   - type: section
     id: einstieg
@@ -46,16 +46,9 @@ blocks:
       - type: text
         text: |
           Aus A wird B, indem man nur die Haltung umstellt: Die Tatsache (keine Zeit) und der Grund (Mathe) bleiben stehen.
-          Es ändern sich die Anrede, die Wörter („hab“ wird „habe“, „Mathe“ wird „Mathematik“) und der Satzbau. Das Medium
-          muss sich dabei nicht ändern: Beide Nachrichten sind Schrift.
-
-          Weil Medium und Haltung getrennt sind, gibt es Fälle, in denen sie nicht zusammenzupassen scheinen.
-      - type: definition
-        term: Kreuzfall
-        explanation: "Medium und Haltung gehen über Kreuz: laut und doch fern (Radiomeldung) oder Schrift und doch nah (Chat)."
-      - type: text
-        text: |
-          Fern heißt dabei nicht „möglichst lang und geschraubt“, also gekünstelt und umständlich.
+          Es ändern sich die Wörter („hab“ wird „habe“, „Mathe“ wird „Mathematik“) und der Satzbau. Das Medium muss sich
+          dabei nicht ändern: Beide Nachrichten sind Schrift. Fern heißt nicht „möglichst lang und geschraubt“, also
+          gekünstelt und umständlich.
 
           **Merke: Der Inhalt bleibt, die Form ändert sich.**
   - type: section
@@ -97,7 +90,11 @@ blocks:
           texte: { data: regler-texte }
           nah: true
           situationen:
-            - { text: "Jemand aus deiner Familie soll es erfahren.", stufe: 2, botschaften: "verspaetung absage" }
+            - {
+                text: "Du sagst es am Telefon deinem Onkel, locker, aber in ganzen Sätzen.",
+                stufe: 2,
+                botschaften: "verspaetung absage",
+              }
             - { text: "Eine Lehrkraft soll es höflich erfahren.", stufe: 4, botschaften: "verspaetung absage" }
         examples:
           accepted:
@@ -172,11 +169,11 @@ blocks:
         points:
           - text: "Im Aushang steht: Das Training fällt am Freitag aus, weil die Halle nass ist."
             source: /naehe/kreuzfaelle/#regel
-          - text: "Linas Nachricht: Schalter „laut“, Regler nah. Aushang: Schalter „Schrift“, Regler eher fern."
+          - text: "Linas Nachricht: Schalter „laut“, Regler nah. Aushang: Schalter „Schrift“, Regler etwa Stufe 4."
             source: /naehe/medium-und-haltung/#regel
           - text: "Der Aushang hat keine Nähe-Zeichen mehr: kein „ey“, „voll“ oder „sag's weiter“, dafür eine Anrede oder ganze Sätze."
             source: /naehe/medium-und-haltung/#regel
         solution: |
           „Liebe Eltern, liebe Kinder, das Training am Freitag fällt aus, weil die Halle nass ist. Viele Grüße“
-          Linas Nachricht war laut und nah, der Aushang ist Schrift und fern. Geändert habe ich „Du, ey“ in eine Anrede,
+          Linas Nachricht war laut und nah, der Aushang ist Schrift, etwa Stufe 4. Geändert habe ich „Du, ey“ in eine Anrede,
           weil auch Eltern lesen, und „voll nass“ in „nass“, weil Verstärker nah klingen.

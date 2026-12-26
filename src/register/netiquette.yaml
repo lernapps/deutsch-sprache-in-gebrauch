@@ -48,13 +48,12 @@ blocks:
         explanation: "Regeln für höfliches Verhalten beim Schreiben im Netz."
       - type: text
         text: |
-          Aus dem Fund folgen die Regeln, denn jede ersetzt etwas, das fehlt oder anders ist. Du siehst kein Gesicht, also
-          **grüße und bitte** ausdrücklich, und schreib **nicht alles groß**, sonst klingt es wie Schreien. Andere lesen mit,
-          also **kritisiere die Sache**, nicht die Person, und **stell niemanden bloß**. Gesendetes lässt sich oft nicht
-          zurückholen, also **lies vor dem Senden**. Und es redet niemand gleichzeitig mit, also **lies erst**, ob die
-          Antwort schon dasteht.
+          Aus dem Fund folgen die Regeln. Du siehst kein Gesicht, also **grüße und bitte** ausdrücklich. Du hörst keine
+          Stimme, und Großbuchstaben liest man als Schreien, also schreib **nicht alles groß**. Andere lesen mit, also
+          **kritisiere die Sache**, nicht die Person, und **stell niemanden bloß**. Gesendetes lässt sich oft nicht
+          zurückholen, also **lies vor dem Senden**. Antworten bleiben stehen, also **lies erst**, ob sie schon dasteht.
 
-          **Merke: Was du jemandem nicht ins Gesicht sagen würdest, schreib ihm auch nicht.**
+          **Merke: Was Stimme und Gesicht sonst zeigen, musst du im Netz dazuschreiben oder weglassen.**
   - type: section
     id: uebung
     title: Übung
@@ -95,10 +94,10 @@ blocks:
           - text: "Du schreibst sofort noch einmal „Freitag“, damit du auch mitgeholfen hast."
             correct: false
             info: "Das steht schon da, es macht den Verlauf nur länger."
-          - text: "Du schreibst „Lies doch selbst!“"
+          - text: "Du schreibst „Lies doch selbst!“, damit die Person es beim nächsten Mal tut."
             correct: false
             info: "Das ist schroff und hilft nicht."
-          - text: "Du schreibst alles groß, damit man es findet."
+          - text: "Du schreibst „FREITAG“ in Großbuchstaben, damit die Person es findet."
             correct: false
             info: "Das wirkt wie Schreien."
         explanation: "Lies erst, dann antworte."
@@ -125,14 +124,14 @@ blocks:
         options:
           - text: "Alles gut, denn es kommt kein Schimpfwort und auch keine Beleidigung darin vor."
             correct: false
-            info: "Höflichkeit ist mehr als keine Schimpfwörter."
+            info: "Höflich ist mehr: Gruß und Grund gehören dazu."
           - text: "Es kritisiert die Sache, aber ohne Gruß und Grund wirkt es schroff."
             correct: true
             info: "Die Person wird nicht beleidigt, hilfreich ist es trotzdem kaum."
-          - text: "Es ist eine Beleidigung der Person."
+          - text: "Es ist eine Beleidigung, weil es die Person selbst als dumm hinstellt."
             correct: false
             info: "Über die Person steht dort nichts."
-          - text: "Es ist zu förmlich für ein Forum."
+          - text: "Es ist zu förmlich für ein Forum, weil es ganze Sätze benutzt."
             correct: false
             info: "Förmlich wäre das Gegenteil: Anrede und ganze Sätze."
         explanation: "Besser: „Hallo, ich komme auf ein anderes Ergebnis, weil …“"

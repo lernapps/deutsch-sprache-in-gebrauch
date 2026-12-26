@@ -21,7 +21,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              „**Übelst** krass, der Auftritt! **kp**, ob ich morgen **safe** dabei bin.“
+              „**Übelst** **krass**, der Auftritt! **kp**, ob ich morgen **safe** dabei bin.“
       - type: multiple-choice
         id: chat-merkmale
         text: Was fällt an den fett gedruckten Stellen auf? Wähle, was stimmt.
@@ -31,14 +31,17 @@ blocks:
             info: "Es heißt hier so viel wie „sehr“."
           - text: "„kp“ ist eine Abkürzung für „kein Plan“."
             correct: true
-            info: "Die Anfangsbuchstaben stehen für die Wörter."
+            info: "Die Anfangsbuchstaben stehen dafür."
           - text: "„safe“ kommt aus dem Englischen und heißt hier „sicher“."
             correct: true
-            info: "Ein englisches Wort, in den deutschen Satz gestellt."
+            info: "Ein englisches Wort."
+          - text: "„krass“ ist ein altes Wort mit neuem Sinn: Es heißt hier „großartig“."
+            correct: true
+            info: "Ein altes Wort, hier als Lob."
           - text: "„Übelst“ heißt hier, dass es dem Schreiber schlecht geht."
             correct: false
             info: "Das Wort klingt nach „übel“, wirkt hier aber nur verstärkend."
-        explanation: "Drei Stellen, drei verschiedene Arten, anders zu klingen."
+        explanation: "Vier Stellen, vier verschiedene Arten, anders zu klingen."
   - type: section
     id: regel
     title: Merkmale und Zweck
@@ -64,14 +67,14 @@ blocks:
     blocks:
       - type: matching
         id: merkmal-beispiel
-        text: "Welches Merkmal fällt beim Beispiel am stärksten auf?"
+        text: "Welches Merkmal zeigt die Stelle vor allem?"
         pairs:
-          - { left: "„Voll lustig!“", right: "Verstärker" }
-          - { left: "„Bist du safe dabei?“", right: "Wort aus dem Englischen" }
-          - { left: "„kp, frag Ali.“ (kein Plan)", right: "Abkürzung" }
-          - { left: "„Fettes Geschenk!“", right: "neue Bedeutung eines Wortes" }
-        explanation: "Hier zählt das Merkmal, das am stärksten auffällt."
-        hint: "Such das Wort, das auffällt, und frag: Was ist daran besonders?"
+          - { left: "„mega“ in „mega lustig“", right: "Verstärker" }
+          - { left: "„safe“ in „Bist du safe dabei?“", right: "Wort aus dem Englischen" }
+          - { left: "„kp“ in „kp, frag Ali“", right: "Abkürzung" }
+          - { left: "„Hammer“ in „Der Ausflug war der Hammer“", right: "neuer Sinn eines alten Wortes" }
+        explanation: "Die Merkmale beantworten verschiedene Fragen."
+        hint: "Frag bei jeder Stelle: Wie stark, woher, wie kurz oder was bedeutet es jetzt?"
       - type: multiple-choice
         id: mehrfach-merkmal
         text: "Manche Stellen haben mehrere Merkmale. Was trifft auf „übelst nice“ zu?"

@@ -62,11 +62,11 @@ blocks:
         id: uebersetzen-paare
         text: Welche Übersetzung passt?
         pairs:
-          - { left: "„chillen“", right: "sich ausruhen" }
-          - { left: "„lost sein“", right: "nicht weiterwissen" }
-          - { left: "„nice“", right: "schön oder gut" }
-          - { left: "„checken“", right: "verstehen" }
-        explanation: "Jugendwörter haben oft mehrere Bedeutungen; im Satz wird eine klar."
+          - { left: "„Nach dem Training chillen wir.“", right: "sich ausruhen" }
+          - { left: "„Bei Aufgabe drei war ich lost.“", right: "nicht weiterwissen" }
+          - { left: "„Deine Jacke ist nice.“", right: "schön oder gut" }
+          - { left: "„Das checke ich nicht.“", right: "verstehen" }
+        explanation: "Erst der Satz zeigt, was gemeint ist."
         hint: "Stell dir das Wort in einem Satz vor."
       - type: vue-component
         id: regler-uebersetzen
@@ -108,7 +108,7 @@ blocks:
           nah: true
           situationen:
             - { text: "Du redest mit Gleichaltrigen, die du erst kurz kennst.", stufe: 2 }
-            - { text: "Du erzählst es höflich einer Nachbarin.", stufe: 4 }
+            - { text: "Du erzählst es höflich einer älteren Nachbarin, die du siezt.", stufe: 4 }
         examples:
           accepted:
             - answer: { werte: [2] }

@@ -47,15 +47,17 @@ blocks:
     blocks:
       - type: definition
         term: Sprachregister
-        explanation: "Die Art zu reden oder zu schreiben, die zur Situation passt."
+        explanation: "Eine Art zu reden oder zu schreiben, die zu einer Lage gehört, etwa locker unter Freunden oder förmlich im Amt."
       - type: text
         text: |
           Lea wählt das Sprachregister, und zwar nach dem Gegenüber. Meist reichen drei Fragen. **Wer ist es?** Je weniger
-          du die Person kennst, desto näher an der Distanz. **Wo und wie?** Liest jemand mit oder wird die Nachricht
+          du die Person kennst, desto förmlicher. **Wo und wie?** Liest jemand mit oder wird die Nachricht
           abgelegt, wird es ebenfalls förmlicher. **Wozu?** Wenn du etwas Wichtiges willst, auch. Fern heißt dabei: klare,
-          ganze Sätze mit Anrede, nicht mehr.
+          ganze Sätze mit Anrede. Stufe 5 auf dem Regler ist die
+          Sprache der Ämter mit festen Formeln wie „Ich bitte um …“. Geschraubt ist etwas anderes: lange, verschachtelte
+          Sätze, in denen man suchen muss.
 
-          **Merke: Höflich heißt nicht geschraubt. Je länger und verschlungener ein Satz, desto schlechter.**
+          **Merke: Wähl nach dem Gegenüber: so förmlich wie nötig, so klar wie möglich.**
   - type: section
     id: uebung
     title: Übung
@@ -104,7 +106,7 @@ blocks:
           fassungen: { data: regler-naehe }
           texte: { data: regler-texte }
           situationen:
-            - { text: "Du sagst es deinem Bruder.", stufe: 1, botschaften: "fenster termin verspaetung" }
+            - { text: "Dein Bruder soll es erfahren.", stufe: 1, botschaften: "fenster termin verspaetung" }
             - { text: "Du schreibst an ein Amt.", stufe: 5, botschaften: "absage termin" }
             - {
                 text: "Du bittest eine erwachsene Person, die du nicht kennst, höflich.",

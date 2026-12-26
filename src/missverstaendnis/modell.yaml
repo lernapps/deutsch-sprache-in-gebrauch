@@ -30,10 +30,10 @@ blocks:
             info: "„Maus“ hat zwei Bedeutungen."
           - text: Jonas hat die Lehrerin nicht gesehen.
             correct: false
-            info: "Das spielt hier keine Rolle."
+            info: "Sehen hätte nicht geholfen, „Maus“ meint zweierlei."
           - text: Jonas hat nur das Ende des Satzes gehört und das Wort geraten.
             correct: false
-            info: "Ein Missverständnis passiert meist ohne Absicht."
+            info: "Er hat den ganzen Satz gehört. Das Wort lässt zwei Dinge zu."
         explanation: "Das Wort hat zwei Bedeutungen."
   - type: section
     id: regel
@@ -68,7 +68,8 @@ blocks:
           Ein Missverständnis heißt: Der Empfänger versteht etwas anderes, als der Sender meint. Um die Stelle zu finden,
           hilft eine **Probe:** Hätte es auch jemand falsch verstanden, der alles weiß, was der Sender voraussetzt, und gut
           zuhört? Dann liegt es am Sender (er lässt etwas weg) oder an der Nachricht (ein Wort hat zwei Bedeutungen).
-          Sonst liegt es beim Empfänger: Er hört nicht zu, oder ihm fehlt Wissen. Wusste der Sender das, zum Beispiel
+          Sender und Nachricht gehören oft zusammen: Wer etwas weglässt, schickt eine unvollständige Nachricht, dann
+          stimmt beides. Sonst liegt es beim Empfänger: Er hört nicht zu, oder ihm fehlt Wissen. Wusste der Sender das, zum Beispiel
           weil jemand neu ist, liegt es auch bei ihm. Bei der Maus kann es jedem passieren: „Bring morgen bitte die Computermaus mit!“ klärt es.
 
           **Merke: Such nicht den Schuldigen, such die Stelle.**
@@ -92,20 +93,20 @@ blocks:
               seed: 1
       - type: single-choice
         id: schuld
-        text: "Mia sagt: „Beim Missverständnis mit der Maus ist allein Jonas schuld.“ Was spricht dagegen?"
+        text: "Mia sagt: „Die Maus ist allein Jonas’ Fehler.“ Was spricht dagegen?"
         options:
-          - text: "Jonas hätte gar nicht zuhören dürfen."
+          - text: "Jonas hätte beim Zuhören die Augen schließen und länger nachdenken sollen."
             correct: false
-            info: "Zuhören ist richtig."
+            info: "Zuhören hat er, das Wort selbst lässt zwei Dinge zu."
           - text: "Das Wort „Maus“ hat zwei Bedeutungen, und die Lehrerin hat nicht gesagt, welche."
             correct: true
             info: "Auch Sender und Nachricht können der Grund sein."
           - text: "Die Lehrerin ist in jedem Fall allein schuld, weil bei jedem Gespräch der Sender verantwortlich ist."
             correct: false
             info: "Auch das wäre zu einfach."
-          - text: "Jonas hat gut zugehört, also kann es gar nicht an ihm liegen."
+          - text: "Jonas hätte wissen müssen, dass im Unterricht nie Tiere gemeint sind."
             correct: false
-            info: "Zuhören allein reicht nicht, das Wort hat zwei Bedeutungen."
+            info: "Das konnte er nicht wissen, denn auch Tiere kommen im Unterricht vor."
         explanation: "Oft liegt es nicht nur an einer Person."
       - type: single-choice
         id: nachfragen

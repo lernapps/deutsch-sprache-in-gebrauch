@@ -12,7 +12,7 @@ blocks:
       weiß auch, was beim nächsten Mal hilft, zum Beispiel bei der Planung mit deiner Gruppe.
   - type: section
     id: einstieg
-    title: Ein Treffen, drei Pannen
+    title: Eine Verabredung, drei Pannen
     blocks:
       - type: example
         title: „Wir treffen uns bei Kalle, ok?“ (ausgedacht)
@@ -21,14 +21,14 @@ blocks:
             text: |
               - **Mia** ist neu und weiß nicht, wer Kalle ist. Sie bleibt zu Hause.
               - **Tom** tippt nebenbei und liest „bei Karla“. Er steht vor der falschen Tür.
-              - **Ali** antwortet „ok.“. Die anderen lesen: Er ist sauer.
+              - **Ali** antwortet „ok.“, jetzt ist er selbst der Sender. Die anderen lesen: Er ist sauer.
       - type: single-choice
         id: drei-pannen
-        text: Alle drei Pannen kommen aus derselben Nachricht. Warum braucht jede eine andere Hilfe?
+        text: Bei derselben Verabredung gehen drei Dinge schief. Warum braucht jede Panne eine andere Hilfe?
         options:
           - text: Weil die Nachricht jedes Mal aus anderen Wörtern besteht.
             correct: false
-            info: "Die Nachricht ist für alle dieselbe."
+            info: "Die Verabredung ist für alle dieselbe."
           - text: Weil jedes Mal etwas anderes fehlt, etwa Wissen oder Ton.
             correct: true
             info: "Mia fehlt Wissen, Tom Aufmerksamkeit, bei Alis Antwort der Ton."
@@ -54,7 +54,7 @@ blocks:
           ist.
 
           Beim **Empfänger** fehlt manchmal **Vorwissen**: Mia weiß nicht, wer Kalle ist. Dann erklärt der Sender Abkürzungen
-          und Orte. Oder er hat **nicht zugehört** wie Tom: Dann lässt man die Sache wiederholen.
+          und Orte. Oder er hat **nicht aufgepasst** wie Tom (nicht zugehört oder nicht genau gelesen): Dann lässt man die Sache wiederholen.
 
           **Merke: Nachfragen ist kein Fehler.** Eine kurze Frage klärt oft alles.
   - type: section
@@ -110,26 +110,26 @@ blocks:
         task: |
           Nia ist neu in der Gruppe. Im Chat steht (ausgedacht):
 
-          - **Sami:** „Wir treffen uns morgen am üblichen Ort.“
+          - **Jule:** „Wir treffen uns morgen am üblichen Ort.“
           - **Nia:** „ok.“
-          - **Sami:** „Bringt die Sachen mit!“
+          - **Jule:** „Bringt die Sachen mit!“
 
-          Sami meint den Spielplatz hinter der Schule um 15 Uhr, mit Ball und Wasser. Nia wartet am nächsten Tag ohne
-          alles auf dem Schulhof. Sami sagt: „Sie hat doch ok geschrieben!“
+          Jule meint den Bolzplatz am Bach um 15 Uhr, mit Ball und Wasser. Nia wartet am nächsten Tag ohne
+          alles auf dem Schulhof. Jule sagt: „Sie hat doch ok geschrieben!“
 
-          Erkläre Sami, welche zwei Ursachen hier zusammenkamen, schreib seine Nachricht neu und nenne eine Frage, die Nia
+          Erkläre Jule, welche zwei Ursachen hier zusammenkamen, schreib seine Nachricht neu und nenne eine Frage, die Nia
           hätte stellen können.
         points:
           - text: "„Der übliche Ort“: Nia ist neu, ihr fehlt Vorwissen."
             source: /missverstaendnis/ursachen/#regel
           - text: "„Die Sachen“ und die fehlende Uhrzeit: Die Nachricht ist unvollständig."
             source: /missverstaendnis/ursachen/#regel
-          - text: "Deine neue Nachricht nennt Spielplatz hinter der Schule, morgen um 15 Uhr, Ball und Wasser."
+          - text: "Deine neue Nachricht nennt Bolzplatz am Bach, morgen um 15 Uhr, Ball und Wasser."
             source: /missverstaendnis/ursachen/#regel
           - text: "Nias Frage zielt auf das Fehlende, etwa: „Wo ist der übliche Ort?“ Ihr „ok.“ hieß nicht, dass sie alles wusste."
             source: /missverstaendnis/ursachen/#regel
         solution: |
-          „Sami, Nia ist neu und kennt den ‚üblichen Ort‘ nicht: Ihr fehlt Vorwissen. Und ‚die Sachen‘ ist unvollständig,
-          das kann alles sein, und die Uhrzeit fehlt. Besser: ‚Wir treffen uns morgen um 15 Uhr auf dem Spielplatz hinter der Schule. Bringt
+          „Jule, Nia ist neu und kennt den ‚üblichen Ort‘ nicht: Ihr fehlt Vorwissen. Und ‚die Sachen‘ ist unvollständig,
+          das kann alles sein, und die Uhrzeit fehlt. Besser: ‚Wir treffen uns morgen um 15 Uhr auf dem Bolzplatz am Bach. Bringt
           Ball und Wasser mit.‘ Nia hätte fragen können: ‚Wo ist der übliche Ort und welche Sachen?‘ Ihr ‚ok.‘ hieß nur,
           dass sie die Nachricht gelesen hat.“

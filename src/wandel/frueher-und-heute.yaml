@@ -89,7 +89,7 @@ blocks:
           - text: "Ben hat recht, denn die erste Bedeutung eines Wortes ist die eigentliche."
             correct: false
             info: "Dann dürfte „elend“ nur „in der Fremde“ heißen."
-          - text: "Die heutige Bedeutung ist richtig, die alte erklärt nur, woher sie kommt."
+          - text: "Ein Wort meint, was die Leute heute damit meinen; „Diener“ ist seine Vorgeschichte."
             correct: true
             info: "Wörter meinen, was die Sprechenden heute damit meinen."
           - text: "Beide Bedeutungen gelten heute gleich viel, man darf frei wählen."

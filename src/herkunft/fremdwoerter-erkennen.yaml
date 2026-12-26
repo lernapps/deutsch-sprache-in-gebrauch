@@ -9,7 +9,7 @@ scope: |
 blocks:
   - type: text
     text: |
-      Auf der letzten Seite hast du gefragt, ob man einem Wort seine Fremde noch anmerkt. Jetzt prüfst du das selbst.
+      Auf der letzten Seite hast du gefragt, ob man einem Wort seine fremde Herkunft noch anmerkt. Jetzt prüfst du das selbst.
       Das hilft dir, wenn du ein Wort vorliest oder schreibst und es anders klingt, als es aussieht, etwa auf einer
       Einladung oder im Referat.
   - type: section
@@ -89,7 +89,7 @@ blocks:
         id: stelle-erklaeren
         text: "Wo verrät sich jedes Wort?"
         pairs:
-          - { left: "Station", right: "am Ende des Wortes" }
+          - { left: "Station", right: "an einer häufigen fremden Endung" }
           - { left: "Thema", right: "an zwei Buchstaben am Anfang" }
           - { left: "Cousin", right: "an der französischen Aussprache" }
           - { left: "Wein", right: "gar nicht, obwohl es von außen kam" }
@@ -115,16 +115,16 @@ blocks:
         id: handy-spur
         text: "Die Spur sagt: „Das Wort Handy ist nur im Deutschen üblich. Auf Englisch heißt das Telefon ‚mobile phone‘.“ Was heißt das für das Merkmal „sieht englisch aus“?"
         options:
-          - text: "Es ist ein sicherer Beweis: Jedes Wort, das englisch aussieht, wird auch in England genau so benutzt."
+          - text: "Es beweist, dass Engländer das Wort genau so benutzen wie wir."
             correct: false
             info: "Lies die Spur noch einmal: Wie nennen Engländer das Telefon?"
           - text: "Es täuscht ein bisschen: Englisch aussehen heißt nicht, dass Engländer das Wort so benutzen."
             correct: true
             info: "Das Wort sieht englisch aus, wurde aber in Deutschland so verwendet."
-          - text: "Es ist egal: „Handy“ ist ein Erbwort."
+          - text: "Es spielt keine Rolle, weil „Handy“ längst ein altes Erbwort ist."
             correct: false
             info: "„Handy“ ist erst wenige Jahrzehnte alt."
-          - text: "Es ist falsch: „Handy“ sieht ganz deutsch aus."
+          - text: "Es stimmt nicht, weil „Handy“ genau wie ein deutsches Wort aussieht."
             correct: false
             info: "Man sagt „Händi“, das klingt englisch."
         explanation: "Die Spur entscheidet mit."
