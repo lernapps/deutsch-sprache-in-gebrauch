@@ -8,72 +8,86 @@ scope: |
   Aussprache, Schreibung und Beugung angepasst (Mauer aus lateinisch murus, Fenster aus fenestra, Streik aus
   englisch strike). Fremdwörter zeigen ihre Herkunft noch (Restaurant, Computer, Information).
 blocks:
+  - type: text
+    text: |
+      Du hast Wörter verschiedener Sprachen verglichen. Jetzt fragst du, **woher** die Wörter kommen, die du jeden Tag
+      sagst. Das brauchst du, wenn jemand schimpft: „So viele fremde Wörter, das ist kein Deutsch mehr!“ Dann kannst du
+      zeigen, dass manche Wörter von außen kamen und heute niemandem mehr auffallen.
   - type: section
     id: einstieg
-    title: Vier Wörter, eine Frage
+    title: Zwei Wörter auf einem Schild
+    blocks:
+      - type: example
+        title: Ein Schild (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              „Restaurant an der Mauer“. Lies das Schild laut. Beide Nomen kamen aus anderen Sprachen ins Deutsche:
+              „Restaurant“ aus dem Französischen, „Mauer“ aus dem Lateinischen („murus“).
+      - type: single-choice
+        id: mauer-restaurant
+        text: Beide Wörter kamen von außen. Woran merkt man es nur dem einen noch an?
+        options:
+          - text: „Restaurant“ ist länger und hat mehr Silben als „Mauer“.
+            correct: false
+            info: "Auch „Fensterscheibe“ hat viele Silben und ist nicht fremd."
+          - text: „Restaurant“ spricht man am Ende wie im Französischen.
+            correct: true
+            info: "Die Aussprache ist fremd geblieben. „Mauer“ klingt ganz deutsch."
+          - text: „Mauer“ ist viel älter, darum kommt es nicht aus einer Sprache.
+            correct: false
+            info: "Das Alter ändert nichts daran, woher ein Wort kam: „Mauer“ kommt aus lateinisch „murus“."
+          - text: „Restaurant“ schreibt man groß, „Mauer“ dagegen ganz klein.
+            correct: false
+            info: "Beide sind Nomen und werden großgeschrieben."
+        explanation: "Woher ein Wort kommt, sieht man ihm nicht immer an. Manche Wörter haben sich angepasst."
+  - type: section
+    id: regel
+    title: Erst geholt, dann angepasst?
     blocks:
       - type: text
         text: |
-          Du sprichst jeden Tag Wörter, die von weit her kommen. Du kennst das Vergleichen: „Mutter“, „mother“,
-          „mater“ sehen ähnlich aus. Aber ähnlich heißt nicht immer geliehen. Manchen Wörtern merkt man die Fremde an,
-          anderen nicht. Am Ende dieser Seite kannst du drei Gruppen unterscheiden. Rate zuerst:
-      - type: single-choice
-        id: rate-latein
-        text: Welches Wort haben die Deutschen aus dem Lateinischen geholt?
-        options:
-          - text: Küche
-            correct: true
-            info: "„Küche“ kommt von lateinisch „coquina“."
-          - text: Herz
-            correct: false
-            info: "„Herz“ ist mit dem lateinischen „cor“ nur verwandt, nicht von dort geliehen."
-          - text: Mutter
-            correct: false
-            info: "„Mutter“ ähnelt dem lateinischen „mater“, ist aber nur verwandt, nicht geliehen."
-          - text: Sonne
-            correct: false
-            info: "„Sonne“ ist germanisch und hat keine lateinische Vorlage."
-        explanation: "„Küche“ klingt ganz deutsch und kam doch aus dem Lateinischen. Solche Wörter nennt man Lehnwörter."
-  - type: section
-    id: regel
-    title: Drei Gruppen
-    blocks:
+          Zwei Fragen erklären das Schild. Die erste: **Wurde das Wort aus einer anderen Sprache geholt?** Wenn nein, war es
+          schon immer da:
       - type: definition
         term: Erbwort
-        explanation: "Ein Erbwort ist geerbt: Keine andere Sprache hat es geliefert. Es war schon in der Sprache der Germanen, aus der sich das Deutsche entwickelt hat, und ist sehr alt, zum Beispiel „Vater“, „Hand“, „Haus“."
+        explanation: "Ein geerbtes Wort: Keine andere Sprache hat es geliefert. Es war schon in der Sprache der Germanen, aus der sich das Deutsche entwickelt hat, zum Beispiel „Vater“, „Hand“, „Haus“."
+      - type: text
+        text: |
+          Ähnlich heißt dabei nicht geliehen: Englisch „father“ und lateinisch „pater“ sehen „Vater“ ähnlich, weil alle drei
+          von einem noch älteren Wort abstammen. Keines hat das andere geholt.
+      - type: single-choice
+        id: lea-hat-recht
+        text: "Lea sagt: „Nase und Pforte hat das Deutsche beide geholt, sie sehen ja lateinisch aus.“ Im Wörterbuch steht: „Pforte, aus lateinisch porta“ und „Nase, verwandt mit lateinisch nasus“. Hat Lea recht?"
+        options:
+          - text: "Ja. Ähnliche Wörter bedeuten, dass das Deutsche sie geholt hat."
+            correct: false
+            info: "Ähnlich kann auch heißen: gemeinsame Vorfahren."
+          - text: "Nein. Nur „Nase“ ist geliehen, „Pforte“ ist geerbt."
+            correct: false
+            info: "Vergleich „aus“ und „verwandt mit“."
+          - text: "Nein. Nur „Pforte“ ist geliehen, „Nase“ ist geerbt."
+            correct: true
+            info: "„aus“ heißt geholt, „verwandt mit“ heißt nur: gemeinsame Vorfahren."
+          - text: "Ja. Beide sehen lateinisch aus, also sind beide auch fremd."
+            correct: false
+            info: "Ein Fremdwort erkennt man an Aussprache oder Schreibung, nicht an der Ähnlichkeit."
+        explanation: "„Pforte“ wurde geholt, „Nase“ ist geerbt."
+      - type: text
+        text: |
+          Wurde das Wort geholt, folgt die zweite Frage: **Merkt man ihm noch etwas Fremdes an?**
       - type: definition
         term: Lehnwort
-        explanation: "Ein Lehnwort ist geliehen: Es kam aus einer anderen Sprache und hat sich angepasst, sodass man ihm nichts Fremdes mehr anmerkt."
+        explanation: "Aus einer anderen Sprache geholt und angepasst: Man merkt nichts Fremdes mehr, etwa „Mauer“ oder „Küche“ (lateinisch „coquina“)."
       - type: definition
         term: Fremdwort
-        explanation: "Ein Fremdwort kam aus einer anderen Sprache und ist noch fremd: Man merkt es an Aussprache, Schreibung, Betonung oder Endung."
-      - type: table
-        caption: Drei Wege ins Deutsche
-        header: ["Wort", "Was du heute merkst"]
-        rows:
-          - ["Haus (geerbt)", "nichts Fremdes"]
-          - ["Mauer (lateinisch „murus“)", "nichts, es hat sich angepasst"]
-          - ["Restaurant (französisch)", "die Aussprache ist fremd geblieben"]
-      - type: note
-        title: "Probe: Ist es noch fremd?"
-        blocks:
-          - type: text
-            text: |
-              Bei einem Wort aus einer anderen Sprache fragst du:
+        explanation: "Aus einer anderen Sprache geholt und noch fremd: Aussprache, Schreibung, Betonung oder Endung verraten es, etwa „Restaurant“."
+      - type: text
+        text: |
+          Ob etwas fremd ist, hörst und siehst du: Sprich das Wort laut. Schreib es. Bilde die Mehrzahl („die Mauern“, „die
+          Küchen“). Das sind Hinweise, keine Beweise: Auch „die Restaurants“ bildet eine Mehrzahl, klingt aber weiter fremd.
 
-              - **Sprich es:** Liegt die Betonung vorn wie bei deutschen Wörtern? Klingt jeder Laut deutsch?
-              - **Schreib es:** Passt die Schreibung zu den deutschen Regeln?
-              - **Verändere es:** Bildet es die Mehrzahl wie ein deutsches Wort („Mauern“)? (Das ist nur ein Hinweis.)
-              - **Schau auf das Ende:** „-tion“ und „-ität“ bleiben fremd.
-
-              Alles deutsch: Lehnwort. Etwas bleibt fremd: Fremdwort.
-      - type: note
-        title: "Merke: Verwandt ist nicht geliehen"
-        blocks:
-          - type: text
-            text: |
-              Englisch „father“ und lateinisch „pater“ sehen „Vater“ ähnlich. Trotzdem ist „Vater“ ein Erbwort: Alle drei
-              stammen von einem noch älteren Wort ab, keines hat das andere geholt.
+          **Merke: Frag zuerst, ob das Wort geholt wurde, und dann, ob man es ihm noch anmerkt.**
   - type: section
     id: uebung
     title: Übung
@@ -113,23 +127,6 @@ blocks:
             info: "Kam aus dem Lateinischen („strata“) und hat sich angepasst."
         explanation: "Lehnwörter kommen aus einer anderen Sprache und haben sich angepasst."
         hint: "Zwei Fragen: Wurde das Wort geholt? Merkt man ihm noch etwas Fremdes an?"
-      - type: single-choice
-        id: lea-hat-recht
-        text: "Lea sagt: „Nase und Pforte sind beide Lehnwörter, sie sehen ja lateinisch aus.“ Im Wörterbuch steht: „Pforte, aus lateinisch porta“ und „Nase, verwandt mit lateinisch nasus“. Hat Lea recht?"
-        options:
-          - text: "Ja. Ähnliche Wörter bedeuten, dass das Deutsche sie geholt hat."
-            correct: false
-            info: "Ähnlich kann auch heißen: gemeinsame Vorfahren."
-          - text: "Nein. Nur „Nase“ ist geliehen, „Pforte“ ist ein Erbwort."
-            correct: false
-            info: "Vergleich „aus“ und „verwandt mit“."
-          - text: "Nein. Nur „Pforte“ ist geliehen, „Nase“ ist ein Erbwort."
-            correct: true
-            info: "„aus“ heißt geholt, „verwandt mit“ heißt nur: gemeinsame Vorfahren."
-          - text: "Ja. Beide sehen lateinisch aus, also sind beide Fremdwörter."
-            correct: false
-            info: "Ein Fremdwort erkennt man an Aussprache oder Schreibung, nicht an der Ähnlichkeit."
-        explanation: "„Pforte“ ist ein Lehnwort, „Nase“ ein Erbwort."
       - type: single-choice
         id: keks-warum
         text: "Warum ist „Keks“ ein Lehnwort und kein Fremdwort?"
