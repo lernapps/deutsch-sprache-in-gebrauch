@@ -6,30 +6,41 @@ scope: |
   Ein Sprachregister ist die Art zu reden oder zu schreiben, die zu Gegenüber, Ort und Anlass passt. Wer jemandem
   fremd ist oder etwas Wichtiges will, redet förmlicher. Förmlich heißt nicht möglichst lang und geschraubt.
 blocks:
+  - type: text
+    text: |
+      Du kennst Nähe, Distanz und Jugendsprache. Jetzt wählst du selbst, welche Sprache du nimmst. Das brauchst du jede
+      Woche, wenn du deinem Bruder, deiner Trainerin oder der Schulleitung etwas sagen willst.
   - type: section
     id: einstieg
-    title: Zwei Anreden
+    title: Dreimal dieselbe Bitte
     blocks:
-      - type: text
-        text: |
-          Am Morgen sagst du zu einer Freundin „Hey!“. Zur Schulleiterin sagst du etwas anderes. Wie man nah oder fern spricht, kennst du aus „Nähe und Distanz“. Rate:
+      - type: example
+        title: Lea braucht einen Stift (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **Zum Bruder:** „Gib mal den Stift!“
+
+              **Zu einem Mitschüler, den sie kaum kennt:** „Kannst du mir kurz deinen Stift leihen?“
+
+              **Zu einem Besucher im Schulhaus:** „Entschuldigen Sie, dürfte ich kurz Ihren Stift leihen?“
       - type: single-choice
-        id: anrede-raten
-        text: Welches Sprachregister passt, wenn du der Schulleiterin auf dem Flur begegnest?
+        id: drei-bitten
+        text: Lea will jedes Mal dasselbe. Wovon hängt ab, wie sie es sagt?
         options:
-          - text: "„Na, alles fit?“"
-            correct: false
-            info: "Das ist eine Anrede unter Vertrauten."
-          - text: "„Yo!“"
-            correct: false
-            info: "Das sagt man in der Gruppe."
-          - text: "„Ich wünsche Ihnen hiermit einen angenehmen guten Morgen.“"
-            correct: false
-            info: "Höflich gemeint, aber geschraubt: So redet man auf dem Flur nicht."
-          - text: "„Guten Morgen, Frau Sommer.“"
+          - text: Davon, wie nah ihr die Person ist und wie gut sie sie kennt.
             correct: true
-            info: "Höflich, mit Namen, ohne zu lang zu sein."
-        explanation: "Passend ist höflich und natürlich."
+            info: "Je weniger sie die Person kennt, desto förmlicher wird sie."
+          - text: Davon, wie dringend sie den Stift in diesem Moment braucht.
+            correct: false
+            info: "Die Bitte ist jedes Mal dieselbe. Was wechselt, ist die Person."
+          - text: Davon, ob sie den Satz laut sagt oder auf einen Zettel schreibt.
+            correct: false
+            info: "Alle drei sind gesprochen."
+          - text: Davon, wie alt der Stift ist, um den sie diese Person bittet.
+            correct: false
+            info: "Der Stift ändert nichts am Ton."
+        explanation: "Dieselbe Bitte, drei Fassungen: Es kommt auf das Gegenüber an."
   - type: section
     id: regel
     title: Drei Fragen
@@ -37,19 +48,14 @@ blocks:
       - type: definition
         term: Sprachregister
         explanation: "Die Art zu reden oder zu schreiben, die zur Situation passt."
-      - type: table
-        caption: Frag vor dem Reden
-        header: ["Frage", "Näher an Distanz, wenn …"]
-        rows:
-          - ["Wer ist es?", "… du die Person kaum kennst."]
-          - ["Wo und wie?", "… andere mitlesen oder es abgelegt wird."]
-          - ["Wozu?", "… du etwas Wichtiges willst."]
-      - type: note
-        title: "Merke: Höflich heißt nicht geschraubt"
-        blocks:
-          - type: text
-            text: |
-              Fern bedeutet klare, ganze Sätze mit Anrede. Je länger und verschlungener, desto schlechter.
+      - type: text
+        text: |
+          Lea wählt das Sprachregister, und zwar nach dem Gegenüber. Meist reichen drei Fragen. **Wer ist es?** Je weniger
+          du die Person kennst, desto näher an der Distanz. **Wo und wie?** Liest jemand mit oder wird die Nachricht
+          abgelegt, wird es ebenfalls förmlicher. **Wozu?** Wenn du etwas Wichtiges willst, auch. Fern heißt dabei: klare,
+          ganze Sätze mit Anrede, nicht mehr.
+
+          **Merke: Höflich heißt nicht geschraubt. Je länger und verschlungener ein Satz, desto schlechter.**
   - type: section
     id: uebung
     title: Übung
@@ -148,21 +154,29 @@ blocks:
         explanation: "Förmlich und doch klar."
   - type: section
     id: offen
-    title: Eine Bitte, drei Fassungen
+    title: Jonas und die Schulleiterin
     blocks:
       - type: open-task
-        id: drei-fassungen
+        id: entwuerfe-sommer
         task: |
-          Du kommst morgen später und willst Bescheid geben: einmal einer Freundin, einmal deiner Trainerin oder deinem
-          Trainer, einmal der Schulleitung. Schreib die drei Nachrichten. Begründe für eine mit „weil“, warum sie so klingt.
+          Jonas will der Schulleiterin Frau Sommer sagen, dass er morgen wegen eines Zahnarzttermins später kommt. Er hat
+          zwei Entwürfe (ausgedacht):
+
+          **1:** „hey frau sommer, komm morgen später, zahnarzt, sry“
+
+          **2:** „Hiermit erlaube ich mir, Ihnen höflichst mitzuteilen, dass meinerseits am morgigen Tage eine
+          zahnärztliche Verhinderung vorliegt.“
+
+          Sag zu jedem Entwurf in einem Satz, warum er nicht passt. Schreib dann Jonas’ Nachricht neu.
         points:
-          - text: Die drei Nachrichten sind verschieden förmlich.
+          - text: "Entwurf 1 ist zu nah: „hey“, „sry“ und fehlende Wörter passen nicht zur Schulleiterin."
             source: /register/passend-waehlen/#regel
-          - text: Die Nachricht an die Schulleitung hat eine Anrede und ganze Sätze, ohne Schnörkel.
+          - text: "Entwurf 2 ist geschraubt: Frau Sommer muss suchen, was überhaupt gemeint ist."
             source: /register/passend-waehlen/#regel
-          - text: Deine Begründung nennt Gegenüber, Ort oder Zweck.
-            kind: form
+          - text: "Deine Nachricht hat Anrede und Gruß, ganze Sätze und sagt: morgen später, wegen des Zahnarzts."
+            source: /register/passend-waehlen/#regel
         solution: |
-          Freundin: „komm morgen später 🙈“. Trainer: „Hallo Herr Kaya, ich komme morgen etwas später.“ Schulleitung:
-          „Sehr geehrte Frau Sommer, morgen komme ich später, weil ich einen Arzttermin habe. Mit freundlichen Grüßen“.
-          Die letzte ist förmlich, weil ich die Schulleiterin wenig kenne und etwas Wichtiges mitteile.
+          „1 ist zu locker: ‚hey‘ und ‚sry‘ sagt man unter Freunden, nicht zur Schulleiterin. 2 ist geschraubt: Man muss
+          lange lesen, bis man den Zahnarzt findet.“
+          Neu: „Sehr geehrte Frau Sommer, morgen komme ich wegen eines Zahnarzttermins später. Mit freundlichen Grüßen,
+          Jonas“
